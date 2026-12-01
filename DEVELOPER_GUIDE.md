@@ -509,7 +509,7 @@ Key distinctions in this refresh:
   asserted available weight download.
 - RudolfV-2's EVA balanced accuracy cannot replace AUROC or QWK. Only matched
   metrics are imported into the primary table; other scores remain separate.
-- METTLE 1 and 1.5 are separate releases. The 1.5 paper supplies an aggregate
+- Mettle 1 and 1.5 are separate releases. The 1.5 paper supplies an aggregate
   PathoROB score, but no numerical per-task HEST/EVA scores. CRoMa selection flags
   are preserved and displayed.
 - Nemo-Open is the specialized, fine-tuned UNI2-h encoder extracted from its
@@ -523,11 +523,14 @@ and `npm test` from `frontend` before building. CI runs both checks.
 
 ### Scaling plots and local design review
 
-The shared `ScalingScatterPlot` renders points without overlapping model-name
-labels. Its searchable list can select even coincident points, using mouse,
-touch or keyboard; the selected model appears below the plot. CSV export uses
-the displayed data. Size plots offer log/linear axes and an optional OLS fit in
-the corresponding coordinate system.
+The shared `ScalingScatterPlot` connects each point to a model-name callout in
+a dedicated column. Callouts are spaced vertically and the chart grows for larger
+model selections, keeping names apart. A searchable list also lets users select
+coincident points with mouse, touch or keyboard. Both plots show a linear OLS fit
+and R² by default; size starts on a linear axis, with an optional log axis and a
+fit in that coordinate system. Names and fits can be toggled. On narrow screens,
+the labeled chart scrolls horizontally; hiding names restores the compact view.
+CSV export uses the displayed data.
 
 `scalingLaws.ts` requires complete task coverage for each selected benchmark, or
 its official aggregate, and a known parameter count. THUNDER, CRoMa and

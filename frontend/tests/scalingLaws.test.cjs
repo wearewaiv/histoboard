@@ -63,3 +63,24 @@ test('partial benchmark panels never receive full-panel ranks or champion badges
   assert.equal(ranks.eva.ranks.has('partial'), false);
   assert.equal(ranks.eva.ranks.get('complete'), 1);
 });
+
+test('model callouts stay in bounds and do not overlap, including coincident points', () => {
+  const source = fs.readFileSync(path.join(__dirname, '../src/lib/scatterLabels.ts'), 'utf8');
+  const code = ts.transpileModule(source, { compilerOptions: { module: ts.ModuleKind.CommonJS } }).outputText;
+  const context = { exports: {} }; vm.runInNewContext(code, context);
+  for (const target of [42, 374, 200]) {
+    const labels = context.exports.placeScatterLabels(Array.from({ length: 16 }, (_, i) => ({ modelId: String(i), targetY: target })), 42, 374);
+    assert.equal(labels.length, 16);
+    assert.ok(labels[0].labelY >= 42);
+    assert.ok(labels.at(-1).labelY <= 374);
+    assert.ok(labels.every((label, i) => i === 0 || label.labelY - labels[i - 1].labelY >= 20));
+  }
+});
+test('linear fit recovers a known line and rejects a vertical-only field', () => {
+  const source = fs.readFileSync(path.join(__dirname, '../src/lib/regression.ts'), 'utf8');
+  const code = ts.transpileModule(source, { compilerOptions: { module: ts.ModuleKind.CommonJS } }).outputText;
+  const context = { exports: {} }; vm.runInNewContext(code, context);
+  const fit = context.exports.computeLinearRegression([{ x: 0, y: 1 }, { x: 1, y: 3 }, { x: 2, y: 5 }]);
+  assert.equal(fit.slope, 2); assert.equal(fit.intercept, 1); assert.equal(fit.r2, 1);
+  assert.equal(context.exports.computeLinearRegression([{ x: 1, y: 0 }, { x: 1, y: 1 }]), null);
+});

@@ -1023,7 +1023,7 @@
   },
   {
     "id": "slideflow_mettle_1",
-    "name": "METTLE 1 (pre-release)",
+    "name": "Mettle 1",
     "organization": "Slideflow Labs",
     "architecture": "ViT-g/14 + CLS head",
     "params": "1.1B",
@@ -1038,11 +1038,11 @@
       "https://huggingface.co/slideflow-labs/mettle-1",
       "https://huggingface.co/api/models/slideflow-labs/mettle-1"
     ],
-    "notes": "Public results use the 3,072-dimensional refined CLS + mean-patch representation. This pre-release is distinct from METTLE 1.5. PathoROB informed development/checkpoint selection; the CRoMa source flags benchmark selection. CC BY-NC-ND 4.0. Catalog date uses the Hub creation month (2026-07-30); benchmark evidence was checked in December 2026."
+    "notes": "Public results use the 3,072-dimensional refined CLS + mean-patch representation. This checkpoint is distinct from Mettle 1.5. PathoROB informed development/checkpoint selection; the CRoMa source flags benchmark selection. CC BY-NC-ND 4.0. Catalog date uses the Hub creation month (2026-07-30); benchmark evidence was checked in December 2026."
   },
   {
     "id": "slideflow_mettle_1_5",
-    "name": "METTLE 1.5",
+    "name": "Mettle 1.5",
     "organization": "Slideflow Labs",
     "architecture": "ViT-g/14 + CLS head",
     "params": "1.1B",
@@ -1057,7 +1057,7 @@
       "https://huggingface.co/slideflow-labs/mettle-1.5"
     ],
     "paperUrl": "https://arxiv.org/abs/2611.31536v1",
-    "notes": "Separate checkpoint from METTLE 1. The paper reports a PathoROB mean RI of 0.934 using CLS features, and qualitative HEST/EVA comparisons without per-task scores. PathoROB informed development/checkpoint selection; the CRoMa source flags benchmark selection. CC BY-NC-ND 4.0."
+    "notes": "Separate checkpoint from Mettle 1. The paper reports a PathoROB mean RI of 0.934 using CLS features, and qualitative HEST/EVA comparisons without per-task scores. PathoROB informed development/checkpoint selection; the CRoMa source flags benchmark selection. CC BY-NC-ND 4.0."
   },
   {
     "id": "prism_omni_tiny",
@@ -1157,154 +1157,6 @@
       "https://huggingface.co/octopath-ai/Nemo-Open/blob/main/run_rfdetr.py"
     ],
     "notes": "Specialized IHC foundation encoder extracted from the RF-DETR detector checkpoint. Catalog metadata describes the fine-tuned UNI2-h backbone (24 blocks, 1,536 dimensions, eight registers), excluding detector heads. No results were found for the benchmarks currently tracked by Histoboard. The original model card describes whole-slide detection inference; feature extraction requires isolating the encoder."
-  },
-  {
-    "id": "eth_distillpath_ks16_virchow2",
-    "name": "DistillPath-KS16-Virchow2",
-    "organization": "ETH Zurich",
-    "architecture": "ViT-S/16",
-    "params": "21.7M",
-    "pretrainingData": "6K TCGA WSIs",
-    "publicationDate": "2026-08",
-    "modelType": "vision",
-    "trainingMethod": "Token-level distillation",
-    "publicationType": "peer-reviewed",
-    "paperUrl": "https://arxiv.org/abs/2608.17872v1",
-    "codeUrl": "https://github.com/RamonKaspar/DistillPath",
-    "weightsUrl": "https://huggingface.co/RamonK/DistillPath-KS16-Virchow2",
-    "metadataSources": [
-      "https://huggingface.co/RamonK/DistillPath-KS16-Virchow2"
-    ],
-    "license": "non-commercial",
-    "notes": "Kaiko-initialized student; Kaiko non-commercial terms apply. Scores refer to the final 50,000-step checkpoint; no best-checkpoint selection across benchmarks."
-  },
-  {
-    "id": "eth_distillpath_ks16_hopt0",
-    "name": "DistillPath-KS16-HOpt0",
-    "organization": "ETH Zurich",
-    "architecture": "ViT-S/16",
-    "params": "21.7M",
-    "pretrainingData": "6K TCGA WSIs",
-    "publicationDate": "2026-08",
-    "modelType": "vision",
-    "trainingMethod": "Token-level distillation",
-    "publicationType": "peer-reviewed",
-    "paperUrl": "https://arxiv.org/abs/2608.17872v1",
-    "codeUrl": "https://github.com/RamonKaspar/DistillPath",
-    "weightsUrl": "https://huggingface.co/RamonK/DistillPath-KS16-HOpt0",
-    "metadataSources": [
-      "https://huggingface.co/RamonK/DistillPath-KS16-HOpt0"
-    ],
-    "license": "non-commercial",
-    "notes": "Kaiko-initialized student; Kaiko non-commercial terms apply. Scores refer to the final 50,000-step checkpoint; no best-checkpoint selection across benchmarks."
-  },
-  {
-    "id": "eth_distillpath_ks16_h0mini",
-    "name": "DistillPath-KS16-H0mini",
-    "organization": "ETH Zurich",
-    "architecture": "ViT-S/16",
-    "params": "21.7M",
-    "pretrainingData": "6K TCGA WSIs",
-    "publicationDate": "2026-08",
-    "modelType": "vision",
-    "trainingMethod": "Token-level distillation",
-    "publicationType": "peer-reviewed",
-    "paperUrl": "https://arxiv.org/abs/2608.17872v1",
-    "codeUrl": "https://github.com/RamonKaspar/DistillPath",
-    "license": "non-commercial",
-    "notes": "Kaiko-initialized student; Kaiko non-commercial terms apply. H0-mini teacher variant is evaluated in the paper but absent from the current public collection. Scores refer to the final 50,000-step checkpoint; no best-checkpoint selection across benchmarks."
-  },
-  {
-    "id": "eth_distillpath_ks16_uni2h",
-    "name": "DistillPath-KS16-UNI2h",
-    "organization": "ETH Zurich",
-    "architecture": "ViT-S/16",
-    "params": "21.7M",
-    "pretrainingData": "6K TCGA WSIs",
-    "publicationDate": "2026-08",
-    "modelType": "vision",
-    "trainingMethod": "Token-level distillation",
-    "publicationType": "peer-reviewed",
-    "paperUrl": "https://arxiv.org/abs/2608.17872v1",
-    "codeUrl": "https://github.com/RamonKaspar/DistillPath",
-    "weightsUrl": "https://huggingface.co/RamonK/DistillPath-KS16-UNI2h",
-    "metadataSources": [
-      "https://huggingface.co/RamonK/DistillPath-KS16-UNI2h"
-    ],
-    "license": "non-commercial",
-    "notes": "Kaiko-initialized student; Kaiko non-commercial terms apply. Scores refer to the final 50,000-step checkpoint; no best-checkpoint selection across benchmarks."
-  },
-  {
-    "id": "eth_distillpath_is16_virchow2",
-    "name": "DistillPath-IS16-Virchow2",
-    "organization": "ETH Zurich",
-    "architecture": "ViT-S/16",
-    "params": "21.7M",
-    "pretrainingData": "6K TCGA WSIs",
-    "publicationDate": "2026-08",
-    "modelType": "vision",
-    "trainingMethod": "Token-level distillation",
-    "publicationType": "peer-reviewed",
-    "paperUrl": "https://arxiv.org/abs/2608.17872v1",
-    "codeUrl": "https://github.com/RamonKaspar/DistillPath",
-    "weightsUrl": "https://huggingface.co/RamonK/DistillPath-IS16-Virchow2",
-    "metadataSources": [
-      "https://huggingface.co/RamonK/DistillPath-IS16-Virchow2"
-    ],
-    "notes": "ImageNet-21K-initialized student, distinct from the Kaiko-initialized KS16 variant. Scores refer to the final 50,000-step checkpoint; no best-checkpoint selection across benchmarks."
-  },
-  {
-    "id": "eth_distillpath_is16_hopt0",
-    "name": "DistillPath-IS16-HOpt0",
-    "organization": "ETH Zurich",
-    "architecture": "ViT-S/16",
-    "params": "21.7M",
-    "pretrainingData": "6K TCGA WSIs",
-    "publicationDate": "2026-08",
-    "modelType": "vision",
-    "trainingMethod": "Token-level distillation",
-    "publicationType": "peer-reviewed",
-    "paperUrl": "https://arxiv.org/abs/2608.17872v1",
-    "codeUrl": "https://github.com/RamonKaspar/DistillPath",
-    "weightsUrl": "https://huggingface.co/RamonK/DistillPath-IS16-HOpt0",
-    "metadataSources": [
-      "https://huggingface.co/RamonK/DistillPath-IS16-HOpt0"
-    ],
-    "notes": "ImageNet-21K-initialized student, distinct from the Kaiko-initialized KS16 variant. Scores refer to the final 50,000-step checkpoint; no best-checkpoint selection across benchmarks."
-  },
-  {
-    "id": "eth_distillpath_is16_h0mini",
-    "name": "DistillPath-IS16-H0mini",
-    "organization": "ETH Zurich",
-    "architecture": "ViT-S/16",
-    "params": "21.7M",
-    "pretrainingData": "6K TCGA WSIs",
-    "publicationDate": "2026-08",
-    "modelType": "vision",
-    "trainingMethod": "Token-level distillation",
-    "publicationType": "peer-reviewed",
-    "paperUrl": "https://arxiv.org/abs/2608.17872v1",
-    "codeUrl": "https://github.com/RamonKaspar/DistillPath",
-    "notes": "ImageNet-21K-initialized student, distinct from the Kaiko-initialized KS16 variant. H0-mini teacher variant is evaluated in the paper but absent from the current public collection. Scores refer to the final 50,000-step checkpoint; no best-checkpoint selection across benchmarks."
-  },
-  {
-    "id": "eth_distillpath_is16_uni2h",
-    "name": "DistillPath-IS16-UNI2h",
-    "organization": "ETH Zurich",
-    "architecture": "ViT-S/16",
-    "params": "21.7M",
-    "pretrainingData": "6K TCGA WSIs",
-    "publicationDate": "2026-08",
-    "modelType": "vision",
-    "trainingMethod": "Token-level distillation",
-    "publicationType": "peer-reviewed",
-    "paperUrl": "https://arxiv.org/abs/2608.17872v1",
-    "codeUrl": "https://github.com/RamonKaspar/DistillPath",
-    "weightsUrl": "https://huggingface.co/RamonK/DistillPath-IS16-UNI2h",
-    "metadataSources": [
-      "https://huggingface.co/RamonK/DistillPath-IS16-UNI2h"
-    ],
-    "notes": "ImageNet-21K-initialized student, distinct from the Kaiko-initialized KS16 variant. Scores refer to the final 50,000-step checkpoint; no best-checkpoint selection across benchmarks."
   },
   {
     "id": "google_path_foundation",

@@ -61980,105 +61980,105 @@
     "taskId": "hest_idc",
     "value": 0.5701,
     "source": "hest",
-    "rank": 15
+    "rank": 14
   },
   {
     "modelId": "kaiko_ai_vit_b_8",
     "taskId": "hest_idc",
     "value": 0.5599,
     "source": "hest",
-    "rank": 19
+    "rank": 16
   },
   {
     "modelId": "kaiko_ai_vit_l_14",
     "taskId": "hest_idc",
     "value": 0.5535,
     "source": "hest",
-    "rank": 21
+    "rank": 17
   },
   {
     "modelId": "microsoft_prov_gigapath",
     "taskId": "hest_idc",
     "value": 0.5515,
     "source": "hest",
-    "rank": 23
+    "rank": 18
   },
   {
     "modelId": "lunit_vit_s_8",
     "taskId": "hest_idc",
     "value": 0.5449,
     "source": "hest",
-    "rank": 24
+    "rank": 19
   },
   {
     "modelId": "mahmood_lab_conch_1_5",
     "taskId": "hest_idc",
     "value": 0.544,
     "source": "hest",
-    "rank": 25
+    "rank": 20
   },
   {
     "modelId": "owkin_phikon_v2",
     "taskId": "hest_idc",
     "value": 0.5408,
     "source": "hest",
-    "rank": 26
+    "rank": 21
   },
   {
     "modelId": "mahmood_lab_conch",
     "taskId": "hest_idc",
     "value": 0.5363,
     "source": "hest",
-    "rank": 29
+    "rank": 22
   },
   {
     "modelId": "kaiko_ai_vit_b_16",
     "taskId": "hest_idc",
     "value": 0.5352,
     "source": "hest",
-    "rank": 30
+    "rank": 23
   },
   {
     "modelId": "kaiko_ai_vit_s_16",
     "taskId": "hest_idc",
     "value": 0.5333,
     "source": "hest",
-    "rank": 32
+    "rank": 24
   },
   {
     "modelId": "owkin_phikon",
     "taskId": "hest_idc",
     "value": 0.5327,
     "source": "hest",
-    "rank": 33
+    "rank": 25
   },
   {
     "modelId": "kaiko_ai_vit_s_8",
     "taskId": "hest_idc",
     "value": 0.5304,
     "source": "hest",
-    "rank": 34
+    "rank": 26
   },
   {
     "modelId": "stanford_university_musk",
     "taskId": "hest_idc",
     "value": 0.5248,
     "source": "hest",
-    "rank": 35
+    "rank": 27
   },
   {
     "modelId": "sichuan_ctranspath",
     "taskId": "hest_idc",
     "value": 0.4993,
     "source": "hest",
-    "rank": 36
+    "rank": 28
   },
   {
     "modelId": "meta_ai_resnet50_imagenet",
     "taskId": "hest_idc",
     "value": 0.4739,
     "source": "hest",
-    "rank": 37
+    "rank": 29
   },
   {
     "modelId": "bioptimus_h_optimus_0",
@@ -62113,126 +62113,126 @@
     "taskId": "hest_prad",
     "value": 0.3611,
     "source": "hest",
-    "rank": 11
+    "rank": 10
   },
   {
     "modelId": "mahmood_lab_uni2",
     "taskId": "hest_prad",
     "value": 0.3569,
     "source": "hest",
-    "rank": 15
+    "rank": 12
   },
   {
     "modelId": "sichuan_ctranspath",
     "taskId": "hest_prad",
     "value": 0.3551,
     "source": "hest",
-    "rank": 16
+    "rank": 13
   },
   {
     "modelId": "mahmood_lab_conch",
     "taskId": "hest_prad",
     "value": 0.3548,
     "source": "hest",
-    "rank": 17
+    "rank": 14
   },
   {
     "modelId": "owkin_phikon_v2",
     "taskId": "hest_prad",
     "value": 0.3545,
     "source": "hest",
-    "rank": 18
+    "rank": 15
   },
   {
     "modelId": "paige_ai_virchow2",
     "taskId": "hest_prad",
     "value": 0.3529,
     "source": "hest",
-    "rank": 19
+    "rank": 16
   },
   {
     "modelId": "kaiko_ai_vit_s_16",
     "taskId": "hest_prad",
     "value": 0.3483,
     "source": "hest",
-    "rank": 22
+    "rank": 17
   },
   {
     "modelId": "kaiko_ai_vit_l_14",
     "taskId": "hest_prad",
     "value": 0.347,
     "source": "hest",
-    "rank": 23
+    "rank": 18
   },
   {
     "modelId": "stanford_university_musk",
     "taskId": "hest_prad",
     "value": 0.343,
     "source": "hest",
-    "rank": 24
+    "rank": 19
   },
   {
     "modelId": "owkin_phikon",
     "taskId": "hest_prad",
     "value": 0.342,
     "source": "hest",
-    "rank": 26
+    "rank": 21
   },
   {
     "modelId": "paige_ai_virchow",
     "taskId": "hest_prad",
     "value": 0.3378,
     "source": "hest",
-    "rank": 29
+    "rank": 22
   },
   {
     "modelId": "kaiko_ai_midnight_12k",
     "taskId": "hest_prad",
     "value": 0.337,
     "source": "hest",
-    "rank": 30
+    "rank": 23
   },
   {
     "modelId": "kaiko_ai_vit_s_8",
     "taskId": "hest_prad",
     "value": 0.334,
     "source": "hest",
-    "rank": 31
+    "rank": 24
   },
   {
     "modelId": "kaiko_ai_vit_b_16",
     "taskId": "hest_prad",
     "value": 0.3275,
     "source": "hest",
-    "rank": 32
+    "rank": 25
   },
   {
     "modelId": "meta_ai_resnet50_imagenet",
     "taskId": "hest_prad",
     "value": 0.3044,
     "source": "hest",
-    "rank": 34
+    "rank": 26
   },
   {
     "modelId": "hist_ai_hibou_l",
     "taskId": "hest_prad",
     "value": 0.2945,
     "source": "hest",
-    "rank": 35
+    "rank": 27
   },
   {
     "modelId": "mahmood_lab_uni",
     "taskId": "hest_prad",
     "value": 0.2943,
     "source": "hest",
-    "rank": 36
+    "rank": 28
   },
   {
     "modelId": "lunit_vit_s_8",
     "taskId": "hest_prad",
     "value": 0.2829,
     "source": "hest",
-    "rank": 37
+    "rank": 29
   },
   {
     "modelId": "paige_ai_virchow",
@@ -62274,119 +62274,119 @@
     "taskId": "hest_paad",
     "value": 0.4807,
     "source": "hest",
-    "rank": 12
+    "rank": 11
   },
   {
     "modelId": "paige_ai_virchow2",
     "taskId": "hest_paad",
     "value": 0.4779,
     "source": "hest",
-    "rank": 13
+    "rank": 12
   },
   {
     "modelId": "microsoft_prov_gigapath",
     "taskId": "hest_paad",
     "value": 0.4746,
     "source": "hest",
-    "rank": 14
+    "rank": 13
   },
   {
     "modelId": "hist_ai_hibou_l",
     "taskId": "hest_paad",
     "value": 0.4674,
     "source": "hest",
-    "rank": 17
+    "rank": 15
   },
   {
     "modelId": "kaiko_ai_vit_b_8",
     "taskId": "hest_paad",
     "value": 0.4601,
     "source": "hest",
-    "rank": 18
+    "rank": 16
   },
   {
     "modelId": "mahmood_lab_conch_1_5",
     "taskId": "hest_paad",
     "value": 0.457,
     "source": "hest",
-    "rank": 21
+    "rank": 18
   },
   {
     "modelId": "kaiko_ai_vit_b_16",
     "taskId": "hest_paad",
     "value": 0.4524,
     "source": "hest",
-    "rank": 23
+    "rank": 19
   },
   {
     "modelId": "mahmood_lab_conch",
     "taskId": "hest_paad",
     "value": 0.4468,
     "source": "hest",
-    "rank": 25
+    "rank": 20
   },
   {
     "modelId": "owkin_phikon_v2",
     "taskId": "hest_paad",
     "value": 0.4455,
     "source": "hest",
-    "rank": 26
+    "rank": 21
   },
   {
     "modelId": "owkin_phikon",
     "taskId": "hest_paad",
     "value": 0.4425,
     "source": "hest",
-    "rank": 27
+    "rank": 22
   },
   {
     "modelId": "kaiko_ai_vit_s_16",
     "taskId": "hest_paad",
     "value": 0.4409,
     "source": "hest",
-    "rank": 29
+    "rank": 23
   },
   {
     "modelId": "kaiko_ai_vit_l_14",
     "taskId": "hest_paad",
     "value": 0.4372,
     "source": "hest",
-    "rank": 30
+    "rank": 24
   },
   {
     "modelId": "sichuan_ctranspath",
     "taskId": "hest_paad",
     "value": 0.4314,
     "source": "hest",
-    "rank": 31
+    "rank": 25
   },
   {
     "modelId": "stanford_university_musk",
     "taskId": "hest_paad",
     "value": 0.4277,
     "source": "hest",
-    "rank": 34
+    "rank": 26
   },
   {
     "modelId": "lunit_vit_s_8",
     "taskId": "hest_paad",
     "value": 0.4267,
     "source": "hest",
-    "rank": 35
+    "rank": 27
   },
   {
     "modelId": "kaiko_ai_vit_s_8",
     "taskId": "hest_paad",
     "value": 0.4181,
     "source": "hest",
-    "rank": 36
+    "rank": 28
   },
   {
     "modelId": "meta_ai_resnet50_imagenet",
     "taskId": "hest_paad",
     "value": 0.388,
     "source": "hest",
-    "rank": 37
+    "rank": 29
   },
   {
     "modelId": "mahmood_lab_uni2",
@@ -62442,105 +62442,105 @@
     "taskId": "hest_skcm",
     "value": 0.5817,
     "source": "hest",
-    "rank": 15
+    "rank": 14
   },
   {
     "modelId": "mahmood_lab_conch",
     "taskId": "hest_skcm",
     "value": 0.5787,
     "source": "hest",
-    "rank": 16
+    "rank": 15
   },
   {
     "modelId": "lunit_vit_s_8",
     "taskId": "hest_skcm",
     "value": 0.5738,
     "source": "hest",
-    "rank": 18
+    "rank": 17
   },
   {
     "modelId": "kaiko_ai_vit_b_8",
     "taskId": "hest_skcm",
     "value": 0.5725,
     "source": "hest",
-    "rank": 19
+    "rank": 18
   },
   {
     "modelId": "microsoft_prov_gigapath",
     "taskId": "hest_skcm",
     "value": 0.5619,
     "source": "hest",
-    "rank": 21
+    "rank": 19
   },
   {
     "modelId": "owkin_phikon_v2",
     "taskId": "hest_skcm",
     "value": 0.5554,
     "source": "hest",
-    "rank": 25
+    "rank": 20
   },
   {
     "modelId": "kaiko_ai_vit_l_14",
     "taskId": "hest_skcm",
     "value": 0.5533,
     "source": "hest",
-    "rank": 27
+    "rank": 21
   },
   {
     "modelId": "mahmood_lab_conch_1_5",
     "taskId": "hest_skcm",
     "value": 0.5517,
     "source": "hest",
-    "rank": 28
+    "rank": 22
   },
   {
     "modelId": "kaiko_ai_vit_b_16",
     "taskId": "hest_skcm",
     "value": 0.5502,
     "source": "hest",
-    "rank": 29
+    "rank": 23
   },
   {
     "modelId": "kaiko_ai_vit_s_16",
     "taskId": "hest_skcm",
     "value": 0.5449,
     "source": "hest",
-    "rank": 30
+    "rank": 24
   },
   {
     "modelId": "owkin_phikon",
     "taskId": "hest_skcm",
     "value": 0.5355,
     "source": "hest",
-    "rank": 31
+    "rank": 25
   },
   {
     "modelId": "stanford_university_musk",
     "taskId": "hest_skcm",
     "value": 0.5233,
     "source": "hest",
-    "rank": 33
+    "rank": 26
   },
   {
     "modelId": "kaiko_ai_vit_s_8",
     "taskId": "hest_skcm",
     "value": 0.5174,
     "source": "hest",
-    "rank": 34
+    "rank": 27
   },
   {
     "modelId": "sichuan_ctranspath",
     "taskId": "hest_skcm",
     "value": 0.5097,
     "source": "hest",
-    "rank": 35
+    "rank": 28
   },
   {
     "modelId": "meta_ai_resnet50_imagenet",
     "taskId": "hest_skcm",
     "value": 0.4821,
     "source": "hest",
-    "rank": 37
+    "rank": 29
   },
   {
     "modelId": "bioptimus_h_optimus_1",
@@ -62617,84 +62617,84 @@
     "taskId": "hest_coad",
     "value": 0.2683,
     "source": "hest",
-    "rank": 17
+    "rank": 16
   },
   {
     "modelId": "owkin_phikon",
     "taskId": "hest_coad",
     "value": 0.2623,
     "source": "hest",
-    "rank": 19
+    "rank": 17
   },
   {
     "modelId": "mahmood_lab_uni",
     "taskId": "hest_coad",
     "value": 0.2614,
     "source": "hest",
-    "rank": 20
+    "rank": 18
   },
   {
     "modelId": "paige_ai_virchow2",
     "taskId": "hest_coad",
     "value": 0.2581,
     "source": "hest",
-    "rank": 23
+    "rank": 19
   },
   {
     "modelId": "kaiko_ai_vit_l_14",
     "taskId": "hest_coad",
     "value": 0.2535,
     "source": "hest",
-    "rank": 25
+    "rank": 20
   },
   {
     "modelId": "meta_ai_resnet50_imagenet",
     "taskId": "hest_coad",
     "value": 0.25,
     "source": "hest",
-    "rank": 26
+    "rank": 21
   },
   {
     "modelId": "owkin_phikon_v2",
     "taskId": "hest_coad",
     "value": 0.25,
     "source": "hest",
-    "rank": 26
+    "rank": 21
   },
   {
     "modelId": "mahmood_lab_conch",
     "taskId": "hest_coad",
     "value": 0.2489,
     "source": "hest",
-    "rank": 29
+    "rank": 24
   },
   {
     "modelId": "sichuan_ctranspath",
     "taskId": "hest_coad",
     "value": 0.2382,
     "source": "hest",
-    "rank": 34
+    "rank": 26
   },
   {
     "modelId": "stanford_university_musk",
     "taskId": "hest_coad",
     "value": 0.2365,
     "source": "hest",
-    "rank": 35
+    "rank": 27
   },
   {
     "modelId": "kaiko_ai_vit_s_8",
     "taskId": "hest_coad",
     "value": 0.2281,
     "source": "hest",
-    "rank": 36
+    "rank": 28
   },
   {
     "modelId": "kaiko_ai_vit_s_16",
     "taskId": "hest_coad",
     "value": 0.2057,
     "source": "hest",
-    "rank": 37
+    "rank": 29
   },
   {
     "modelId": "bioptimus_h_optimus_1",
@@ -62764,245 +62764,245 @@
     "taskId": "hest_read",
     "value": 0.1749,
     "source": "hest",
-    "rank": 17
+    "rank": 16
   },
   {
     "modelId": "kaiko_ai_vit_b_8",
     "taskId": "hest_read",
     "value": 0.1623,
     "source": "hest",
-    "rank": 21
+    "rank": 18
   },
   {
     "modelId": "lunit_vit_s_8",
     "taskId": "hest_read",
     "value": 0.161,
     "source": "hest",
-    "rank": 22
+    "rank": 19
   },
   {
     "modelId": "mahmood_lab_conch",
     "taskId": "hest_read",
     "value": 0.1602,
     "source": "hest",
-    "rank": 23
+    "rank": 20
   },
   {
     "modelId": "mahmood_lab_conch_1_5",
     "taskId": "hest_read",
     "value": 0.16,
     "source": "hest",
-    "rank": 24
+    "rank": 21
   },
   {
     "modelId": "owkin_phikon",
     "taskId": "hest_read",
     "value": 0.1532,
     "source": "hest",
-    "rank": 25
+    "rank": 22
   },
   {
     "modelId": "kaiko_ai_vit_b_16",
     "taskId": "hest_read",
     "value": 0.1525,
     "source": "hest",
-    "rank": 26
+    "rank": 23
   },
   {
     "modelId": "kaiko_ai_vit_l_14",
     "taskId": "hest_read",
     "value": 0.1472,
     "source": "hest",
-    "rank": 28
+    "rank": 24
   },
   {
     "modelId": "kaiko_ai_vit_s_8",
     "taskId": "hest_read",
     "value": 0.1469,
     "source": "hest",
-    "rank": 30
+    "rank": 25
   },
   {
     "modelId": "kaiko_ai_vit_s_16",
     "taskId": "hest_read",
     "value": 0.1328,
     "source": "hest",
-    "rank": 34
+    "rank": 26
   },
   {
     "modelId": "stanford_university_musk",
     "taskId": "hest_read",
     "value": 0.111,
     "source": "hest",
-    "rank": 35
+    "rank": 27
   },
   {
     "modelId": "sichuan_ctranspath",
     "taskId": "hest_read",
     "value": 0.0968,
     "source": "hest",
-    "rank": 36
+    "rank": 28
   },
   {
     "modelId": "meta_ai_resnet50_imagenet",
     "taskId": "hest_read",
     "value": 0.0783,
     "source": "hest",
-    "rank": 37
+    "rank": 29
   },
   {
     "modelId": "paige_ai_virchow2",
     "taskId": "hest_ccrcc",
     "value": 0.2719,
     "source": "hest",
-    "rank": 4
+    "rank": 3
   },
   {
     "modelId": "bioptimus_h_optimus_0",
     "taskId": "hest_ccrcc",
     "value": 0.2676,
     "source": "hest",
-    "rank": 5
+    "rank": 4
   },
   {
     "modelId": "owkin_phikon_v2",
     "taskId": "hest_ccrcc",
     "value": 0.2659,
     "source": "hest",
-    "rank": 7
+    "rank": 6
   },
   {
     "modelId": "hist_ai_hibou_l",
     "taskId": "hest_ccrcc",
     "value": 0.2657,
     "source": "hest",
-    "rank": 8
+    "rank": 7
   },
   {
     "modelId": "mahmood_lab_uni2",
     "taskId": "hest_ccrcc",
     "value": 0.264,
     "source": "hest",
-    "rank": 9
+    "rank": 8
   },
   {
     "modelId": "paige_ai_virchow",
     "taskId": "hest_ccrcc",
     "value": 0.2586,
     "source": "hest",
-    "rank": 13
+    "rank": 11
   },
   {
     "modelId": "bioptimus_h_optimus_1",
     "taskId": "hest_ccrcc",
     "value": 0.2533,
     "source": "hest",
-    "rank": 15
+    "rank": 13
   },
   {
     "modelId": "lunit_vit_s_8",
     "taskId": "hest_ccrcc",
     "value": 0.2463,
     "source": "hest",
-    "rank": 18
+    "rank": 14
   },
   {
     "modelId": "microsoft_prov_gigapath",
     "taskId": "hest_ccrcc",
     "value": 0.243,
     "source": "hest",
-    "rank": 20
+    "rank": 16
   },
   {
     "modelId": "owkin_phikon",
     "taskId": "hest_ccrcc",
     "value": 0.2423,
     "source": "hest",
-    "rank": 21
+    "rank": 17
   },
   {
     "modelId": "mahmood_lab_uni",
     "taskId": "hest_ccrcc",
     "value": 0.24,
     "source": "hest",
-    "rank": 22
+    "rank": 18
   },
   {
     "modelId": "sichuan_ctranspath",
     "taskId": "hest_ccrcc",
     "value": 0.2362,
     "source": "hest",
-    "rank": 23
+    "rank": 19
   },
   {
     "modelId": "kaiko_ai_vit_s_8",
     "taskId": "hest_ccrcc",
     "value": 0.2346,
     "source": "hest",
-    "rank": 24
+    "rank": 20
   },
   {
     "modelId": "kaiko_ai_vit_b_8",
     "taskId": "hest_ccrcc",
     "value": 0.2313,
     "source": "hest",
-    "rank": 26
+    "rank": 21
   },
   {
     "modelId": "kaiko_ai_vit_b_16",
     "taskId": "hest_ccrcc",
     "value": 0.2291,
     "source": "hest",
-    "rank": 27
+    "rank": 22
   },
   {
     "modelId": "meta_ai_resnet50_imagenet",
     "taskId": "hest_ccrcc",
     "value": 0.2252,
     "source": "hest",
-    "rank": 29
+    "rank": 23
   },
   {
     "modelId": "kaiko_ai_vit_l_14",
     "taskId": "hest_ccrcc",
     "value": 0.2194,
     "source": "hest",
-    "rank": 31
+    "rank": 24
   },
   {
     "modelId": "mahmood_lab_conch",
     "taskId": "hest_ccrcc",
     "value": 0.218,
     "source": "hest",
-    "rank": 32
+    "rank": 25
   },
   {
     "modelId": "mahmood_lab_conch_1_5",
     "taskId": "hest_ccrcc",
     "value": 0.2176,
     "source": "hest",
-    "rank": 33
+    "rank": 26
   },
   {
     "modelId": "kaiko_ai_midnight_12k",
     "taskId": "hest_ccrcc",
     "value": 0.2132,
     "source": "hest",
-    "rank": 34
+    "rank": 27
   },
   {
     "modelId": "kaiko_ai_vit_s_16",
     "taskId": "hest_ccrcc",
     "value": 0.2099,
     "source": "hest",
-    "rank": 35
+    "rank": 28
   },
   {
     "modelId": "stanford_university_musk",
     "taskId": "hest_ccrcc",
     "value": 0.1825,
     "source": "hest",
-    "rank": 37
+    "rank": 29
   },
   {
     "modelId": "bioptimus_h_optimus_1",
@@ -63065,98 +63065,98 @@
     "taskId": "hest_luad",
     "value": 0.5466,
     "source": "hest",
-    "rank": 17
+    "rank": 16
   },
   {
     "modelId": "mahmood_lab_uni",
     "taskId": "hest_luad",
     "value": 0.5464,
     "source": "hest",
-    "rank": 18
+    "rank": 17
   },
   {
     "modelId": "owkin_phikon_v2",
     "taskId": "hest_luad",
     "value": 0.5419,
     "source": "hest",
-    "rank": 20
+    "rank": 18
   },
   {
     "modelId": "lunit_vit_s_8",
     "taskId": "hest_luad",
     "value": 0.5415,
     "source": "hest",
-    "rank": 21
+    "rank": 19
   },
   {
     "modelId": "microsoft_prov_gigapath",
     "taskId": "hest_luad",
     "value": 0.5412,
     "source": "hest",
-    "rank": 22
+    "rank": 20
   },
   {
     "modelId": "kaiko_ai_vit_l_14",
     "taskId": "hest_luad",
     "value": 0.5379,
     "source": "hest",
-    "rank": 23
+    "rank": 21
   },
   {
     "modelId": "mahmood_lab_conch",
     "taskId": "hest_luad",
     "value": 0.5322,
     "source": "hest",
-    "rank": 26
+    "rank": 22
   },
   {
     "modelId": "kaiko_ai_vit_b_8",
     "taskId": "hest_luad",
     "value": 0.5183,
     "source": "hest",
-    "rank": 31
+    "rank": 23
   },
   {
     "modelId": "stanford_university_musk",
     "taskId": "hest_luad",
     "value": 0.5171,
     "source": "hest",
-    "rank": 32
+    "rank": 24
   },
   {
     "modelId": "kaiko_ai_vit_b_16",
     "taskId": "hest_luad",
     "value": 0.5156,
     "source": "hest",
-    "rank": 33
+    "rank": 25
   },
   {
     "modelId": "sichuan_ctranspath",
     "taskId": "hest_luad",
     "value": 0.5137,
     "source": "hest",
-    "rank": 34
+    "rank": 26
   },
   {
     "modelId": "kaiko_ai_vit_s_8",
     "taskId": "hest_luad",
     "value": 0.5053,
     "source": "hest",
-    "rank": 35
+    "rank": 27
   },
   {
     "modelId": "kaiko_ai_vit_s_16",
     "taskId": "hest_luad",
     "value": 0.503,
     "source": "hest",
-    "rank": 36
+    "rank": 28
   },
   {
     "modelId": "meta_ai_resnet50_imagenet",
     "taskId": "hest_luad",
     "value": 0.4949,
     "source": "hest",
-    "rank": 37
+    "rank": 29
   },
   {
     "modelId": "bioptimus_h_optimus_1",
@@ -63205,112 +63205,112 @@
     "taskId": "hest_lymph_idc",
     "value": 0.2568,
     "source": "hest",
-    "rank": 14
+    "rank": 13
   },
   {
     "modelId": "mahmood_lab_uni",
     "taskId": "hest_lymph_idc",
     "value": 0.2559,
     "source": "hest",
-    "rank": 16
+    "rank": 14
   },
   {
     "modelId": "stanford_university_musk",
     "taskId": "hest_lymph_idc",
     "value": 0.2545,
     "source": "hest",
-    "rank": 18
+    "rank": 15
   },
   {
     "modelId": "mahmood_lab_conch",
     "taskId": "hest_lymph_idc",
     "value": 0.2507,
     "source": "hest",
-    "rank": 22
+    "rank": 16
   },
   {
     "modelId": "lunit_vit_s_8",
     "taskId": "hest_lymph_idc",
     "value": 0.2506,
     "source": "hest",
-    "rank": 23
+    "rank": 17
   },
   {
     "modelId": "microsoft_prov_gigapath",
     "taskId": "hest_lymph_idc",
     "value": 0.25,
     "source": "hest",
-    "rank": 24
+    "rank": 18
   },
   {
     "modelId": "kaiko_ai_vit_s_8",
     "taskId": "hest_lymph_idc",
     "value": 0.2463,
     "source": "hest",
-    "rank": 26
+    "rank": 19
   },
   {
     "modelId": "owkin_phikon_v2",
     "taskId": "hest_lymph_idc",
     "value": 0.2437,
     "source": "hest",
-    "rank": 27
+    "rank": 20
   },
   {
     "modelId": "hist_ai_hibou_l",
     "taskId": "hest_lymph_idc",
     "value": 0.2432,
     "source": "hest",
-    "rank": 28
+    "rank": 21
   },
   {
     "modelId": "sichuan_ctranspath",
     "taskId": "hest_lymph_idc",
     "value": 0.2409,
     "source": "hest",
-    "rank": 29
+    "rank": 22
   },
   {
     "modelId": "owkin_phikon",
     "taskId": "hest_lymph_idc",
     "value": 0.2373,
     "source": "hest",
-    "rank": 31
+    "rank": 23
   },
   {
     "modelId": "kaiko_ai_vit_b_16",
     "taskId": "hest_lymph_idc",
     "value": 0.2365,
     "source": "hest",
-    "rank": 33
+    "rank": 25
   },
   {
     "modelId": "meta_ai_resnet50_imagenet",
     "taskId": "hest_lymph_idc",
     "value": 0.2305,
     "source": "hest",
-    "rank": 34
+    "rank": 26
   },
   {
     "modelId": "kaiko_ai_vit_l_14",
     "taskId": "hest_lymph_idc",
     "value": 0.2283,
     "source": "hest",
-    "rank": 35
+    "rank": 27
   },
   {
     "modelId": "kaiko_ai_vit_b_8",
     "taskId": "hest_lymph_idc",
     "value": 0.2273,
     "source": "hest",
-    "rank": 36
+    "rank": 28
   },
   {
     "modelId": "kaiko_ai_vit_s_16",
     "taskId": "hest_lymph_idc",
     "value": 0.2249,
     "source": "hest",
-    "rank": 37
+    "rank": 29
   },
   {
     "modelId": "sophont_ai_openmidnight",
@@ -63331,7 +63331,7 @@
     "taskId": "hest_idc",
     "value": 0.566,
     "source": "hest",
-    "rank": 17
+    "rank": 15
   },
   {
     "modelId": "bioptimus_h0_mini",
@@ -63345,14 +63345,14 @@
     "taskId": "hest_prad",
     "value": 0.359,
     "source": "hest",
-    "rank": 13
+    "rank": 11
   },
   {
     "modelId": "hkust_gpfm",
     "taskId": "hest_prad",
     "value": 0.3423,
     "source": "hest",
-    "rank": 25
+    "rank": 20
   },
   {
     "modelId": "bioptimus_h0_mini",
@@ -63366,14 +63366,14 @@
     "taskId": "hest_paad",
     "value": 0.4731,
     "source": "hest",
-    "rank": 16
+    "rank": 14
   },
   {
     "modelId": "hkust_gpfm",
     "taskId": "hest_paad",
     "value": 0.4601,
     "source": "hest",
-    "rank": 18
+    "rank": 16
   },
   {
     "modelId": "bioptimus_h0_mini",
@@ -63401,21 +63401,21 @@
     "taskId": "hest_coad",
     "value": 0.2728,
     "source": "hest",
-    "rank": 16
+    "rank": 15
   },
   {
     "modelId": "bioptimus_h0_mini",
     "taskId": "hest_coad",
     "value": 0.2494,
     "source": "hest",
-    "rank": 28
+    "rank": 23
   },
   {
     "modelId": "hkust_gpfm",
     "taskId": "hest_coad",
     "value": 0.248,
     "source": "hest",
-    "rank": 30
+    "rank": 25
   },
   {
     "modelId": "bioptimus_h0_mini",
@@ -63429,35 +63429,35 @@
     "taskId": "hest_read",
     "value": 0.1762,
     "source": "hest",
-    "rank": 16
+    "rank": 15
   },
   {
     "modelId": "hkust_gpfm",
     "taskId": "hest_read",
     "value": 0.1646,
     "source": "hest",
-    "rank": 19
+    "rank": 17
   },
   {
     "modelId": "bioptimus_h0_mini",
     "taskId": "hest_ccrcc",
     "value": 0.267,
     "source": "hest",
-    "rank": 6
+    "rank": 5
   },
   {
     "modelId": "hkust_gpfm",
     "taskId": "hest_ccrcc",
     "value": 0.2591,
     "source": "hest",
-    "rank": 12
+    "rank": 10
   },
   {
     "modelId": "sophont_ai_openmidnight",
     "taskId": "hest_ccrcc",
     "value": 0.2458,
     "source": "hest",
-    "rank": 19
+    "rank": 15
   },
   {
     "modelId": "sophont_ai_openmidnight",
@@ -63471,14 +63471,14 @@
     "taskId": "hest_luad",
     "value": 0.5482,
     "source": "hest",
-    "rank": 15
+    "rank": 14
   },
   {
     "modelId": "hkust_gpfm",
     "taskId": "hest_luad",
     "value": 0.5472,
     "source": "hest",
-    "rank": 16
+    "rank": 15
   },
   {
     "modelId": "bioptimus_h0_mini",
@@ -63499,7 +63499,7 @@
     "taskId": "hest_lymph_idc",
     "value": 0.2371,
     "source": "hest",
-    "rank": 32
+    "rank": 24
   },
   {
     "modelId": "bioptimus_h0_mini",
@@ -76274,7 +76274,7 @@
     "sourceUrl": "https://cdn.prod.website-files.com/67adb01f31489469b513304a/6a74e2f9f1d4aef06489a3f1_RudolfV_2_260806.pdf",
     "protocol": "Table 1; CLS+mean patch features; official PCA-256 ridge protocol; reported percentages divided by 100.",
     "retrievedAt": "2026-12-01",
-    "rank": 17
+    "rank": 16
   },
   {
     "modelId": "aignostics_rudolfv_2_s",
@@ -76304,7 +76304,7 @@
     "sourceUrl": "https://cdn.prod.website-files.com/67adb01f31489469b513304a/6a74e2f9f1d4aef06489a3f1_RudolfV_2_260806.pdf",
     "protocol": "Table 1; CLS+mean patch features; official PCA-256 ridge protocol; reported percentages divided by 100.",
     "retrievedAt": "2026-12-01",
-    "rank": 11
+    "rank": 9
   },
   {
     "modelId": "aignostics_rudolfv_2_s",
@@ -76574,7 +76574,7 @@
     "sourceUrl": "https://huggingface.co/slideflow-labs/mettle-1",
     "protocol": "Model card; refined CLS+mean (3072D), PCA-256 ridge, 50 genes, official splits.",
     "retrievedAt": "2026-12-01",
-    "rank": 14
+    "rank": 12
   },
   {
     "modelId": "slideflow_mettle_1",
@@ -76602,7 +76602,7 @@
     "value": 0.86521,
     "source": "pathorob",
     "sourceUrl": "https://huggingface.co/slideflow-labs/mettle-1",
-    "protocol": "Pre-release model card; refined CLS+mean (3072D). Point estimate; benchmark-informed development, not independent holdout.",
+    "protocol": "Model card; refined CLS+mean (3072D). Point estimate; benchmark-informed development, not independent holdout.",
     "retrievedAt": "2026-12-01",
     "rank": 2
   },
@@ -76612,7 +76612,7 @@
     "value": 0.93859,
     "source": "pathorob",
     "sourceUrl": "https://huggingface.co/slideflow-labs/mettle-1",
-    "protocol": "Pre-release model card; refined CLS+mean (3072D). Point estimate; benchmark-informed development, not independent holdout.",
+    "protocol": "Model card; refined CLS+mean (3072D). Point estimate; benchmark-informed development, not independent holdout.",
     "retrievedAt": "2026-12-01",
     "rank": 2
   },
@@ -76622,729 +76622,9 @@
     "value": 0.96302,
     "source": "pathorob",
     "sourceUrl": "https://huggingface.co/slideflow-labs/mettle-1",
-    "protocol": "Pre-release model card; refined CLS+mean (3072D). Point estimate; benchmark-informed development, not independent holdout.",
+    "protocol": "Model card; refined CLS+mean (3072D). Point estimate; benchmark-informed development, not independent holdout.",
     "retrievedAt": "2026-12-01",
     "rank": 4
-  },
-  {
-    "modelId": "eth_distillpath_ks16_virchow2",
-    "taskId": "hest_idc",
-    "value": 0.569,
-    "source": "hest",
-    "sourceUrl": "https://arxiv.org/abs/2608.17872v1",
-    "protocol": "Table 13; final 50k-step checkpoint, CLS features, PCA-256 ridge, official nine-task protocol.",
-    "retrievedAt": "2026-12-01",
-    "rank": 16
-  },
-  {
-    "modelId": "eth_distillpath_ks16_virchow2",
-    "taskId": "hest_prad",
-    "value": 0.357,
-    "source": "hest",
-    "sourceUrl": "https://arxiv.org/abs/2608.17872v1",
-    "protocol": "Table 13; final 50k-step checkpoint, CLS features, PCA-256 ridge, official nine-task protocol.",
-    "retrievedAt": "2026-12-01",
-    "rank": 14
-  },
-  {
-    "modelId": "eth_distillpath_ks16_virchow2",
-    "taskId": "hest_paad",
-    "value": 0.45,
-    "source": "hest",
-    "sourceUrl": "https://arxiv.org/abs/2608.17872v1",
-    "protocol": "Table 13; final 50k-step checkpoint, CLS features, PCA-256 ridge, official nine-task protocol.",
-    "retrievedAt": "2026-12-01",
-    "rank": 24
-  },
-  {
-    "modelId": "eth_distillpath_ks16_virchow2",
-    "taskId": "hest_skcm",
-    "value": 0.508,
-    "source": "hest",
-    "sourceUrl": "https://arxiv.org/abs/2608.17872v1",
-    "protocol": "Table 13; final 50k-step checkpoint, CLS features, PCA-256 ridge, official nine-task protocol.",
-    "retrievedAt": "2026-12-01",
-    "rank": 36
-  },
-  {
-    "modelId": "eth_distillpath_ks16_virchow2",
-    "taskId": "hest_coad",
-    "value": 0.263,
-    "source": "hest",
-    "sourceUrl": "https://arxiv.org/abs/2608.17872v1",
-    "protocol": "Table 13; final 50k-step checkpoint, CLS features, PCA-256 ridge, official nine-task protocol.",
-    "retrievedAt": "2026-12-01",
-    "rank": 18
-  },
-  {
-    "modelId": "eth_distillpath_ks16_virchow2",
-    "taskId": "hest_read",
-    "value": 0.147,
-    "source": "hest",
-    "sourceUrl": "https://arxiv.org/abs/2608.17872v1",
-    "protocol": "Table 13; final 50k-step checkpoint, CLS features, PCA-256 ridge, official nine-task protocol.",
-    "retrievedAt": "2026-12-01",
-    "rank": 29
-  },
-  {
-    "modelId": "eth_distillpath_ks16_virchow2",
-    "taskId": "hest_ccrcc",
-    "value": 0.264,
-    "source": "hest",
-    "sourceUrl": "https://arxiv.org/abs/2608.17872v1",
-    "protocol": "Table 13; final 50k-step checkpoint, CLS features, PCA-256 ridge, official nine-task protocol.",
-    "retrievedAt": "2026-12-01",
-    "rank": 9
-  },
-  {
-    "modelId": "eth_distillpath_ks16_virchow2",
-    "taskId": "hest_luad",
-    "value": 0.531,
-    "source": "hest",
-    "sourceUrl": "https://arxiv.org/abs/2608.17872v1",
-    "protocol": "Table 13; final 50k-step checkpoint, CLS features, PCA-256 ridge, official nine-task protocol.",
-    "retrievedAt": "2026-12-01",
-    "rank": 27
-  },
-  {
-    "modelId": "eth_distillpath_ks16_virchow2",
-    "taskId": "hest_lymph_idc",
-    "value": 0.254,
-    "source": "hest",
-    "sourceUrl": "https://arxiv.org/abs/2608.17872v1",
-    "protocol": "Table 13; final 50k-step checkpoint, CLS features, PCA-256 ridge, official nine-task protocol.",
-    "retrievedAt": "2026-12-01",
-    "rank": 19
-  },
-  {
-    "modelId": "eth_distillpath_ks16_hopt0",
-    "taskId": "hest_idc",
-    "value": 0.554,
-    "source": "hest",
-    "sourceUrl": "https://arxiv.org/abs/2608.17872v1",
-    "protocol": "Table 13; final 50k-step checkpoint, CLS features, PCA-256 ridge, official nine-task protocol.",
-    "retrievedAt": "2026-12-01",
-    "rank": 20
-  },
-  {
-    "modelId": "eth_distillpath_ks16_hopt0",
-    "taskId": "hest_prad",
-    "value": 0.349,
-    "source": "hest",
-    "sourceUrl": "https://arxiv.org/abs/2608.17872v1",
-    "protocol": "Table 13; final 50k-step checkpoint, CLS features, PCA-256 ridge, official nine-task protocol.",
-    "retrievedAt": "2026-12-01",
-    "rank": 21
-  },
-  {
-    "modelId": "eth_distillpath_ks16_hopt0",
-    "taskId": "hest_paad",
-    "value": 0.458,
-    "source": "hest",
-    "sourceUrl": "https://arxiv.org/abs/2608.17872v1",
-    "protocol": "Table 13; final 50k-step checkpoint, CLS features, PCA-256 ridge, official nine-task protocol.",
-    "retrievedAt": "2026-12-01",
-    "rank": 20
-  },
-  {
-    "modelId": "eth_distillpath_ks16_hopt0",
-    "taskId": "hest_skcm",
-    "value": 0.554,
-    "source": "hest",
-    "sourceUrl": "https://arxiv.org/abs/2608.17872v1",
-    "protocol": "Table 13; final 50k-step checkpoint, CLS features, PCA-256 ridge, official nine-task protocol.",
-    "retrievedAt": "2026-12-01",
-    "rank": 26
-  },
-  {
-    "modelId": "eth_distillpath_ks16_hopt0",
-    "taskId": "hest_coad",
-    "value": 0.261,
-    "source": "hest",
-    "sourceUrl": "https://arxiv.org/abs/2608.17872v1",
-    "protocol": "Table 13; final 50k-step checkpoint, CLS features, PCA-256 ridge, official nine-task protocol.",
-    "retrievedAt": "2026-12-01",
-    "rank": 21
-  },
-  {
-    "modelId": "eth_distillpath_ks16_hopt0",
-    "taskId": "hest_read",
-    "value": 0.177,
-    "source": "hest",
-    "sourceUrl": "https://arxiv.org/abs/2608.17872v1",
-    "protocol": "Table 13; final 50k-step checkpoint, CLS features, PCA-256 ridge, official nine-task protocol.",
-    "retrievedAt": "2026-12-01",
-    "rank": 15
-  },
-  {
-    "modelId": "eth_distillpath_ks16_hopt0",
-    "taskId": "hest_ccrcc",
-    "value": 0.228,
-    "source": "hest",
-    "sourceUrl": "https://arxiv.org/abs/2608.17872v1",
-    "protocol": "Table 13; final 50k-step checkpoint, CLS features, PCA-256 ridge, official nine-task protocol.",
-    "retrievedAt": "2026-12-01",
-    "rank": 28
-  },
-  {
-    "modelId": "eth_distillpath_ks16_hopt0",
-    "taskId": "hest_luad",
-    "value": 0.546,
-    "source": "hest",
-    "sourceUrl": "https://arxiv.org/abs/2608.17872v1",
-    "protocol": "Table 13; final 50k-step checkpoint, CLS features, PCA-256 ridge, official nine-task protocol.",
-    "retrievedAt": "2026-12-01",
-    "rank": 19
-  },
-  {
-    "modelId": "eth_distillpath_ks16_hopt0",
-    "taskId": "hest_lymph_idc",
-    "value": 0.256,
-    "source": "hest",
-    "sourceUrl": "https://arxiv.org/abs/2608.17872v1",
-    "protocol": "Table 13; final 50k-step checkpoint, CLS features, PCA-256 ridge, official nine-task protocol.",
-    "retrievedAt": "2026-12-01",
-    "rank": 15
-  },
-  {
-    "modelId": "eth_distillpath_ks16_h0mini",
-    "taskId": "hest_idc",
-    "value": 0.573,
-    "source": "hest",
-    "sourceUrl": "https://arxiv.org/abs/2608.17872v1",
-    "protocol": "Table 13; final 50k-step checkpoint, CLS features, PCA-256 ridge, official nine-task protocol.",
-    "retrievedAt": "2026-12-01",
-    "rank": 14
-  },
-  {
-    "modelId": "eth_distillpath_ks16_h0mini",
-    "taskId": "hest_prad",
-    "value": 0.361,
-    "source": "hest",
-    "sourceUrl": "https://arxiv.org/abs/2608.17872v1",
-    "protocol": "Table 13; final 50k-step checkpoint, CLS features, PCA-256 ridge, official nine-task protocol.",
-    "retrievedAt": "2026-12-01",
-    "rank": 12
-  },
-  {
-    "modelId": "eth_distillpath_ks16_h0mini",
-    "taskId": "hest_paad",
-    "value": 0.489,
-    "source": "hest",
-    "sourceUrl": "https://arxiv.org/abs/2608.17872v1",
-    "protocol": "Table 13; final 50k-step checkpoint, CLS features, PCA-256 ridge, official nine-task protocol.",
-    "retrievedAt": "2026-12-01",
-    "rank": 11
-  },
-  {
-    "modelId": "eth_distillpath_ks16_h0mini",
-    "taskId": "hest_skcm",
-    "value": 0.561,
-    "source": "hest",
-    "sourceUrl": "https://arxiv.org/abs/2608.17872v1",
-    "protocol": "Table 13; final 50k-step checkpoint, CLS features, PCA-256 ridge, official nine-task protocol.",
-    "retrievedAt": "2026-12-01",
-    "rank": 22
-  },
-  {
-    "modelId": "eth_distillpath_ks16_h0mini",
-    "taskId": "hest_coad",
-    "value": 0.277,
-    "source": "hest",
-    "sourceUrl": "https://arxiv.org/abs/2608.17872v1",
-    "protocol": "Table 13; final 50k-step checkpoint, CLS features, PCA-256 ridge, official nine-task protocol.",
-    "retrievedAt": "2026-12-01",
-    "rank": 15
-  },
-  {
-    "modelId": "eth_distillpath_ks16_h0mini",
-    "taskId": "hest_read",
-    "value": 0.165,
-    "source": "hest",
-    "sourceUrl": "https://arxiv.org/abs/2608.17872v1",
-    "protocol": "Table 13; final 50k-step checkpoint, CLS features, PCA-256 ridge, official nine-task protocol.",
-    "retrievedAt": "2026-12-01",
-    "rank": 18
-  },
-  {
-    "modelId": "eth_distillpath_ks16_h0mini",
-    "taskId": "hest_ccrcc",
-    "value": 0.272,
-    "source": "hest",
-    "sourceUrl": "https://arxiv.org/abs/2608.17872v1",
-    "protocol": "Table 13; final 50k-step checkpoint, CLS features, PCA-256 ridge, official nine-task protocol.",
-    "retrievedAt": "2026-12-01",
-    "rank": 3
-  },
-  {
-    "modelId": "eth_distillpath_ks16_h0mini",
-    "taskId": "hest_luad",
-    "value": 0.534,
-    "source": "hest",
-    "sourceUrl": "https://arxiv.org/abs/2608.17872v1",
-    "protocol": "Table 13; final 50k-step checkpoint, CLS features, PCA-256 ridge, official nine-task protocol.",
-    "retrievedAt": "2026-12-01",
-    "rank": 24
-  },
-  {
-    "modelId": "eth_distillpath_ks16_h0mini",
-    "taskId": "hest_lymph_idc",
-    "value": 0.255,
-    "source": "hest",
-    "sourceUrl": "https://arxiv.org/abs/2608.17872v1",
-    "protocol": "Table 13; final 50k-step checkpoint, CLS features, PCA-256 ridge, official nine-task protocol.",
-    "retrievedAt": "2026-12-01",
-    "rank": 17
-  },
-  {
-    "modelId": "eth_distillpath_ks16_uni2h",
-    "taskId": "hest_idc",
-    "value": 0.562,
-    "source": "hest",
-    "sourceUrl": "https://arxiv.org/abs/2608.17872v1",
-    "protocol": "Table 13; final 50k-step checkpoint, CLS features, PCA-256 ridge, official nine-task protocol.",
-    "retrievedAt": "2026-12-01",
-    "rank": 18
-  },
-  {
-    "modelId": "eth_distillpath_ks16_uni2h",
-    "taskId": "hest_prad",
-    "value": 0.365,
-    "source": "hest",
-    "sourceUrl": "https://arxiv.org/abs/2608.17872v1",
-    "protocol": "Table 13; final 50k-step checkpoint, CLS features, PCA-256 ridge, official nine-task protocol.",
-    "retrievedAt": "2026-12-01",
-    "rank": 10
-  },
-  {
-    "modelId": "eth_distillpath_ks16_uni2h",
-    "taskId": "hest_paad",
-    "value": 0.442,
-    "source": "hest",
-    "sourceUrl": "https://arxiv.org/abs/2608.17872v1",
-    "protocol": "Table 13; final 50k-step checkpoint, CLS features, PCA-256 ridge, official nine-task protocol.",
-    "retrievedAt": "2026-12-01",
-    "rank": 28
-  },
-  {
-    "modelId": "eth_distillpath_ks16_uni2h",
-    "taskId": "hest_skcm",
-    "value": 0.571,
-    "source": "hest",
-    "sourceUrl": "https://arxiv.org/abs/2608.17872v1",
-    "protocol": "Table 13; final 50k-step checkpoint, CLS features, PCA-256 ridge, official nine-task protocol.",
-    "retrievedAt": "2026-12-01",
-    "rank": 20
-  },
-  {
-    "modelId": "eth_distillpath_ks16_uni2h",
-    "taskId": "hest_coad",
-    "value": 0.243,
-    "source": "hest",
-    "sourceUrl": "https://arxiv.org/abs/2608.17872v1",
-    "protocol": "Table 13; final 50k-step checkpoint, CLS features, PCA-256 ridge, official nine-task protocol.",
-    "retrievedAt": "2026-12-01",
-    "rank": 33
-  },
-  {
-    "modelId": "eth_distillpath_ks16_uni2h",
-    "taskId": "hest_read",
-    "value": 0.151,
-    "source": "hest",
-    "sourceUrl": "https://arxiv.org/abs/2608.17872v1",
-    "protocol": "Table 13; final 50k-step checkpoint, CLS features, PCA-256 ridge, official nine-task protocol.",
-    "retrievedAt": "2026-12-01",
-    "rank": 27
-  },
-  {
-    "modelId": "eth_distillpath_ks16_uni2h",
-    "taskId": "hest_ccrcc",
-    "value": 0.248,
-    "source": "hest",
-    "sourceUrl": "https://arxiv.org/abs/2608.17872v1",
-    "protocol": "Table 13; final 50k-step checkpoint, CLS features, PCA-256 ridge, official nine-task protocol.",
-    "retrievedAt": "2026-12-01",
-    "rank": 17
-  },
-  {
-    "modelId": "eth_distillpath_ks16_uni2h",
-    "taskId": "hest_luad",
-    "value": 0.534,
-    "source": "hest",
-    "sourceUrl": "https://arxiv.org/abs/2608.17872v1",
-    "protocol": "Table 13; final 50k-step checkpoint, CLS features, PCA-256 ridge, official nine-task protocol.",
-    "retrievedAt": "2026-12-01",
-    "rank": 24
-  },
-  {
-    "modelId": "eth_distillpath_ks16_uni2h",
-    "taskId": "hest_lymph_idc",
-    "value": 0.258,
-    "source": "hest",
-    "sourceUrl": "https://arxiv.org/abs/2608.17872v1",
-    "protocol": "Table 13; final 50k-step checkpoint, CLS features, PCA-256 ridge, official nine-task protocol.",
-    "retrievedAt": "2026-12-01",
-    "rank": 13
-  },
-  {
-    "modelId": "eth_distillpath_is16_virchow2",
-    "taskId": "hest_idc",
-    "value": 0.54,
-    "source": "hest",
-    "sourceUrl": "https://arxiv.org/abs/2608.17872v1",
-    "protocol": "Table 13; final 50k-step checkpoint, CLS features, PCA-256 ridge, official nine-task protocol.",
-    "retrievedAt": "2026-12-01",
-    "rank": 27
-  },
-  {
-    "modelId": "eth_distillpath_is16_virchow2",
-    "taskId": "hest_prad",
-    "value": 0.342,
-    "source": "hest",
-    "sourceUrl": "https://arxiv.org/abs/2608.17872v1",
-    "protocol": "Table 13; final 50k-step checkpoint, CLS features, PCA-256 ridge, official nine-task protocol.",
-    "retrievedAt": "2026-12-01",
-    "rank": 26
-  },
-  {
-    "modelId": "eth_distillpath_is16_virchow2",
-    "taskId": "hest_paad",
-    "value": 0.43,
-    "source": "hest",
-    "sourceUrl": "https://arxiv.org/abs/2608.17872v1",
-    "protocol": "Table 13; final 50k-step checkpoint, CLS features, PCA-256 ridge, official nine-task protocol.",
-    "retrievedAt": "2026-12-01",
-    "rank": 32
-  },
-  {
-    "modelId": "eth_distillpath_is16_virchow2",
-    "taskId": "hest_skcm",
-    "value": 0.528,
-    "source": "hest",
-    "sourceUrl": "https://arxiv.org/abs/2608.17872v1",
-    "protocol": "Table 13; final 50k-step checkpoint, CLS features, PCA-256 ridge, official nine-task protocol.",
-    "retrievedAt": "2026-12-01",
-    "rank": 32
-  },
-  {
-    "modelId": "eth_distillpath_is16_virchow2",
-    "taskId": "hest_coad",
-    "value": 0.254,
-    "source": "hest",
-    "sourceUrl": "https://arxiv.org/abs/2608.17872v1",
-    "protocol": "Table 13; final 50k-step checkpoint, CLS features, PCA-256 ridge, official nine-task protocol.",
-    "retrievedAt": "2026-12-01",
-    "rank": 24
-  },
-  {
-    "modelId": "eth_distillpath_is16_virchow2",
-    "taskId": "hest_read",
-    "value": 0.134,
-    "source": "hest",
-    "sourceUrl": "https://arxiv.org/abs/2608.17872v1",
-    "protocol": "Table 13; final 50k-step checkpoint, CLS features, PCA-256 ridge, official nine-task protocol.",
-    "retrievedAt": "2026-12-01",
-    "rank": 33
-  },
-  {
-    "modelId": "eth_distillpath_is16_virchow2",
-    "taskId": "hest_ccrcc",
-    "value": 0.225,
-    "source": "hest",
-    "sourceUrl": "https://arxiv.org/abs/2608.17872v1",
-    "protocol": "Table 13; final 50k-step checkpoint, CLS features, PCA-256 ridge, official nine-task protocol.",
-    "retrievedAt": "2026-12-01",
-    "rank": 30
-  },
-  {
-    "modelId": "eth_distillpath_is16_virchow2",
-    "taskId": "hest_luad",
-    "value": 0.529,
-    "source": "hest",
-    "sourceUrl": "https://arxiv.org/abs/2608.17872v1",
-    "protocol": "Table 13; final 50k-step checkpoint, CLS features, PCA-256 ridge, official nine-task protocol.",
-    "retrievedAt": "2026-12-01",
-    "rank": 28
-  },
-  {
-    "modelId": "eth_distillpath_is16_virchow2",
-    "taskId": "hest_lymph_idc",
-    "value": 0.24,
-    "source": "hest",
-    "sourceUrl": "https://arxiv.org/abs/2608.17872v1",
-    "protocol": "Table 13; final 50k-step checkpoint, CLS features, PCA-256 ridge, official nine-task protocol.",
-    "retrievedAt": "2026-12-01",
-    "rank": 30
-  },
-  {
-    "modelId": "eth_distillpath_is16_hopt0",
-    "taskId": "hest_idc",
-    "value": 0.538,
-    "source": "hest",
-    "sourceUrl": "https://arxiv.org/abs/2608.17872v1",
-    "protocol": "Table 13; final 50k-step checkpoint, CLS features, PCA-256 ridge, official nine-task protocol.",
-    "retrievedAt": "2026-12-01",
-    "rank": 28
-  },
-  {
-    "modelId": "eth_distillpath_is16_hopt0",
-    "taskId": "hest_prad",
-    "value": 0.323,
-    "source": "hest",
-    "sourceUrl": "https://arxiv.org/abs/2608.17872v1",
-    "protocol": "Table 13; final 50k-step checkpoint, CLS features, PCA-256 ridge, official nine-task protocol.",
-    "retrievedAt": "2026-12-01",
-    "rank": 33
-  },
-  {
-    "modelId": "eth_distillpath_is16_hopt0",
-    "taskId": "hest_paad",
-    "value": 0.453,
-    "source": "hest",
-    "sourceUrl": "https://arxiv.org/abs/2608.17872v1",
-    "protocol": "Table 13; final 50k-step checkpoint, CLS features, PCA-256 ridge, official nine-task protocol.",
-    "retrievedAt": "2026-12-01",
-    "rank": 22
-  },
-  {
-    "modelId": "eth_distillpath_is16_hopt0",
-    "taskId": "hest_skcm",
-    "value": 0.557,
-    "source": "hest",
-    "sourceUrl": "https://arxiv.org/abs/2608.17872v1",
-    "protocol": "Table 13; final 50k-step checkpoint, CLS features, PCA-256 ridge, official nine-task protocol.",
-    "retrievedAt": "2026-12-01",
-    "rank": 23
-  },
-  {
-    "modelId": "eth_distillpath_is16_hopt0",
-    "taskId": "hest_coad",
-    "value": 0.248,
-    "source": "hest",
-    "sourceUrl": "https://arxiv.org/abs/2608.17872v1",
-    "protocol": "Table 13; final 50k-step checkpoint, CLS features, PCA-256 ridge, official nine-task protocol.",
-    "retrievedAt": "2026-12-01",
-    "rank": 30
-  },
-  {
-    "modelId": "eth_distillpath_is16_hopt0",
-    "taskId": "hest_read",
-    "value": 0.141,
-    "source": "hest",
-    "sourceUrl": "https://arxiv.org/abs/2608.17872v1",
-    "protocol": "Table 13; final 50k-step checkpoint, CLS features, PCA-256 ridge, official nine-task protocol.",
-    "retrievedAt": "2026-12-01",
-    "rank": 31
-  },
-  {
-    "modelId": "eth_distillpath_is16_hopt0",
-    "taskId": "hest_ccrcc",
-    "value": 0.234,
-    "source": "hest",
-    "sourceUrl": "https://arxiv.org/abs/2608.17872v1",
-    "protocol": "Table 13; final 50k-step checkpoint, CLS features, PCA-256 ridge, official nine-task protocol.",
-    "retrievedAt": "2026-12-01",
-    "rank": 25
-  },
-  {
-    "modelId": "eth_distillpath_is16_hopt0",
-    "taskId": "hest_luad",
-    "value": 0.523,
-    "source": "hest",
-    "sourceUrl": "https://arxiv.org/abs/2608.17872v1",
-    "protocol": "Table 13; final 50k-step checkpoint, CLS features, PCA-256 ridge, official nine-task protocol.",
-    "retrievedAt": "2026-12-01",
-    "rank": 30
-  },
-  {
-    "modelId": "eth_distillpath_is16_hopt0",
-    "taskId": "hest_lymph_idc",
-    "value": 0.253,
-    "source": "hest",
-    "sourceUrl": "https://arxiv.org/abs/2608.17872v1",
-    "protocol": "Table 13; final 50k-step checkpoint, CLS features, PCA-256 ridge, official nine-task protocol.",
-    "retrievedAt": "2026-12-01",
-    "rank": 20
-  },
-  {
-    "modelId": "eth_distillpath_is16_h0mini",
-    "taskId": "hest_idc",
-    "value": 0.553,
-    "source": "hest",
-    "sourceUrl": "https://arxiv.org/abs/2608.17872v1",
-    "protocol": "Table 13; final 50k-step checkpoint, CLS features, PCA-256 ridge, official nine-task protocol.",
-    "retrievedAt": "2026-12-01",
-    "rank": 22
-  },
-  {
-    "modelId": "eth_distillpath_is16_h0mini",
-    "taskId": "hest_prad",
-    "value": 0.34,
-    "source": "hest",
-    "sourceUrl": "https://arxiv.org/abs/2608.17872v1",
-    "protocol": "Table 13; final 50k-step checkpoint, CLS features, PCA-256 ridge, official nine-task protocol.",
-    "retrievedAt": "2026-12-01",
-    "rank": 28
-  },
-  {
-    "modelId": "eth_distillpath_is16_h0mini",
-    "taskId": "hest_paad",
-    "value": 0.474,
-    "source": "hest",
-    "sourceUrl": "https://arxiv.org/abs/2608.17872v1",
-    "protocol": "Table 13; final 50k-step checkpoint, CLS features, PCA-256 ridge, official nine-task protocol.",
-    "retrievedAt": "2026-12-01",
-    "rank": 15
-  },
-  {
-    "modelId": "eth_distillpath_is16_h0mini",
-    "taskId": "hest_skcm",
-    "value": 0.584,
-    "source": "hest",
-    "sourceUrl": "https://arxiv.org/abs/2608.17872v1",
-    "protocol": "Table 13; final 50k-step checkpoint, CLS features, PCA-256 ridge, official nine-task protocol.",
-    "retrievedAt": "2026-12-01",
-    "rank": 14
-  },
-  {
-    "modelId": "eth_distillpath_is16_h0mini",
-    "taskId": "hest_coad",
-    "value": 0.247,
-    "source": "hest",
-    "sourceUrl": "https://arxiv.org/abs/2608.17872v1",
-    "protocol": "Table 13; final 50k-step checkpoint, CLS features, PCA-256 ridge, official nine-task protocol.",
-    "retrievedAt": "2026-12-01",
-    "rank": 32
-  },
-  {
-    "modelId": "eth_distillpath_is16_h0mini",
-    "taskId": "hest_read",
-    "value": 0.14,
-    "source": "hest",
-    "sourceUrl": "https://arxiv.org/abs/2608.17872v1",
-    "protocol": "Table 13; final 50k-step checkpoint, CLS features, PCA-256 ridge, official nine-task protocol.",
-    "retrievedAt": "2026-12-01",
-    "rank": 32
-  },
-  {
-    "modelId": "eth_distillpath_is16_h0mini",
-    "taskId": "hest_ccrcc",
-    "value": 0.252,
-    "source": "hest",
-    "sourceUrl": "https://arxiv.org/abs/2608.17872v1",
-    "protocol": "Table 13; final 50k-step checkpoint, CLS features, PCA-256 ridge, official nine-task protocol.",
-    "retrievedAt": "2026-12-01",
-    "rank": 16
-  },
-  {
-    "modelId": "eth_distillpath_is16_h0mini",
-    "taskId": "hest_luad",
-    "value": 0.55,
-    "source": "hest",
-    "sourceUrl": "https://arxiv.org/abs/2608.17872v1",
-    "protocol": "Table 13; final 50k-step checkpoint, CLS features, PCA-256 ridge, official nine-task protocol.",
-    "retrievedAt": "2026-12-01",
-    "rank": 14
-  },
-  {
-    "modelId": "eth_distillpath_is16_h0mini",
-    "taskId": "hest_lymph_idc",
-    "value": 0.251,
-    "source": "hest",
-    "sourceUrl": "https://arxiv.org/abs/2608.17872v1",
-    "protocol": "Table 13; final 50k-step checkpoint, CLS features, PCA-256 ridge, official nine-task protocol.",
-    "retrievedAt": "2026-12-01",
-    "rank": 21
-  },
-  {
-    "modelId": "eth_distillpath_is16_uni2h",
-    "taskId": "hest_idc",
-    "value": 0.534,
-    "source": "hest",
-    "sourceUrl": "https://arxiv.org/abs/2608.17872v1",
-    "protocol": "Table 13; final 50k-step checkpoint, CLS features, PCA-256 ridge, official nine-task protocol.",
-    "retrievedAt": "2026-12-01",
-    "rank": 31
-  },
-  {
-    "modelId": "eth_distillpath_is16_uni2h",
-    "taskId": "hest_prad",
-    "value": 0.352,
-    "source": "hest",
-    "sourceUrl": "https://arxiv.org/abs/2608.17872v1",
-    "protocol": "Table 13; final 50k-step checkpoint, CLS features, PCA-256 ridge, official nine-task protocol.",
-    "retrievedAt": "2026-12-01",
-    "rank": 20
-  },
-  {
-    "modelId": "eth_distillpath_is16_uni2h",
-    "taskId": "hest_paad",
-    "value": 0.428,
-    "source": "hest",
-    "sourceUrl": "https://arxiv.org/abs/2608.17872v1",
-    "protocol": "Table 13; final 50k-step checkpoint, CLS features, PCA-256 ridge, official nine-task protocol.",
-    "retrievedAt": "2026-12-01",
-    "rank": 33
-  },
-  {
-    "modelId": "eth_distillpath_is16_uni2h",
-    "taskId": "hest_skcm",
-    "value": 0.556,
-    "source": "hest",
-    "sourceUrl": "https://arxiv.org/abs/2608.17872v1",
-    "protocol": "Table 13; final 50k-step checkpoint, CLS features, PCA-256 ridge, official nine-task protocol.",
-    "retrievedAt": "2026-12-01",
-    "rank": 24
-  },
-  {
-    "modelId": "eth_distillpath_is16_uni2h",
-    "taskId": "hest_coad",
-    "value": 0.261,
-    "source": "hest",
-    "sourceUrl": "https://arxiv.org/abs/2608.17872v1",
-    "protocol": "Table 13; final 50k-step checkpoint, CLS features, PCA-256 ridge, official nine-task protocol.",
-    "retrievedAt": "2026-12-01",
-    "rank": 21
-  },
-  {
-    "modelId": "eth_distillpath_is16_uni2h",
-    "taskId": "hest_read",
-    "value": 0.164,
-    "source": "hest",
-    "sourceUrl": "https://arxiv.org/abs/2608.17872v1",
-    "protocol": "Table 13; final 50k-step checkpoint, CLS features, PCA-256 ridge, official nine-task protocol.",
-    "retrievedAt": "2026-12-01",
-    "rank": 20
-  },
-  {
-    "modelId": "eth_distillpath_is16_uni2h",
-    "taskId": "hest_ccrcc",
-    "value": 0.209,
-    "source": "hest",
-    "sourceUrl": "https://arxiv.org/abs/2608.17872v1",
-    "protocol": "Table 13; final 50k-step checkpoint, CLS features, PCA-256 ridge, official nine-task protocol.",
-    "retrievedAt": "2026-12-01",
-    "rank": 36
-  },
-  {
-    "modelId": "eth_distillpath_is16_uni2h",
-    "taskId": "hest_luad",
-    "value": 0.528,
-    "source": "hest",
-    "sourceUrl": "https://arxiv.org/abs/2608.17872v1",
-    "protocol": "Table 13; final 50k-step checkpoint, CLS features, PCA-256 ridge, official nine-task protocol.",
-    "retrievedAt": "2026-12-01",
-    "rank": 29
-  },
-  {
-    "modelId": "eth_distillpath_is16_uni2h",
-    "taskId": "hest_lymph_idc",
-    "value": 0.247,
-    "source": "hest",
-    "sourceUrl": "https://arxiv.org/abs/2608.17872v1",
-    "protocol": "Table 13; final 50k-step checkpoint, CLS features, PCA-256 ridge, official nine-task protocol.",
-    "retrievedAt": "2026-12-01",
-    "rank": 25
   },
   {
     "modelId": "waiv_mascaret",
