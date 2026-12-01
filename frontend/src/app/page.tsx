@@ -10,7 +10,7 @@
 import Link from "next/link";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
-import { Trophy, Database, BarChart3, Award, Globe } from "lucide-react";
+import { Trophy, Database, BarChart3 } from "lucide-react";
 
 import modelsData from "@/data/models.json";
 import tasksData from "@/data/tasks.json";
@@ -67,17 +67,6 @@ export default function HomePage() {
       topModels: getTopModels(benchmark.id, 4),
     }));
 
-  // Medals by unique-rank position: tied models share the same medal,
-  // and the next distinct rank moves to the next medal slot.
-  // e.g. THUNDER ranks [1,2,2,4] → unique slots [🥇,🥈,🥉] → rank4 gets 🥉
-  // e.g. normal ranks [1,2,3,4] → unique slots [🥇,🥈,🥉,🍫]
-  const SLOT_MEDALS: string[] = ["🥇", "🥈", "🥉", "🍫"];
-  const getMedal = (rank: number, topModels: { rank: number }[]) => {
-    const uniqueRanks = [...new Set(topModels.map(e => e.rank))];
-    const slotIndex = uniqueRanks.indexOf(rank);
-    return SLOT_MEDALS[slotIndex] ?? "🍫";
-  };
-
   // Podium Card Component (shows top 3 with medals)
   const PodiumCard = ({ benchmark, topModels }: { benchmark: Benchmark; topModels: ReturnType<typeof getTopModels> }) => {
     if (topModels.length === 0) return null;
@@ -86,7 +75,7 @@ export default function HomePage() {
       <Card>
         <CardHeader className="pb-2">
           <CardTitle className="text-sm font-medium text-muted-foreground">
-            {benchmark.shortName}
+            <Link href={`/benchmarks/${benchmark.id}`} className="hover:text-primary">{benchmark.shortName} ↗</Link>
             {(benchmark.id === "pathorob" ||
               benchmark.id === "plism" ||
               benchmark.id === "croma") && (
@@ -97,7 +86,7 @@ export default function HomePage() {
         <CardContent className="space-y-1.5">
           {topModels.map((entry) => (
             <div key={entry.modelId} className="flex items-center gap-2">
-              <span className="text-base">{getMedal(entry.rank, topModels)}</span>
+              <span className={`flex h-6 w-6 shrink-0 items-center justify-center rounded-full text-xs font-semibold tabular-nums ${entry.rank === 1 ? "bg-[#FF5A60]/10 text-[#b92f44]" : "bg-hematoxylin-50 text-muted-foreground"}`}>{entry.rank}</span>
               <Link
                 href={`/models/${entry.modelId}`}
                 className="text-sm font-medium text-primary hover:underline truncate"
@@ -113,28 +102,15 @@ export default function HomePage() {
 
   return (
     <div className="container mx-auto px-4 py-8">
-      {/* Hero Section */}
-      <section className="mb-12 text-center">
-        <h1 className="mb-4 text-2xl sm:text-3xl md:text-4xl font-bold tracking-tight">
-          Pathology Foundation Model Leaderboard
-        </h1>
-        <p className="mx-auto mb-8 max-w-2xl text-base sm:text-lg text-muted-foreground">
-          A centralized dashboard aggregating benchmark results to compare
-          pathology foundation models
-        </p>
-        <div className="flex flex-wrap items-center justify-center gap-4">
-          <Link href="/leaderboard">
-            <Button size="lg">
-              <Trophy className="mr-2 h-5 w-5" />
-              View Full Leaderboard
-            </Button>
-          </Link>
-          <Link href="/benchmarks">
-            <Button variant="outline" size="lg">
-              <Database className="mr-2 h-5 w-5" />
-              Data Sources
-            </Button>
-          </Link>
+      <section className="research-hero mb-8 overflow-hidden rounded-3xl border border-hematoxylin-200 bg-white p-7 sm:p-12 lg:p-16">
+        <div className="relative z-10 max-w-3xl">
+          <p className="mb-6 flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.18em] text-hematoxylin-600"><span className="h-2 w-2 rounded-full bg-[#FF5A60]" />Waiv · Open research</p>
+          <h1 className="max-w-2xl text-4xl font-semibold leading-[1.08] tracking-tight text-hematoxylin-900 sm:text-5xl lg:text-6xl">Pathology models,<br /><span className="text-primary">in perspective.</span></h1>
+          <p className="mt-6 max-w-xl text-base leading-relaxed text-muted-foreground sm:text-lg">Compare foundation models across independent benchmarks. Explore the results, understand the protocols, and find the evidence behind each score.</p>
+          <div className="mt-8 flex flex-wrap gap-3">
+            <Link href="/leaderboard"><Button size="lg">Explore the leaderboard <span className="ml-3">↗</span></Button></Link>
+            <Link href="/models"><Button variant="outline" size="lg">Browse models</Button></Link>
+          </div>
         </div>
       </section>
 
@@ -146,9 +122,9 @@ export default function HomePage() {
             <Database className="h-4 w-4 text-muted-foreground" />
           </CardHeader>
           <CardContent>
-            <div className="text-2xl font-bold">{stats.models}</div>
+            <div className="text-3xl font-semibold tracking-tight text-hematoxylin-800">{stats.models}</div>
             <p className="text-xs text-muted-foreground">
-              Foundation models evaluated
+              Foundation models cataloged
             </p>
           </CardContent>
         </Card>
@@ -158,7 +134,7 @@ export default function HomePage() {
             <BarChart3 className="h-4 w-4 text-muted-foreground" />
           </CardHeader>
           <CardContent>
-            <div className="text-2xl font-bold">{stats.tasks}</div>
+            <div className="text-3xl font-semibold tracking-tight text-hematoxylin-800">{stats.tasks}</div>
             <p className="text-xs text-muted-foreground">
               Benchmark tasks tracked
             </p>
@@ -170,7 +146,7 @@ export default function HomePage() {
             <Trophy className="h-4 w-4 text-muted-foreground" />
           </CardHeader>
           <CardContent>
-            <div className="text-2xl font-bold">{stats.benchmarks}</div>
+            <div className="text-3xl font-semibold tracking-tight text-hematoxylin-800">{stats.benchmarks}</div>
             <p className="text-xs text-muted-foreground">Data sources</p>
           </CardContent>
         </Card>
@@ -192,7 +168,7 @@ export default function HomePage() {
             </svg>
           </CardHeader>
           <CardContent>
-            <div className="text-2xl font-bold">{stats.organs}</div>
+            <div className="text-3xl font-semibold tracking-tight text-hematoxylin-800">{stats.organs}</div>
             <p className="text-xs text-muted-foreground">Tissue types covered</p>
           </CardContent>
         </Card>
@@ -200,13 +176,13 @@ export default function HomePage() {
 
       {/* Champion Board */}
       <section className="mb-12">
-        <div className="mb-6 text-center">
+        <div className="mb-6 flex flex-wrap items-end justify-between gap-3">
           <h2 className="inline-flex items-center gap-2 text-2xl font-bold">
-            <Award className="h-5 w-5 text-yellow-500" />
-            Champion Board
+            Benchmark leaders
           </h2>
+          <Link href="/benchmarks" className="text-sm font-medium text-primary hover:underline">Explore all benchmarks ↗</Link>
         </div>
-        <div className="grid gap-4 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5">
+        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
           {podiums.map(({ benchmark, topModels }) => (
             <PodiumCard key={benchmark.id} benchmark={benchmark} topModels={topModels} />
           ))}

@@ -38,6 +38,13 @@ jobs:
         working-directory: frontend
         run: npm ci
 
+      - name: Validate curated data and importer
+        run: python3 -m unittest discover -s scraper/tests -v
+
+      - name: Test scaling calculations
+        working-directory: frontend
+        run: npm test
+
       # Runs next build, which type-checks as part of the build.
       - name: Build
         working-directory: frontend

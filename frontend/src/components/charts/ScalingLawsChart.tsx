@@ -18,16 +18,9 @@ import {
   ALL_ROBUSTNESS_BENCHMARKS,
   DEFAULT_SELECTED_ROBUSTNESS,
 } from "@/lib/scalingLaws";
-import {
-  computePaddedDomains,
-  enrichDataWithLabels,
-  buildScatterLayer,
-  buildTextLabelLayers,
-  buildChartSpec,
-} from "@/lib/vegaSpecBuilder";
-import { useSetToggle, useBenchmarkAxisLabel } from "@/hooks";
+import { useSetToggle } from "@/hooks";
 import { MultiSelectDropdown } from "@/components/ui/multi-select-dropdown";
-import { VegaChart } from "@/components/charts/VegaChart";
+import { ScalingScatterPlot } from "./ScalingScatterPlot";
 import type { Model, Task, Result } from "@/types";
 
 interface ScalingLawsChartProps {
@@ -35,9 +28,6 @@ interface ScalingLawsChartProps {
   tasks: Task[];
   results: Result[];
 }
-
-const PARAMS_LEGEND_LABEL_EXPR =
-  "datum.value >= 1000 ? format(datum.value / 1000, '.1f') + 'B' : format(datum.value, '.0f') + 'M'";
 
 export function ScalingLawsChart({
   models,
@@ -54,18 +44,6 @@ export function ScalingLawsChart({
     { initialSelection: Array.from(DEFAULT_SELECTED_ROBUSTNESS) },
   );
   const [excludedModelIds, setExcludedModelIds] = useState<Set<string>>(new Set());
-
-  // -- Derived labels --
-  const xAxisLabel = useBenchmarkAxisLabel(
-    ALL_ROBUSTNESS_BENCHMARKS,
-    robust.selected,
-    "Average normalized robustness",
-  );
-  const yAxisLabel = useBenchmarkAxisLabel(
-    ALL_PERFORMANCE_BENCHMARKS,
-    perf.selected,
-    "Avg. norm. performance",
-  );
 
   // -- Data --
   const allDataPoints = useMemo(
@@ -104,66 +82,6 @@ export function ScalingLawsChart({
     () => allDataPoints.filter((d) => !excludedModelIds.has(d.modelId)),
     [allDataPoints, excludedModelIds],
   );
-
-  const paramRange = useMemo(() => {
-    if (dataPoints.length === 0) return { min: 100, max: 1000 };
-    const params = dataPoints.map((d) => d.params);
-    return { min: Math.min(...params), max: Math.max(...params) };
-  }, [dataPoints]);
-
-  // -- Domains --
-  const { xDomain, yDomain } = useMemo(
-    () =>
-      computePaddedDomains(
-        dataPoints.map((d) => d.robustness),
-        dataPoints.map((d) => d.performance),
-      ),
-    [dataPoints],
-  );
-
-  // -- Vega-Lite spec --
-  const spec = useMemo(() => {
-    if (dataPoints.length === 0) return null;
-
-    const labeled = enrichDataWithLabels(
-      dataPoints,
-      (d) => d.robustness,
-      (d) => d.performance,
-      xDomain,
-      yDomain,
-    );
-
-    const scatter = buildScatterLayer({
-      xField: "robustness",
-      yField: "performance",
-      xAxisTitle: xAxisLabel,
-      yAxisTitle: yAxisLabel,
-      xDomain,
-      yDomain,
-      xAxisFormat: ".2f",
-      yAxisFormat: ".2f",
-      sizeEncoding: {
-        field: "params",
-        domain: [paramRange.min, paramRange.max],
-        range: [50, 1200],
-        legendTitle: "Model size",
-        legendFormat: ".0f",
-        legendLabelExpr: PARAMS_LEGEND_LABEL_EXPR,
-      },
-      tooltipFields: [
-        { field: "modelName", type: "nominal", title: "Model" },
-        { field: "organization", type: "nominal", title: "Organization" },
-        { field: "robustness", type: "quantitative", title: "Robustness", format: ".3f" },
-        { field: "performance", type: "quantitative", title: "Performance", format: ".3f" },
-        { field: "paramsLabel", type: "nominal", title: "Params" },
-      ],
-    });
-
-    return buildChartSpec(labeled, [
-      scatter,
-      ...buildTextLabelLayers("robustness", "performance"),
-    ]);
-  }, [dataPoints, xAxisLabel, yAxisLabel, paramRange, xDomain, yDomain]);
 
   // -- Render --
   const hasValidSelections = perf.selected.size > 0 && robust.selected.size > 0;
@@ -217,17 +135,9 @@ export function ScalingLawsChart({
         <div className="flex h-[500px] items-center justify-center text-muted-foreground">
           No models with data for all selected benchmarks.
         </div>
-      ) : spec ? (
-        <>
-          <VegaChart spec={spec} className="w-full" />
-          <p className="mt-1 text-center text-xs text-muted-foreground">
-            Scroll to zoom, drag to pan. Double-click to reset.
-          </p>
-          <p className="mt-1 text-center text-sm text-muted-foreground">
-            {dataPoints.length} models with data for all selected benchmarks.
-          </p>
-        </>
-      ) : null}
+      ) : (
+        <ScalingScatterPlot points={dataPoints.map(p => ({ ...p, x: p.robustness }))} />
+      )}
     </div>
   );
 }

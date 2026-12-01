@@ -187,6 +187,10 @@ export interface Model {
   weightsUrl?: string;
   /** URL to pretraining dataset information */
   datasetUrl?: string;
+  /** Checkpoint scope, availability, and interpretation notes from primary sources. */
+  notes?: string;
+  /** Sources supporting metadata beyond the paper and weights links. */
+  metadataSources?: string[];
 }
 
 /**
@@ -262,6 +266,10 @@ export interface Result {
   ciLower?: number;
   /** Upper bound of the confidence interval (optional) */
   ciUpper?: number;
+  /** Exact publication or leaderboard supplying this result. */
+  sourceUrl?: string;
+  /** Representation and evaluation details needed to interpret this score. */
+  protocol?: string;
 }
 
 // =============================================================================

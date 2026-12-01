@@ -26,6 +26,8 @@ import { PLISMDetailedTable } from "@/components/tables/PLISMDetailedTable";
 import { PFMDenseBenchDetailedTable } from "@/components/tables/PFMDenseBenchDetailedTable";
 import { BCGustaffssonDetailedTable } from "@/components/tables/BCGustaffssonDetailedTable";
 import { CromaDetailedTable } from "@/components/tables/CromaDetailedTable";
+import { ResultSources } from "@/components/tables/ResultSources";
+import { ReportedEvaluations } from "@/components/tables/ReportedEvaluations";
 
 import modelsData from "@/data/models.json";
 import tasksData from "@/data/tasks.json";
@@ -228,6 +230,8 @@ export default async function BenchmarkDetailPage({ params }: { params: Promise<
           />
         </CardContent>
       </Card>
+      <ResultSources benchmarkId={id} />
+      <ReportedEvaluations benchmarkId={id} />
     </div>
   );
 }

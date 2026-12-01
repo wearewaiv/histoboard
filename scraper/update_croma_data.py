@@ -136,6 +136,8 @@ MODEL_KEY_MAP = {
     "Hibou-L": "hist_ai_hibou_l",
     "Phikon": "owkin_phikon",
     "Phikon-v2": "owkin_phikon_v2",
+    "Mettle-1 (Pre-release)": "slideflow_mettle_1",
+    "Mettle-1.5": "slideflow_mettle_1_5",
 }
 
 # Encoders present in the source CSVs that are intentionally not ingested.
@@ -289,6 +291,7 @@ def main() -> None:
                     "ltmRank": to_float(row.get("ltm_rank")),
                     "onFrontier": to_bool(row.get("on_frontier")),
                     "tcgaExposed": to_bool(row.get("tcga_exposed")),
+                    "benchmarkSelected": to_bool(row.get("benchmark_selected")),
                 }
             )
 

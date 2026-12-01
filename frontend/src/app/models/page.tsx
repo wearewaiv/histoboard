@@ -21,11 +21,12 @@ import { getLicenseLabel, getPublicationTypeLabel } from "@/lib/modelFilters";
 
 import modelsData from "@/data/models.json";
 import rankingsData from "@/data/rankings.json";
+import evaluationsData from "@/data/evaluations.json";
 
 import type { Model } from "@/types";
 import { BENCHMARK_REFS, getMedal, computeBenchmarkRanks } from "@/lib/benchmarkConfig";
 
-const models = (modelsData as Model[]).sort((a, b) => a.name.localeCompare(b.name));
+const models = [...(modelsData as Model[])].sort((a, b) => a.name.localeCompare(b.name));
 const rankings = rankingsData as Record<string, Record<string, { avgRank: number; taskCount: number }>>;
 
 export default function ModelsPage() {
@@ -55,10 +56,14 @@ export default function ModelsPage() {
   return (
     <div className="container mx-auto px-4 py-8">
       <div className="mb-8">
-        <h1 className="text-xl sm:text-2xl md:text-3xl font-bold text-center">Models</h1>
-        <p className="mt-2 text-sm sm:text-base text-muted-foreground text-center">
+        <h1 className="text-xl sm:text-2xl md:text-3xl font-bold">Models</h1>
+        <p className="mt-2 text-sm sm:text-base text-muted-foreground">
           Browse {models.length} pathology foundation models and their benchmark
           performance
+        </p>
+        <p className="mt-3 text-sm text-muted-foreground">
+          For a broader overview, explore the{" "}
+          <a href="https://pathologyfms.github.io/" target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-4">Pathology Foundation Models catalog</a>.
         </p>
         <div className="mt-4 flex flex-wrap items-center gap-3">
           <ModelAttributeFilterBar filters={attributeFilters}>
@@ -88,16 +93,16 @@ export default function ModelsPage() {
           );
 
           return (
-            <Card key={model.id} className="flex flex-col">
+            <Card key={model.id} className="flex min-w-0 flex-col">
               <CardHeader>
-                <div className="flex justify-between items-start gap-2">
+                <div className="flex flex-wrap justify-between items-start gap-3">
                   <div>
                     <CardTitle className="text-lg">{model.name}</CardTitle>
                     <p className="text-sm text-muted-foreground">
                       {model.organization}
                     </p>
                   </div>
-                  <div className="flex flex-col gap-1 items-end">
+                  <div className="flex flex-wrap gap-1">
                     {model.license && (
                       <Badge
                         variant="outline"
@@ -129,32 +134,35 @@ export default function ModelsPage() {
               </CardHeader>
               <CardContent className="flex flex-1 flex-col">
                 <dl className="space-y-2 text-sm">
-                  <div className="flex justify-between">
+                  <div className="flex justify-between gap-3">
                     <dt className="text-muted-foreground">Architecture</dt>
-                    <dd className="font-medium">{model.architecture}</dd>
+                    <dd className="font-medium text-right">{model.architecture}</dd>
                   </div>
-                  <div className="flex justify-between">
+                  <div className="flex justify-between gap-3">
                     <dt className="text-muted-foreground">Parameters</dt>
                     <dd className="font-medium">{model.params}</dd>
                   </div>
                   {model.trainingMethod && (
-                    <div className="flex justify-between">
+                    <div className="flex justify-between gap-3">
                       <dt className="text-muted-foreground">Training Method</dt>
-                      <dd className="font-medium">{model.trainingMethod}</dd>
+                      <dd className="font-medium text-right">{model.trainingMethod}</dd>
                     </div>
                   )}
-                  <div className="flex justify-between">
+                  <div className="flex justify-between gap-3">
                     <dt className="text-muted-foreground">Training Data</dt>
                     <dd className="font-medium text-right max-w-[60%] truncate">
                       {model.pretrainingData}
                     </dd>
                   </div>
-                  <div className="flex justify-between">
+                  <div className="flex justify-between gap-3">
                     <dt className="text-muted-foreground">Release Date</dt>
                     <dd className="font-medium">{model.publicationDate}</dd>
                   </div>
                 </dl>
 
+                {model.notes && <p className="mt-4 line-clamp-3 text-xs leading-relaxed text-muted-foreground">{model.notes}</p>}
+                {evaluationsData.some(group => group.rows.some(row => row.modelId === model.id)) && <p className="mt-3 text-xs font-medium text-primary">Published protocol-specific evaluations available</p>}
+                {!hasRankings && <p className="mt-3 text-xs text-muted-foreground">No matched main-leaderboard results</p>}
                 {/* Benchmark Rankings */}
                 {hasRankings && (
                   <div className="mt-4 pt-4 border-t space-y-2">

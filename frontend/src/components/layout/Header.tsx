@@ -83,16 +83,17 @@ export function Header() {
         </Link>
 
         {/* Desktop Navigation */}
-        <nav className="hidden md:flex items-center space-x-6">
+        <nav className="hidden xl:flex items-center gap-1">
           {navigation.map((item) => {
-            const isActive = pathname === item.href;
+            const isActive = pathname === item.href || (item.href !== "/" && pathname.startsWith(`${item.href}/`));
             return (
               <Link
                 key={item.name}
                 href={item.href}
+                aria-current={isActive ? "page" : undefined}
                 className={cn(
-                  "flex items-center space-x-1 text-sm font-medium transition-colors hover:text-hematoxylin-500",
-                  isActive ? "text-hematoxylin-600" : "text-muted-foreground"
+                  "flex items-center gap-1.5 rounded-lg px-2.5 py-2 text-sm font-medium transition-colors hover:bg-hematoxylin-50 hover:text-hematoxylin-600",
+                  isActive ? "bg-hematoxylin-100/70 text-hematoxylin-700" : "text-muted-foreground"
                 )}
               >
                 <item.icon className={cn("h-4 w-4", isActive && "text-[#FF5A60]")} />
@@ -106,6 +107,7 @@ export function Header() {
           {/* GitHub link - hide stars on small screens */}
           <a
             href="https://github.com/wearewaiv/histoboard"
+            aria-label="Histoboard on GitHub"
             target="_blank"
             rel="noopener noreferrer"
             className="flex items-center gap-1.5 text-muted-foreground hover:text-hematoxylin-500 transition-colors"
@@ -127,9 +129,11 @@ export function Header() {
 
           {/* Mobile menu button */}
           <button
-            className="md:hidden p-2 -mr-2 text-muted-foreground hover:text-hematoxylin-500 transition-colors"
+            className="xl:hidden p-2 -mr-2 text-muted-foreground hover:text-hematoxylin-500 transition-colors"
             onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
             aria-label={mobileMenuOpen ? "Close menu" : "Open menu"}
+            aria-expanded={mobileMenuOpen}
+            aria-controls="mobile-navigation"
           >
             {mobileMenuOpen ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
           </button>
@@ -138,14 +142,15 @@ export function Header() {
 
       {/* Mobile Navigation Menu */}
       {mobileMenuOpen && (
-        <nav className="md:hidden border-t border-hematoxylin-200/50 bg-background/95 backdrop-blur-sm">
+        <nav id="mobile-navigation" className="xl:hidden border-t border-hematoxylin-200/50 bg-background/95 backdrop-blur-sm">
           <div className="container mx-auto px-4 py-3 space-y-1">
             {navigation.map((item) => {
-              const isActive = pathname === item.href;
+              const isActive = pathname === item.href || (item.href !== "/" && pathname.startsWith(`${item.href}/`));
               return (
                 <Link
                   key={item.name}
                   href={item.href}
+                aria-current={isActive ? "page" : undefined}
                   onClick={() => setMobileMenuOpen(false)}
                   className={cn(
                     "flex items-center space-x-3 px-3 py-3 rounded-md text-base font-medium transition-colors",

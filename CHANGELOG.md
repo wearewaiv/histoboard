@@ -1,5 +1,22 @@
 # Changelog
 
+## 2026-12-01
+
+### Models and evidence
+
+- Added 31 tile-encoder/checkpoint entries: SPECTRA variants, METTLE 1 and 1.5, OMNI, Nemo-Open, OpenMidnight 1.1, DistillPath variants, Path Foundation, BEPH, PathoDuet HE/IHC, PathDino, StainNet-Base and GigaPath-Flash tile encoder. Updated all three RudolfV-2 entries.
+- Refreshed official THUNDER and CRoMa panels; added matched HEST, EVA and PathoROB results with source and protocol annotations. CRoMa now includes both METTLE releases and benchmark-selection flags.
+- Added separately displayed published evaluations for protocol subsets, alternative metrics and research checkpoints, including SPECTRA’s 38 CPTAC tasks. These do not enter main ranks or scaling plots. No benchmark scores are inferred for Nemo-Open or other unbenchmarked entries.
+- Linked the broader Pathology Foundation Models catalog on the Models page.
+
+### Website proposal and plots
+
+- Refined Waiv palette, home page, cards and responsive navigation; added skip navigation and reduced-motion support.
+- Replaced scaling plot labels with selectable points, a searchable model list and an external detail panel. Added CSV export, optional log axes and trend lines.
+- Corrected rank metric direction, robustness coverage and benchmark weighting in scaling calculations. Complete selected-benchmark coverage is required. Added importer and calculation regression tests to CI.
+
+---
+
 ## 2026-10-15
 
 ### Models added

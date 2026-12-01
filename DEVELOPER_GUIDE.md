@@ -6,7 +6,7 @@ This guide helps you get oriented in the Histoboard codebase and explains how to
 
 ### Prerequisites
 
-- **Node.js 18+** (recommended: use [nvm](https://github.com/nvm-sh/nvm))
+- **Node.js 20.9+** (recommended: use [nvm](https://github.com/nvm-sh/nvm))
 - **npm** (comes with Node.js)
 - **Python 3.10+** (only if working on the scraper)
 
@@ -476,3 +476,68 @@ The static files in `frontend/out/` are deployed to **GitHub Pages** via the CI 
 ### Base Path
 
 In production, the app is served at `/histoboard`. The `basePath` config handles this automatically. In development, pages are served at the root (`/`).
+
+
+## Curated model refresh (December 2026)
+
+`python3 scraper/update_model_refresh.py` applies the reviewed, offline manifest
+in `scraper/data/model_refresh_2026_12.json`. It preserves unrelated benchmark
+results and recomputes affected task ranks. The manifest contains source URLs,
+protocol decisions and SHA-256 fingerprints of the reviewed source snapshots.
+CRoMa has its own live importer: `python3 scraper/update_croma_data.py`.
+
+Partial panels stay in the detailed task tables but are marked `complete: false`
+in regenerated rankings and excluded from full-benchmark ranking badges.
+
+Primary results belong in `results.json` only when the metric and task protocol
+match. Store author-run subsets, alternative metrics and research checkpoint
+variants in `evaluations.json`, through the manifest's `evaluations` section.
+These appear on both model and benchmark pages but never enter cross-benchmark
+ranks or scaling calculations. Preserve the reported uncertainty definition
+(e.g. SD versus two SD); do not label it a confidence interval. Model cards with
+no matched results can still have catalog entries with explicit notes.
+
+Key distinctions in this refresh:
+
+- SPECTRA's OpenMidnight 1.0 and 1.1 are separate checkpoints. Author evaluations
+  and the official THUNDER leaderboard are separate sources. PathoROB informed
+  checkpoint selection; fp32 author runs are not directly equated to mixed-precision
+  published baselines. All 38 CPTAC task means are retained as a separate protocol.
+- OMNI's public nine-teacher Tiny/Small/Base checkpoints differ from the paper's
+  ten-teacher models. The 13-dataset THUNDER subset does not supply a rank for the
+  official 16-dataset panel. OMNI-L is identified as a paper model without an
+  asserted available weight download.
+- RudolfV-2's EVA balanced accuracy cannot replace AUROC or QWK. Only matched
+  metrics are imported into the primary table; other scores remain separate.
+- METTLE 1 and 1.5 are separate releases. The 1.5 paper supplies an aggregate
+  PathoROB score, but no numerical per-task HEST/EVA scores. CRoMa selection flags
+  are preserved and displayed.
+- Nemo-Open is the specialized, fine-tuned UNI2-h encoder extracted from its
+  RF-DETR checkpoint, excluding detector heads. No matched benchmark scores
+  were found; no scores from private local implementations were copied.
+- New additions are tile encoders. GigaPath-Flash's separate slide encoder is
+  excluded. Existing slide-model entries are preserved.
+
+Run `python3 -m unittest discover -s scraper/tests -v` from the repository root
+and `npm test` from `frontend` before building. CI runs both checks.
+
+### Scaling plots and local design review
+
+The shared `ScalingScatterPlot` renders points without overlapping model-name
+labels. Its searchable list can select even coincident points, using mouse,
+touch or keyboard; the selected model appears below the plot. CSV export uses
+the displayed data. Size plots offer log/linear axes and an optional OLS fit in
+the corresponding coordinate system.
+
+`scalingLaws.ts` requires complete task coverage for each selected benchmark, or
+its official aggregate, and a known parameter count. THUNDER, CRoMa and
+PFM-DenseBench use their official lower-is-better rank aggregates. Each benchmark
+is independently min–max normalized over its complete-coverage field, oriented
+higher-is-better, then equally weighted. Constant benchmarks map to 0.5. Model
+visibility filters do not alter the normalization field. Protocol-specific
+reported evaluations never enter the plots.
+
+For local review, run `npm run dev -- --hostname 127.0.0.1 --port 3000` in
+`frontend` and open `http://127.0.0.1:3000`. The home, model and leaderboard pages
+carry the design proposal, preserving Waiv violet `#7678b9` and coral `#FF5A60`.
+The static production export retains its `/histoboard` base path.

@@ -263,3 +263,23 @@
 #vg-tooltip-element td.value {
   font-weight: 600;
 }
+
+/* Waiv research dashboard: violet, coral and a quiet warm canvas. */
+.container { max-width: 1440px; }
+.research-hero { position: relative; }
+.research-hero::after {
+  content: ""; position: absolute; width: 520px; height: 520px;
+  right: -120px; top: -90px; border-radius: 50%; pointer-events: none;
+  border: 1px solid #7678b922;
+  box-shadow: 0 0 0 48px #7678b908, 0 0 0 49px #7678b918,
+              0 0 0 104px #ff5a6006, 0 0 0 105px #ff5a6015;
+  background: radial-gradient(circle at 70% 20%, #7678b91a, transparent 70%);
+}
+:focus-visible { outline: 2px solid #7678b9; outline-offset: 3px; }
+input[type="checkbox"] { accent-color: #7678b9; }
+.skip-link { position: fixed; top: -100px; left: 16px; z-index: 100; background: white; padding: 12px 20px; border-radius: 8px; }
+.skip-link:focus { top: 12px; }
+@media (max-width: 640px) { .research-hero::after { opacity: .35; right: -380px; } }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
+}

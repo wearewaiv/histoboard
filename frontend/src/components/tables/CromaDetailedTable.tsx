@@ -387,6 +387,9 @@ export function CromaDetailedTable({
                           ★
                         </span>
                       )}
+                      {panel?.benchmarkSelected && (
+                        <span className="rounded border border-amber-300 bg-amber-50 px-1.5 py-0.5 text-xs text-amber-900" title="The source flags benchmark-informed model development or checkpoint selection; this is not an untouched holdout.">Benchmark selected</span>
+                      )}
                       {panel?.tcgaExposed && (
                         <span
                           className={EXPOSURE_BADGE_CLASSES}
