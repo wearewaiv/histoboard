@@ -155,6 +155,8 @@ export type TieBreakingStrategy = "average" | "min" | "max";
  * Contains metadata about the model's architecture, training, and availability.
  */
 export interface Model {
+  /** Reviewed training domain; generic vision baselines are excluded. */
+  domain: "pathology";
   /** Unique identifier (e.g., "mahmood_uni", "paige_virchow2") */
   id: string;
   /** Display name of the model */

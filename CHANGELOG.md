@@ -2,6 +2,8 @@
 
 ## 2026-12-02
 
+- Enforced pathology-only scope across all 13 benchmarks and the catalog. Removed ImageNet ResNet50 and 264 results (HKUST PathBench, Sinai SSL, HEST, BC Survival); regenerated affected derived rankings. Added explicit training-domain metadata and cross-benchmark regression checks.
+
 - Audited all 13 benchmark sources; recorded source links, check dates, coverage and limitations. Corrected HEST and PFM-DenseBench links; added the BC Survival paper Source button.
 - Restricted scores to official benchmark repositories. Removed the separate study tables and non-official RudolfV-2 EVA/HEST and Mettle HEST rows. BC Survival retains its verified original benchmark paper data; STAMP retains the benchmark publication’s official source workbook.
 - Removed Patho-Bench’s 265 Atlas 2 model-paper scores and associated rankings pending an official repository results release.

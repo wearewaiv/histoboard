@@ -18,9 +18,9 @@
       "sourceKind": "repository",
       "linkStatus": 200,
       "status": "verified",
-      "models": 21,
-      "resultRows": 4809,
-      "note": "Official performance.json; 21 models across 229 tasks. Means and sample standard deviations are calculated from the published runs and displayed to four decimals."
+      "models": 20,
+      "resultRows": 4580,
+      "note": "Official performance.json; 20 pathology models across 229 tasks. Means and sample standard deviations are calculated from the published runs and displayed to four decimals. ImageNet ResNet50 is excluded; derived ranks use pathology models only."
     },
     {
       "id": "stanford",
@@ -38,9 +38,9 @@
       "sourceKind": "repository",
       "linkStatus": 200,
       "status": "verified",
-      "models": 26,
-      "resultRows": 234,
-      "note": "Official README leaderboard; 26 models across nine tasks. Includes GenBio-PathFM. Neither Mettle nor RudolfV-2 appears in this source."
+      "models": 25,
+      "resultRows": 225,
+      "note": "Official README leaderboard; 25 pathology models across nine tasks. Includes GenBio-PathFM. Neither Mettle nor RudolfV-2 appears in this source. ImageNet ResNet50 is excluded."
     },
     {
       "id": "pathobench",
@@ -58,9 +58,9 @@
       "sourceKind": "repository",
       "linkStatus": 200,
       "status": "verified",
-      "models": 11,
-      "resultRows": 242,
-      "note": "Official README leaderboard; 11 models across 22 tasks. Means and standard deviations retain the source’s three decimal places."
+      "models": 10,
+      "resultRows": 220,
+      "note": "Official README leaderboard; 10 pathology models across 22 tasks. Means and standard deviations retain the source’s three decimal places. ImageNet ResNet50 is excluded; derived ranks use pathology models only."
     },
     {
       "id": "stamp",
@@ -118,9 +118,9 @@
       "sourceKind": "benchmark-publication",
       "linkStatus": 200,
       "status": "verified",
-      "models": 13,
-      "resultRows": 52,
-      "note": "Original benchmark paper, Table 1 (arXiv:2604.24679v1). All 52 means, 104 confidence bounds and 52 task ranks verified. No official results repository was found; this benchmark uses the paper as its explicit source."
+      "models": 12,
+      "resultRows": 48,
+      "note": "Original benchmark paper, Table 1 (arXiv:2604.24679v1). All 48 pathology-model means, 96 confidence bounds and 48 task ranks verified. The paper’s ImageNet ResNet50 baseline is excluded. No official results repository was found; this benchmark uses the paper as its explicit source."
     },
     {
       "id": "croma",
@@ -259,6 +259,20 @@
       "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41551-025-01516-3/MediaObjects/41551_2025_1516_MOESM5_ESM.xlsx",
       "sha256": "d2ff90252a5d55c12119e8ad8e2f0cda7c3633dc4c60ee10539e99be3f0186ff",
       "bytes": 21141
+    }
+  ],
+  "modelScope": "Only models pretrained, adapted or fine-tuned on pathology data. Generic vision and ImageNet-only controls are excluded from the catalog, results and rankings. Official aggregate scores retain their published definitions.",
+  "excludedGenericModels": [
+    {
+      "modelId": "meta_ai_resnet50_imagenet",
+      "name": "ResNet50 (ImageNet)",
+      "reason": "ImageNet-only training; no pathology adaptation",
+      "removedRows": {
+        "pathbench": 229,
+        "sinai": 22,
+        "hest": 9,
+        "bc_survival_gustafsson": 4
+      }
     }
   ]
 }

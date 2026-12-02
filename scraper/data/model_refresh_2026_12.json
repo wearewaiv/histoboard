@@ -17,7 +17,8 @@
       "metadataSources": [
         "https://github.com/MedARC-AI/SPECTRA"
       ],
-      "notes": "SPECTRA LoRA adaptation of Phikon-v2. PathoROB is used for checkpoint selection; its scores are not an untouched holdout. Evaluated in the SPECTRA paper; no public adapter or merged-weight release was found in the MedARC model collection at the review date. Base-model license restrictions still apply."
+      "notes": "SPECTRA LoRA adaptation of Phikon-v2. PathoROB is used for checkpoint selection; its scores are not an untouched holdout. Evaluated in the SPECTRA paper; no public adapter or merged-weight release was found in the MedARC model collection at the review date. Base-model license restrictions still apply.",
+      "domain": "pathology"
     },
     {
       "id": "medarc_spectra_midnight_12k",
@@ -37,7 +38,8 @@
       ],
       "weightsUrl": "https://huggingface.co/medarc/Midnight-12k-SPECTRA",
       "license": "open-source",
-      "notes": "SPECTRA LoRA adaptation of Midnight-12k. PathoROB is used for checkpoint selection; its scores are not an untouched holdout. Public release contains a selected checkpoint; paper evaluations average three independently selected adapter seeds."
+      "notes": "SPECTRA LoRA adaptation of Midnight-12k. PathoROB is used for checkpoint selection; its scores are not an untouched holdout. Public release contains a selected checkpoint; paper evaluations average three independently selected adapter seeds.",
+      "domain": "pathology"
     },
     {
       "id": "medarc_spectra_virchow2",
@@ -55,7 +57,8 @@
       "metadataSources": [
         "https://github.com/MedARC-AI/SPECTRA"
       ],
-      "notes": "SPECTRA LoRA adaptation of Virchow2. PathoROB is used for checkpoint selection; its scores are not an untouched holdout. Evaluated in the SPECTRA paper; no public adapter or merged-weight release was found in the MedARC model collection at the review date. Base-model license restrictions still apply."
+      "notes": "SPECTRA LoRA adaptation of Virchow2. PathoROB is used for checkpoint selection; its scores are not an untouched holdout. Evaluated in the SPECTRA paper; no public adapter or merged-weight release was found in the MedARC model collection at the review date. Base-model license restrictions still apply.",
+      "domain": "pathology"
     },
     {
       "id": "medarc_spectra_h_optimus_0",
@@ -75,7 +78,8 @@
       ],
       "weightsUrl": "https://huggingface.co/medarc/H-optimus-0-SPECTRA",
       "license": "open-source",
-      "notes": "SPECTRA LoRA adaptation of H-optimus-0. PathoROB is used for checkpoint selection; its scores are not an untouched holdout. Public release contains a selected checkpoint; paper evaluations average three independently selected adapter seeds."
+      "notes": "SPECTRA LoRA adaptation of H-optimus-0. PathoROB is used for checkpoint selection; its scores are not an untouched holdout. Public release contains a selected checkpoint; paper evaluations average three independently selected adapter seeds.",
+      "domain": "pathology"
     },
     {
       "id": "medarc_spectra_uni2_h",
@@ -93,7 +97,8 @@
       "metadataSources": [
         "https://github.com/MedARC-AI/SPECTRA"
       ],
-      "notes": "SPECTRA LoRA adaptation of UNI2-h. PathoROB is used for checkpoint selection; its scores are not an untouched holdout. Evaluated in the SPECTRA paper; no public adapter or merged-weight release was found in the MedARC model collection at the review date. Base-model license restrictions still apply."
+      "notes": "SPECTRA LoRA adaptation of UNI2-h. PathoROB is used for checkpoint selection; its scores are not an untouched holdout. Evaluated in the SPECTRA paper; no public adapter or merged-weight release was found in the MedARC model collection at the review date. Base-model license restrictions still apply.",
+      "domain": "pathology"
     },
     {
       "id": "medarc_spectra_virchow",
@@ -113,7 +118,8 @@
       ],
       "weightsUrl": "https://huggingface.co/medarc/Virchow-SPECTRA",
       "license": "open-source",
-      "notes": "SPECTRA LoRA adaptation of Virchow. PathoROB is used for checkpoint selection; its scores are not an untouched holdout. Public release contains a selected checkpoint; paper evaluations average three independently selected adapter seeds."
+      "notes": "SPECTRA LoRA adaptation of Virchow. PathoROB is used for checkpoint selection; its scores are not an untouched holdout. Public release contains a selected checkpoint; paper evaluations average three independently selected adapter seeds.",
+      "domain": "pathology"
     },
     {
       "id": "medarc_spectra_openmidnight_1_0",
@@ -133,7 +139,8 @@
       ],
       "weightsUrl": "https://huggingface.co/medarc/OpenMidnight-1.0-SPECTRA",
       "license": "open-source",
-      "notes": "SPECTRA LoRA adaptation of OpenMidnight 1.0. PathoROB is used for checkpoint selection; its scores are not an untouched holdout. Public release contains a selected checkpoint; paper evaluations average three independently selected adapter seeds. This is the earlier 1.0 checkpoint in the repository tables, distinct from OpenMidnight 1.1 in the paper."
+      "notes": "SPECTRA LoRA adaptation of OpenMidnight 1.0. PathoROB is used for checkpoint selection; its scores are not an untouched holdout. Public release contains a selected checkpoint; paper evaluations average three independently selected adapter seeds. This is the earlier 1.0 checkpoint in the repository tables, distinct from OpenMidnight 1.1 in the paper.",
+      "domain": "pathology"
     },
     {
       "id": "medarc_spectra_openmidnight_1_1",
@@ -153,7 +160,8 @@
       ],
       "weightsUrl": "https://huggingface.co/medarc/OpenMidnight-1.1-SPECTRA",
       "license": "open-source",
-      "notes": "SPECTRA LoRA adaptation of OpenMidnight 1.1. PathoROB is used for checkpoint selection; its scores are not an untouched holdout. Public release contains a selected checkpoint; paper evaluations average three independently selected adapter seeds."
+      "notes": "SPECTRA LoRA adaptation of OpenMidnight 1.1. PathoROB is used for checkpoint selection; its scores are not an untouched holdout. Public release contains a selected checkpoint; paper evaluations average three independently selected adapter seeds.",
+      "domain": "pathology"
     },
     {
       "id": "medarc_openmidnight_1_1",
@@ -170,7 +178,8 @@
       "paperUrl": "https://arxiv.org/abs/2611.00064",
       "weightsUrl": "https://huggingface.co/medarc/OpenMidnight-1.1",
       "codeUrl": "https://github.com/MedARC-AI/OpenMidnight",
-      "notes": "Separate release from SophontAI/OpenMidnight (1.0). Uses CLS features and full-tile bicubic resizing."
+      "notes": "Separate release from SophontAI/OpenMidnight (1.0). Uses CLS features and full-tile bicubic resizing.",
+      "domain": "pathology"
     },
     {
       "id": "slideflow_mettle_1",
@@ -189,7 +198,8 @@
         "https://huggingface.co/slideflow-labs/mettle-1",
         "https://huggingface.co/api/models/slideflow-labs/mettle-1"
       ],
-      "notes": "Public results use the 3,072-dimensional refined CLS + mean-patch representation. This checkpoint is distinct from Mettle 1.5. PathoROB informed development/checkpoint selection; the CRoMa source flags benchmark selection. CC BY-NC-ND 4.0. Catalog date uses the Hub creation month (2026-07-30); benchmark evidence was checked in December 2026."
+      "notes": "Public results use the 3,072-dimensional refined CLS + mean-patch representation. This checkpoint is distinct from Mettle 1.5. PathoROB informed development/checkpoint selection; the CRoMa source flags benchmark selection. CC BY-NC-ND 4.0. Catalog date uses the Hub creation month (2026-07-30); benchmark evidence was checked in December 2026.",
+      "domain": "pathology"
     },
     {
       "id": "slideflow_mettle_1_5",
@@ -208,7 +218,8 @@
         "https://huggingface.co/slideflow-labs/mettle-1.5"
       ],
       "paperUrl": "https://arxiv.org/abs/2611.31536v1",
-      "notes": "Separate checkpoint from Mettle 1. Benchmark results come from the official CRoMa and PathoROB repositories. PathoROB informed development/checkpoint selection; CRoMa flags benchmark selection. CC BY-NC-ND 4.0."
+      "notes": "Separate checkpoint from Mettle 1. Benchmark results come from the official CRoMa and PathoROB repositories. PathoROB informed development/checkpoint selection; CRoMa flags benchmark selection. CC BY-NC-ND 4.0.",
+      "domain": "pathology"
     },
     {
       "id": "prism_omni_tiny",
@@ -228,7 +239,8 @@
         "https://huggingface.co/collections/sofieneb/omni-models"
       ],
       "weightsUrl": "https://huggingface.co/sofieneb/omni-tiny",
-      "notes": "The current public release uses nine teachers, different from the ten-teacher research checkpoint in the paper. Benchmark results are included only when listed by the official benchmark repositories. CC BY-NC 4.0."
+      "notes": "The current public release uses nine teachers, different from the ten-teacher research checkpoint in the paper. Benchmark results are included only when listed by the official benchmark repositories. CC BY-NC 4.0.",
+      "domain": "pathology"
     },
     {
       "id": "prism_omni_small",
@@ -248,7 +260,8 @@
         "https://huggingface.co/collections/sofieneb/omni-models"
       ],
       "weightsUrl": "https://huggingface.co/sofieneb/omni-small",
-      "notes": "The current public release uses nine teachers, different from the ten-teacher research checkpoint in the paper. Benchmark results are included only when listed by the official benchmark repositories. CC BY-NC 4.0."
+      "notes": "The current public release uses nine teachers, different from the ten-teacher research checkpoint in the paper. Benchmark results are included only when listed by the official benchmark repositories. CC BY-NC 4.0.",
+      "domain": "pathology"
     },
     {
       "id": "prism_omni_base",
@@ -268,7 +281,8 @@
         "https://huggingface.co/collections/sofieneb/omni-models"
       ],
       "weightsUrl": "https://huggingface.co/sofieneb/omni-base",
-      "notes": "The current public release uses nine teachers, different from the ten-teacher research checkpoint in the paper. Benchmark results are included only when listed by the official benchmark repositories. CC BY-NC 4.0."
+      "notes": "The current public release uses nine teachers, different from the ten-teacher research checkpoint in the paper. Benchmark results are included only when listed by the official benchmark repositories. CC BY-NC 4.0.",
+      "domain": "pathology"
     },
     {
       "id": "prism_omni_large",
@@ -287,7 +301,8 @@
       "metadataSources": [
         "https://huggingface.co/collections/sofieneb/omni-models"
       ],
-      "notes": "Ten-teacher research model from the paper. The previously listed omni-large Hub repository was inaccessible on 2026-12-01; the current public model cards list Tiny, Small and Base only. No available weights are asserted."
+      "notes": "Ten-teacher research model from the paper. The previously listed omni-large Hub repository was inaccessible on 2026-12-01; the current public model cards list Tiny, Small and Base only. No available weights are asserted.",
+      "domain": "pathology"
     },
     {
       "id": "octopath_nemo_open",
@@ -307,7 +322,8 @@
         "https://huggingface.co/octopath-ai/Nemo-Open/blob/main/config.json",
         "https://huggingface.co/octopath-ai/Nemo-Open/blob/main/run_rfdetr.py"
       ],
-      "notes": "Specialized IHC foundation encoder extracted from the RF-DETR detector checkpoint. Catalog metadata describes the fine-tuned UNI2-h backbone (24 blocks, 1,536 dimensions, eight registers), excluding detector heads. No results were found for the benchmarks currently tracked by Histoboard. The original model card describes whole-slide detection inference; feature extraction requires isolating the encoder."
+      "notes": "Specialized IHC foundation encoder extracted from the RF-DETR detector checkpoint. Catalog metadata describes the fine-tuned UNI2-h backbone (24 blocks, 1,536 dimensions, eight registers), excluding detector heads. No results were found for the benchmarks currently tracked by Histoboard. The original model card describes whole-slide detection inference; feature extraction requires isolating the encoder.",
+      "domain": "pathology"
     },
     {
       "id": "google_path_foundation",
@@ -323,7 +339,8 @@
       "paperUrl": "https://arxiv.org/abs/2310.13259",
       "weightsUrl": "https://huggingface.co/google/path-foundation",
       "codeUrl": "https://github.com/Google-Health/path-foundation",
-      "notes": "384-dimensional patch encoder. Gated under the Health AI Developer Foundations terms; these custom terms are not classified as an open-source license. No matching results found in Histoboard benchmark releases."
+      "notes": "384-dimensional patch encoder. Gated under the Health AI Developer Foundations terms; these custom terms are not classified as an open-source license. No matching results found in Histoboard benchmark releases.",
+      "domain": "pathology"
     },
     {
       "id": "zhang_beph",
@@ -338,7 +355,8 @@
       "publicationType": "peer-reviewed",
       "paperUrl": "https://www.nature.com/articles/s41467-025-57587-y",
       "codeUrl": "https://github.com/Zhcyoung/BEPH",
-      "notes": "Tile encoder from the BEPH release. Published downstream studies do not establish matching Histoboard benchmark protocols."
+      "notes": "Tile encoder from the BEPH release. Published downstream studies do not establish matching Histoboard benchmark protocols.",
+      "domain": "pathology"
     },
     {
       "id": "openmedlab_pathoduet_he",
@@ -354,7 +372,8 @@
       "publicationType": "peer-reviewed",
       "paperUrl": "https://www.sciencedirect.com/science/article/pii/S1361841524002147",
       "codeUrl": "https://github.com/openmedlab/PathoDuet",
-      "notes": "The HE tile checkpoint. Dataset overlap alone is not treated as an EVA or other benchmark result."
+      "notes": "The HE tile checkpoint. Dataset overlap alone is not treated as an EVA or other benchmark result.",
+      "domain": "pathology"
     },
     {
       "id": "openmedlab_pathoduet_ihc",
@@ -370,7 +389,8 @@
       "publicationType": "peer-reviewed",
       "paperUrl": "https://www.sciencedirect.com/science/article/pii/S1361841524002147",
       "codeUrl": "https://github.com/openmedlab/PathoDuet",
-      "notes": "The IHC tile checkpoint. Dataset overlap alone is not treated as an EVA or other benchmark result."
+      "notes": "The IHC tile checkpoint. Dataset overlap alone is not treated as an EVA or other benchmark result.",
+      "domain": "pathology"
     },
     {
       "id": "kimia_pathdino",
@@ -386,7 +406,8 @@
       "paperUrl": "https://openaccess.thecvf.com/content/CVPR2024/html/Alfasly_Rotation-Agnostic_Image_Representation_Learning_for_Digital_Pathology_CVPR_2024_paper.html",
       "codeUrl": "https://github.com/KimiaLabMayo/PathDino",
       "weightsUrl": "https://huggingface.co/spaces/Saghir/PathDino/tree/main",
-      "notes": "Compact patch encoder; whole-slide retrieval results are not remapped onto unrelated benchmark protocols."
+      "notes": "Compact patch encoder; whole-slide retrieval results are not remapped onto unrelated benchmark protocols.",
+      "domain": "pathology"
     },
     {
       "id": "hust_stainnet_base",
@@ -403,7 +424,8 @@
       "paperUrl": "https://proceedings.mlr.press/v315/li26c.html",
       "weightsUrl": "https://huggingface.co/JWonderLand/StainNet-Base",
       "codeUrl": "https://github.com/WonderLandxD/StainNet",
-      "notes": "Specialized IHC and special-stain tile encoder. CC BY-NC-ND 4.0; no matched Histoboard benchmark results found."
+      "notes": "Specialized IHC and special-stain tile encoder. CC BY-NC-ND 4.0; no matched Histoboard benchmark results found.",
+      "domain": "pathology"
     },
     {
       "id": "microsoft_gigapath_flash_tile",
@@ -420,7 +442,8 @@
       "paperUrl": "https://arxiv.org/abs/2607.18218",
       "weightsUrl": "https://huggingface.co/prov-gigapath/prov-gigapath-flash",
       "codeUrl": "https://github.com/prov-gigapath/prov-gigapath",
-      "notes": "Only the 384-dimensional tile encoder is cataloged. The separate LongNet slide encoder is excluded. No matched results found in the currently tracked benchmark releases."
+      "notes": "Only the 384-dimensional tile encoder is cataloged. The separate LongNet slide encoder is excluded. No matched results found in the currently tracked benchmark releases.",
+      "domain": "pathology"
     },
     {
       "id": "aignostics_rudolfv_2",
@@ -437,7 +460,8 @@
       "paperUrl": "https://cdn.prod.website-files.com/67adb01f31489469b513304a/6a74e2f9f1d4aef06489a3f1_RudolfV_2_260806.pdf",
       "blogUrl": "https://www.aignostics.com/blog/rudolfv-2-a-state-of-the-art-open-weight-pathology-foundation-model",
       "weightsUrl": "https://huggingface.co/Aignostics/RudolfV-2",
-      "notes": "Gated academic research weights, CC BY-NC-ND 4.0 plus supplementary restrictions. Benchmark results are included only where listed by the official benchmark repositories."
+      "notes": "Gated academic research weights, CC BY-NC-ND 4.0 plus supplementary restrictions. Benchmark results are included only where listed by the official benchmark repositories.",
+      "domain": "pathology"
     },
     {
       "id": "aignostics_rudolfv_2_b",
@@ -454,7 +478,8 @@
       "paperUrl": "https://cdn.prod.website-files.com/67adb01f31489469b513304a/6a74e2f9f1d4aef06489a3f1_RudolfV_2_260806.pdf",
       "blogUrl": "https://www.aignostics.com/blog/rudolfv-2-a-state-of-the-art-open-weight-pathology-foundation-model",
       "weightsUrl": "https://huggingface.co/Aignostics/RudolfV-2-B",
-      "notes": "Gated academic research weights, CC BY-NC-ND 4.0 plus supplementary restrictions. Benchmark results are included only where listed by the official benchmark repositories."
+      "notes": "Gated academic research weights, CC BY-NC-ND 4.0 plus supplementary restrictions. Benchmark results are included only where listed by the official benchmark repositories.",
+      "domain": "pathology"
     },
     {
       "id": "aignostics_rudolfv_2_s",
@@ -471,7 +496,8 @@
       "paperUrl": "https://cdn.prod.website-files.com/67adb01f31489469b513304a/6a74e2f9f1d4aef06489a3f1_RudolfV_2_260806.pdf",
       "blogUrl": "https://www.aignostics.com/blog/rudolfv-2-a-state-of-the-art-open-weight-pathology-foundation-model",
       "weightsUrl": "https://huggingface.co/Aignostics/RudolfV-2-S",
-      "notes": "Gated academic research weights, CC BY-NC-ND 4.0 plus supplementary restrictions. Benchmark results are included only where listed by the official benchmark repositories."
+      "notes": "Gated academic research weights, CC BY-NC-ND 4.0 plus supplementary restrictions. Benchmark results are included only where listed by the official benchmark repositories.",
+      "domain": "pathology"
     }
   ],
   "sourceFingerprints": {
@@ -548,8 +574,10 @@
         "Kaiko ViT-S/8": "kaiko_ai_vit_s_8",
         "Kaiko ViT-S/16": "kaiko_ai_vit_s_16",
         "CTransPath": "sichuan_ctranspath",
-        "MUSK": "stanford_university_musk",
-        "ResNet50": "meta_ai_resnet50_imagenet"
+        "MUSK": "stanford_university_musk"
+      },
+      "excludedModels": {
+        "ResNet50": "ImageNet-only natural-image baseline; no pathology training"
       }
     },
     "pathorob": {

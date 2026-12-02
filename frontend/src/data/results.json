@@ -1950,102 +1950,6 @@
     "rank": 15
   },
   {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_breast_regional_lymph_node_metastasis_internal",
-    "value": 0.4104,
-    "std": 0.0296,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_breast_regional_lymph_node_metastasis_external_h9",
-    "value": 0.4695,
-    "std": 0.0191,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_breast_regional_lymph_node_metastasis_external_h1",
-    "value": 0.68,
-    "std": 0.0092,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_breast_coarse_grained_tnm_t_staging_internal",
-    "value": 0.7106,
-    "std": 0.0131,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_breast_coarse_grained_tnm_t_staging_external_h9",
-    "value": 0.5629,
-    "std": 0.0173,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_breast_perineural_invasion_internal",
-    "value": 0.7561,
-    "std": 0.0066,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_breast_histological_grading_internal",
-    "value": 0.5438,
-    "std": 0.0143,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_breast_histological_grading_prospective_h2",
-    "value": 0.6144,
-    "std": 0.0135,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_breast_lymphovascular_invasion_internal",
-    "value": 0.7026,
-    "std": 0.0508,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_breast_pathological_complete_response_internal",
-    "value": 0.8124,
-    "std": 0.0134,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_breast_histological_grading_(biopsy)_internal",
-    "value": 0.6559,
-    "std": 0.0072,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_breast_pathological_complete_response_(biopsy)_internal",
-    "value": 0.6723,
-    "std": 0.004,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
     "modelId": "sichuan_ctranspath",
     "taskId": "pb_breast_regional_lymph_node_metastasis_internal",
     "value": 0.6378,
@@ -3962,134 +3866,6 @@
     "taskId": "pb_breast_pathological_complete_response_(biopsy)_internal",
     "value": 0.6757,
     "std": 0.0089,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_breast_molecular_subtyping_internal",
-    "value": 0.8879,
-    "std": 0.0023,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_breast_molecular_subtyping_external_h9",
-    "value": 0.7363,
-    "std": 0.0083,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_breast_molecular_subtyping_external_h12",
-    "value": 0.7144,
-    "std": 0.002,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_breast_ar_status_prediction_internal",
-    "value": 0.7115,
-    "std": 0.0065,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_breast_er_status_prediction_internal",
-    "value": 0.8245,
-    "std": 0.0084,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_breast_er_status_prediction_prospective_h2",
-    "value": 0.8461,
-    "std": 0.0147,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_breast_her2_status_prediction_internal",
-    "value": 0.7152,
-    "std": 0.0027,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_breast_her2_status_prediction_prospective_h2",
-    "value": 0.5598,
-    "std": 0.0147,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_breast_pr_status_prediction_internal",
-    "value": 0.8618,
-    "std": 0.0138,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_breast_pr_status_prediction_prospective_h2",
-    "value": 0.8091,
-    "std": 0.0056,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_breast_ck5_status_prediction_internal",
-    "value": 0.7618,
-    "std": 0.0326,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_breast_er_status_prediction_(biopsy)_internal",
-    "value": 0.7044,
-    "std": 0.0043,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_breast_her2_status_prediction_(biopsy)_internal",
-    "value": 0.7258,
-    "std": 0.0088,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_breast_pr_status_prediction_(biopsy)_internal",
-    "value": 0.6638,
-    "std": 0.0152,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_breast_ki_67_status_prediction_(biopsy)_internal",
-    "value": 0.786,
-    "std": 0.0037,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_breast_molecular_subtyping_(biopsy)_internal",
-    "value": 0.5424,
-    "std": 0.0072,
     "source": "pathbench",
     "retrievedAt": "2024-12-01"
   },
@@ -6654,30 +6430,6 @@
     "retrievedAt": "2024-12-01"
   },
   {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_breast_overall_survival_(biopsy)_internal",
-    "value": 0.7155,
-    "std": 0.0355,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_breast_overall_survival_internal",
-    "value": 0.6341,
-    "std": 0.0332,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_breast_disease_free_survival_internal",
-    "value": 0.5778,
-    "std": 0.0716,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
     "modelId": "sichuan_ctranspath",
     "taskId": "pb_breast_overall_survival_(biopsy)_internal",
     "value": 0.7599,
@@ -7154,422 +6906,6 @@
     "taskId": "pb_breast_disease_free_survival_internal",
     "value": 0.5476,
     "std": 0.0725,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_colorectal_lymph_node_metastasis_prediction_(2_classes)_internal",
-    "value": 0.698,
-    "std": 0.0035,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_colorectal_lymph_node_metastasis_prediction_(2_classes)_external_h16",
-    "value": 0.728,
-    "std": 0.0037,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_colorectal_lymph_node_metastasis_prediction_(2_classes)_external_h5",
-    "value": 0.721,
-    "std": 0.0048,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_colorectal_lymph_node_metastasis_prediction_(2_classes)_external_h8",
-    "value": 0.5487,
-    "std": 0.0055,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_colorectal_lymph_node_metastasis_prediction_(2_classes)_external_h14",
-    "value": 0.6454,
-    "std": 0.0237,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_colorectal_lymph_node_metastasis_prediction_(2_classes)_external_h15",
-    "value": 0.6608,
-    "std": 0.0043,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_colorectal_lymph_node_metastasis_prediction_(3_classes)_internal",
-    "value": 0.6947,
-    "std": 0.0027,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_colorectal_lymph_node_metastasis_prediction_(3_classes)_external_h16",
-    "value": 0.6889,
-    "std": 0.0016,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_colorectal_lymph_node_metastasis_prediction_(3_classes)_external_h5",
-    "value": 0.6736,
-    "std": 0.0045,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_colorectal_lymph_node_metastasis_prediction_(3_classes)_external_h8",
-    "value": 0.5475,
-    "std": 0.0079,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_colorectal_lymph_node_metastasis_prediction_(3_classes)_external_h14",
-    "value": 0.6157,
-    "std": 0.0207,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_colorectal_lymph_node_metastasis_prediction_(3_classes)_external_h15",
-    "value": 0.6343,
-    "std": 0.0037,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_colorectal_tumor_invasion_depth_prediction_(2_classes)_internal",
-    "value": 0.8495,
-    "std": 0.0024,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_colorectal_tumor_invasion_depth_prediction_(2_classes)_external_h16",
-    "value": 0.8142,
-    "std": 0.0158,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_colorectal_tumor_invasion_depth_prediction_(2_classes)_external_h5",
-    "value": 0.7928,
-    "std": 0.0071,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_colorectal_tumor_invasion_depth_prediction_(2_classes)_external_h8",
-    "value": 0.8088,
-    "std": 0.0105,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_colorectal_tumor_invasion_depth_prediction_(2_classes)_external_h14",
-    "value": 0.8497,
-    "std": 0.0077,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_colorectal_tumor_invasion_depth_prediction_(2_classes)_external_h15",
-    "value": 0.8324,
-    "std": 0.0049,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_colorectal_tumor_invasion_depth_prediction_(4_classes)_internal",
-    "value": 0.7605,
-    "std": 0.0025,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_colorectal_tumor_invasion_depth_prediction_(4_classes)_external_h16",
-    "value": 0.711,
-    "std": 0.017,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_colorectal_tumor_invasion_depth_prediction_(4_classes)_external_h5",
-    "value": 0.697,
-    "std": 0.0046,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_colorectal_tumor_invasion_depth_prediction_(4_classes)_external_h8",
-    "value": 0.7041,
-    "std": 0.0143,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_colorectal_tumor_invasion_depth_prediction_(4_classes)_external_h14",
-    "value": 0.7224,
-    "std": 0.0056,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_colorectal_tumor_invasion_depth_prediction_(4_classes)_external_h15",
-    "value": 0.7573,
-    "std": 0.0033,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_colorectal_histological_grading_internal",
-    "value": 0.7961,
-    "std": 0.0046,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_colorectal_histological_grading_external_h16",
-    "value": 0.7855,
-    "std": 0.0114,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_colorectal_histological_grading_external_h5",
-    "value": 0.6537,
-    "std": 0.0132,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_colorectal_histological_grading_external_h8",
-    "value": 0.7459,
-    "std": 0.0085,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_colorectal_histological_grading_external_h14",
-    "value": 0.6799,
-    "std": 0.01,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_colorectal_histological_grading_external_h15",
-    "value": 0.6702,
-    "std": 0.0079,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_colorectal_tnm_staging_internal",
-    "value": 0.7261,
-    "std": 0.0054,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_colorectal_tnm_staging_external_h16",
-    "value": 0.6785,
-    "std": 0.008,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_colorectal_tnm_staging_external_h8",
-    "value": 0.5048,
-    "std": 0.0147,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_colorectal_tnm_staging_external_h14",
-    "value": 0.611,
-    "std": 0.0108,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_colorectal_tnm_staging_external_h15",
-    "value": 0.6542,
-    "std": 0.0031,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_colorectal_perineural_invasion_detection_internal",
-    "value": 0.6881,
-    "std": 0.0516,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_colorectal_perineural_invasion_detection_external_h16",
-    "value": 0.5558,
-    "std": 0.0662,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_colorectal_perineural_invasion_detection_external_h5",
-    "value": 0.5231,
-    "std": 0.0442,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_colorectal_perineural_invasion_detection_external_h14",
-    "value": 0.5413,
-    "std": 0.019,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_colorectal_perineural_invasion_detection_external_h15",
-    "value": 0.5399,
-    "std": 0.0364,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_colorectal_vessel_carcinoma_embolus_detection_internal",
-    "value": 0.6894,
-    "std": 0.0106,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_colorectal_vessel_carcinoma_embolus_detection_external_h16",
-    "value": 0.6281,
-    "std": 0.0224,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_colorectal_vessel_carcinoma_embolus_detection_external_h5",
-    "value": 0.5967,
-    "std": 0.027,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_colorectal_vessel_carcinoma_embolus_detection_external_h14",
-    "value": 0.5604,
-    "std": 0.0229,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_colorectal_vessel_carcinoma_embolus_detection_external_h15",
-    "value": 0.4751,
-    "std": 0.0151,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_colorectal_tumor_regression_grading_internal",
-    "value": 0.7466,
-    "std": 0.0244,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_colorectal_tissue_category_classification_internal",
-    "value": 0.9107,
-    "std": 0.0078,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_colorectal_tissue_category_classification_prospective_h1",
-    "value": 0.9421,
-    "std": 0.0069,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_colorectal_inflammation_detection_internal",
-    "value": 0.9099,
-    "std": 0.0399,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_colorectal_inflammation_detection_prospective_h1",
-    "value": 0.7382,
-    "std": 0.0453,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_colorectal_ulcer_detection_internal",
-    "value": 0.9568,
-    "std": 0.0069,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_colorectal_ulcer_detection_prospective_h1",
-    "value": 0.9322,
-    "std": 0.0028,
     "source": "pathbench",
     "retrievedAt": "2024-12-01"
   },
@@ -15894,174 +15230,6 @@
     "retrievedAt": "2024-12-01"
   },
   {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_colorectal_braf_mutation_prediction_internal",
-    "value": 0.6107,
-    "std": 0.0146,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_colorectal_braf_mutation_prediction_external_h5",
-    "value": 0.5856,
-    "std": 0.0275,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_colorectal_braf_mutation_prediction_external_h15",
-    "value": 0.5313,
-    "std": 0.0857,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_colorectal_braf_mutation_prediction_external_h16",
-    "value": 0.6685,
-    "std": 0.0494,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_colorectal_consensus_molecular_subtyping_internal",
-    "value": 0.5919,
-    "std": 0.0166,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_colorectal_kras_mutation_prediction_internal",
-    "value": 0.5757,
-    "std": 0.0068,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_colorectal_kras_mutation_prediction_external_h16",
-    "value": 0.5372,
-    "std": 0.0029,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_colorectal_kras_mutation_prediction_external_h15",
-    "value": 0.5091,
-    "std": 0.0032,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_colorectal_microsatellite_instability_prediction_internal",
-    "value": 0.676,
-    "std": 0.0118,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_colorectal_microsatellite_instability_prediction_external_h5",
-    "value": 0.5376,
-    "std": 0.0151,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_colorectal_microsatellite_instability_prediction_external_h8",
-    "value": 0.5661,
-    "std": 0.0109,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_colorectal_microsatellite_instability_prediction_external_h14",
-    "value": 0.5007,
-    "std": 0.0373,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_colorectal_tumor_mutational_burden_prediction_internal",
-    "value": 0.6879,
-    "std": 0.0095,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_colorectal_her2_status_prediction_internal",
-    "value": 0.6525,
-    "std": 0.0065,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_colorectal_her2_status_prediction_external_h5",
-    "value": 0.4971,
-    "std": 0.0051,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_colorectal_her2_status_prediction_external_h15",
-    "value": 0.5091,
-    "std": 0.0192,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_colorectal_ki_67_expression_prediction_internal",
-    "value": 0.6959,
-    "std": 0.0261,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_colorectal_ki_67_expression_prediction_external_h16",
-    "value": 0.7102,
-    "std": 0.0463,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_colorectal_ki_67_expression_prediction_external_h14",
-    "value": 0.6217,
-    "std": 0.013,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_colorectal_ki_67_expression_prediction_external_h15",
-    "value": 0.6004,
-    "std": 0.0279,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_colorectal_pd_l1_expression_prediction_internal",
-    "value": 0.6385,
-    "std": 0.0083,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
     "modelId": "sichuan_ctranspath",
     "taskId": "pb_colorectal_braf_mutation_prediction_internal",
     "value": 0.4802,
@@ -19422,30 +18590,6 @@
     "retrievedAt": "2024-12-01"
   },
   {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_colorectal_overall_survival_internal",
-    "value": 0.7226,
-    "std": 0.0362,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_colorectal_disease_free_survival_internal",
-    "value": 0.7088,
-    "std": 0.05,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_colorectal_disease_specific_survival_internal",
-    "value": 0.6654,
-    "std": 0.0508,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
     "modelId": "sichuan_ctranspath",
     "taskId": "pb_colorectal_overall_survival_internal",
     "value": 0.757,
@@ -19922,414 +19066,6 @@
     "taskId": "pb_colorectal_disease_specific_survival_internal",
     "value": 0.5868,
     "std": 0.0693,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_gastric_histological_grade_internal",
-    "value": 0.6693,
-    "std": 0.0187,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_gastric_histological_grade_external_h4",
-    "value": 0.7214,
-    "std": 0.0663,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_gastric_histological_grade_external_h3",
-    "value": 0.7339,
-    "std": 0.0457,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_gastric_histological_grade_external_h2",
-    "value": 0.729,
-    "std": 0.07,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_gastric_lauren_classification_internal",
-    "value": 0.5699,
-    "std": 0.0228,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_gastric_lauren_classification_external_h4",
-    "value": 0.5578,
-    "std": 0.0109,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_gastric_lauren_classification_external_h3",
-    "value": 0.5957,
-    "std": 0.0071,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_gastric_lauren_classification_external_h2",
-    "value": 0.5347,
-    "std": 0.005,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_gastric_pathological_subtype_internal",
-    "value": 0.6042,
-    "std": 0.0205,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_gastric_pathological_subtype_external_h2",
-    "value": 0.5924,
-    "std": 0.0425,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_gastric_perineural_invasion_internal",
-    "value": 0.8385,
-    "std": 0.01,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_gastric_perineural_invasion_external_h4",
-    "value": 0.6935,
-    "std": 0.008,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_gastric_perineural_invasion_external_h3",
-    "value": 0.7779,
-    "std": 0.0167,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_gastric_perineural_invasion_external_h2",
-    "value": 0.822,
-    "std": 0.0135,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_gastric_vascular_invasion_internal",
-    "value": 0.7543,
-    "std": 0.0101,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_gastric_vascular_invasion_external_h4",
-    "value": 0.6691,
-    "std": 0.0207,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_gastric_vascular_invasion_external_h3",
-    "value": 0.6586,
-    "std": 0.0068,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_gastric_lymphatic_vascular_invasion_internal",
-    "value": 0.8015,
-    "std": 0.0217,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_gastric_regional_lymph_node_metastasis_prediction_internal",
-    "value": 0.749,
-    "std": 0.0118,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_gastric_regional_lymph_node_metastasis_prediction_external_h4",
-    "value": 0.6333,
-    "std": 0.0097,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_gastric_regional_lymph_node_metastasis_prediction_external_h3",
-    "value": 0.6575,
-    "std": 0.0117,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_gastric_regional_lymph_node_metastasis_prediction_external_h2",
-    "value": 0.7416,
-    "std": 0.0133,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_gastric_tumor_invasion_depth_prediction_internal",
-    "value": 0.7181,
-    "std": 0.0252,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_gastric_tumor_invasion_depth_prediction_external_h4",
-    "value": 0.6711,
-    "std": 0.0139,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_gastric_tumor_invasion_depth_prediction_external_h3",
-    "value": 0.6397,
-    "std": 0.0198,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_gastric_tumor_invasion_depth_prediction_external_h2",
-    "value": 0.7248,
-    "std": 0.0161,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_gastric_helicobacter_pylori_detection_internal",
-    "value": 0.9114,
-    "std": 0.0062,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_gastric_helicobacter_pylori_detection_external_h2",
-    "value": 0.7496,
-    "std": 0.0203,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_gastric_helicobacter_pylori_detection_prospective_h1",
-    "value": 0.8684,
-    "std": 0.0114,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_gastric_acute_activity_detection_internal",
-    "value": 0.7959,
-    "std": 0.0101,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_gastric_acute_activity_severity_prediction_internal",
-    "value": 0.9242,
-    "std": 0.0006,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_gastric_acute_activity_severity_prediction_prospective_h1",
-    "value": 0.9143,
-    "std": 0.0008,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_gastric_gastric_atrophy_detection_internal",
-    "value": 0.8601,
-    "std": 0.0015,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_gastric_gastric_atrophy_detection_prospective_h1",
-    "value": 0.8225,
-    "std": 0.0068,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_gastric_chronic_gastritis_detection_internal",
-    "value": 0.9417,
-    "std": 0.0009,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_gastric_chronic_gastritis_detection_prospective_h1",
-    "value": 0.906,
-    "std": 0.0093,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_gastric_chronic_gastritis_severity_prediction_internal",
-    "value": 0.9056,
-    "std": 0.0013,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_gastric_chronic_gastritis_severity_prediction_prospective_h1",
-    "value": 0.8836,
-    "std": 0.0022,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_gastric_malignant_tumor_detection_internal",
-    "value": 0.9717,
-    "std": 0.0049,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_gastric_autoimmune_chronic_gastritis_with_helicobacter_pylori_detection_internal",
-    "value": 0.7972,
-    "std": 0.0114,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_gastric_helicobacter_pylori_associated_chronic_gastritis_detection_internal",
-    "value": 0.9081,
-    "std": 0.0152,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_gastric_polyp_detection_internal",
-    "value": 0.8139,
-    "std": 0.0121,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_gastric_polyp_detection_external_h1_biopsy",
-    "value": 0.7817,
-    "std": 0.0124,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_gastric_polyp_detection_prospective_h1",
-    "value": 0.8372,
-    "std": 0.0105,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_gastric_ulcer_detection_internal",
-    "value": 0.74,
-    "std": 0.0313,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_gastric_ulcer_detection_external_h1_biopsy",
-    "value": 0.7923,
-    "std": 0.0218,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_gastric_ulcer_detection_prospective_h1",
-    "value": 0.8174,
-    "std": 0.0247,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_gastric_abnormal_tissue_classification_internal",
-    "value": 0.8687,
-    "std": 0.0031,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_gastric_intestinal_metaplasia_detection_internal",
-    "value": 0.9314,
-    "std": 0.0087,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_gastric_intestinal_metaplasia_detection_external_h1_biopsy",
-    "value": 0.9089,
-    "std": 0.0127,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_gastric_intestinal_metaplasia_detection_prospective_h1",
-    "value": 0.8935,
-    "std": 0.0155,
     "source": "pathbench",
     "retrievedAt": "2024-12-01"
   },
@@ -28494,62 +27230,6 @@
     "retrievedAt": "2024-12-01"
   },
   {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_gastric_ki_67_expression_prediction_internal",
-    "value": 0.606,
-    "std": 0.0031,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_gastric_ki_67_expression_prediction_external_h1",
-    "value": 0.5568,
-    "std": 0.0075,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_gastric_ki_67_expression_prediction_external_h2",
-    "value": 0.5017,
-    "std": 0.0021,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_gastric_s_100_expression_prediction_internal",
-    "value": 0.7483,
-    "std": 0.0073,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_gastric_her2_expression_prediction_internal",
-    "value": 0.4926,
-    "std": 0.0067,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_gastric_her2_expression_prediction_external_h2",
-    "value": 0.5218,
-    "std": 0.0062,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_gastric_p53_expression_prediction_internal",
-    "value": 0.493,
-    "std": 0.0071,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
     "modelId": "sichuan_ctranspath",
     "taskId": "pb_gastric_ki_67_expression_prediction_internal",
     "value": 0.5917,
@@ -29670,22 +28350,6 @@
     "retrievedAt": "2024-12-01"
   },
   {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_gastric_overall_survival_internal",
-    "value": 0.6357,
-    "std": 0.0178,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_gastric_disease_free_survival_internal",
-    "value": 0.7149,
-    "std": 0.0582,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
     "modelId": "sichuan_ctranspath",
     "taskId": "pb_gastric_overall_survival_internal",
     "value": 0.6372,
@@ -30002,78 +28666,6 @@
     "taskId": "pb_gastric_disease_free_survival_internal",
     "value": 0.6963,
     "std": 0.0551,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_liver_mtm_hcc_classification_internal",
-    "value": 0.7106,
-    "std": 0.0076,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_liver_mtm_hcc_classification_external_h20",
-    "value": 0.8573,
-    "std": 0.0068,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_liver_mtm_hcc_classification_external_h21",
-    "value": 0.7648,
-    "std": 0.0113,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_liver_mtm_hcc_classification_external_h22",
-    "value": 0.6877,
-    "std": 0.0061,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_liver_edmondson_steiner_grading_internal",
-    "value": 0.6713,
-    "std": 0.0041,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_liver_edmondson_steiner_grading_external_h11",
-    "value": 0.6183,
-    "std": 0.0087,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_liver_who_grading_internal",
-    "value": 0.5159,
-    "std": 0.0294,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_liver_hcc_associated_with_cirrhosis_internal",
-    "value": 0.4087,
-    "std": 0.0363,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_liver_vessel_carcinoma_embolus_internal",
-    "value": 0.6229,
-    "std": 0.036,
     "source": "pathbench",
     "retrievedAt": "2024-12-01"
   },
@@ -31518,30 +30110,6 @@
     "retrievedAt": "2024-12-01"
   },
   {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_liver_afp_status_prediction_internal",
-    "value": 0.7265,
-    "std": 0.0532,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_liver_ck7_status_prediction_internal",
-    "value": 0.4672,
-    "std": 0.0682,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_liver_ck19_status_prediction_internal",
-    "value": 0.4791,
-    "std": 0.0138,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
     "modelId": "sichuan_ctranspath",
     "taskId": "pb_liver_afp_status_prediction_internal",
     "value": 0.7544,
@@ -32022,22 +30590,6 @@
     "retrievedAt": "2024-12-01"
   },
   {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_liver_overall_survival_internal",
-    "value": 0.5805,
-    "std": 0.027,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_liver_disease_free_survival_internal",
-    "value": 0.5459,
-    "std": 0.0302,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
     "modelId": "sichuan_ctranspath",
     "taskId": "pb_liver_overall_survival_internal",
     "value": 0.6456,
@@ -32354,134 +30906,6 @@
     "taskId": "pb_liver_disease_free_survival_internal",
     "value": 0.5772,
     "std": 0.0292,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_lung_metastatic_lung_cancer_prediction_internal",
-    "value": 0.8835,
-    "std": 0.0115,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_lung_metastatic_lung_cancer_prediction_external_h6",
-    "value": 0.682,
-    "std": 0.0095,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_lung_metastatic_lung_cancer_prediction_external_h5",
-    "value": 0.6497,
-    "std": 0.0242,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_lung_primary_site_prediction_internal",
-    "value": 0.8606,
-    "std": 0.0108,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_lung_primary_site_prediction_external_h6",
-    "value": 0.8162,
-    "std": 0.0081,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_lung_primary_site_prediction_external_h5",
-    "value": 0.6925,
-    "std": 0.005,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_lung_benign_vs._malignant_internal",
-    "value": 0.9546,
-    "std": 0.0028,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_lung_(frozen_section)_benign_vs._malignant_internal",
-    "value": 0.7841,
-    "std": 0.0325,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_lung_(frozen_section)_invasion_extent_prediction_in_luad_internal",
-    "value": 0.8132,
-    "std": 0.0127,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_lung_(frozen_section)_lymph_node_metastasis_detection_internal",
-    "value": 0.5777,
-    "std": 0.0207,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_lung_nsclc_subtype_classification_internal",
-    "value": 0.8605,
-    "std": 0.0072,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_lung_histological_subtype_classification_internal",
-    "value": 0.8218,
-    "std": 0.0059,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_lung_histological_subtype_classification_prospective_h1",
-    "value": 0.8029,
-    "std": 0.0204,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_lung_spread_through_air_spaces_internal",
-    "value": 0.6142,
-    "std": 0.0094,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_lung_neural_invasion_internal",
-    "value": 0.7698,
-    "std": 0.0282,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_lung_vascular_thrombus_internal",
-    "value": 0.8656,
-    "std": 0.0161,
     "source": "pathbench",
     "retrievedAt": "2024-12-01"
   },
@@ -35046,94 +33470,6 @@
     "retrievedAt": "2024-12-01"
   },
   {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_lung_ck7_status_prediction_internal",
-    "value": 0.7252,
-    "std": 0.0097,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_lung_ck7_status_prediction_prospective_h1",
-    "value": 0.6574,
-    "std": 0.0238,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_lung_ttf1_status_prediction_internal",
-    "value": 0.783,
-    "std": 0.0051,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_lung_ttf1_status_prediction_prospective_h1",
-    "value": 0.5618,
-    "std": 0.0077,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_lung_napsina_status_prediction_internal",
-    "value": 0.8253,
-    "std": 0.0195,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_lung_napsina_status_prediction_prospective_h1",
-    "value": 0.7055,
-    "std": 0.0193,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_lung_ki_67_status_prediction_internal",
-    "value": 0.7345,
-    "std": 0.0058,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_lung_p40_status_prediction_internal",
-    "value": 0.6535,
-    "std": 0.0205,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_lung_p40_status_prediction_prospective_h1",
-    "value": 0.5666,
-    "std": 0.009,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_lung_p63_status_prediction_internal",
-    "value": 0.5066,
-    "std": 0.0055,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_lung_p63_status_prediction_prospective_h1",
-    "value": 0.6163,
-    "std": 0.0108,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
     "modelId": "sichuan_ctranspath",
     "taskId": "pb_lung_ck7_status_prediction_internal",
     "value": 0.8411,
@@ -36894,22 +35230,6 @@
     "retrievedAt": "2024-12-01"
   },
   {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_bladder_benign_vs._malignant_internal",
-    "value": 0.9161,
-    "std": 0.0405,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_bladder_fine_grained_tissue_type_internal",
-    "value": 0.7752,
-    "std": 0.0259,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
     "modelId": "sichuan_ctranspath",
     "taskId": "pb_bladder_benign_vs._malignant_internal",
     "value": 0.9769,
@@ -37226,30 +35546,6 @@
     "taskId": "pb_bladder_fine_grained_tissue_type_internal",
     "value": 0.7932,
     "std": 0.0204,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_brain_idh_mutation_prediction_internal",
-    "value": 0.8308,
-    "std": 0.009,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_brain_histological_subtyping_internal",
-    "value": 0.8587,
-    "std": 0.0075,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_brain_who_grading_internal",
-    "value": 0.7689,
-    "std": 0.0164,
     "source": "pathbench",
     "retrievedAt": "2024-12-01"
   },
@@ -37734,30 +36030,6 @@
     "retrievedAt": "2024-12-01"
   },
   {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_cervical_histological_subtyping_internal",
-    "value": 0.7129,
-    "std": 0.0074,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_cervical_intraepithelial_neoplasia_grading_internal",
-    "value": 0.7004,
-    "std": 0.0441,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_cervical_keratinizing_vs_non_keratinizing_in_scc_internal",
-    "value": 0.5728,
-    "std": 0.0061,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
     "modelId": "sichuan_ctranspath",
     "taskId": "pb_cervical_histological_subtyping_internal",
     "value": 0.6723,
@@ -38238,22 +36510,6 @@
     "retrievedAt": "2024-12-01"
   },
   {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_esophagus_immunotherapy_benefits_prediction_internal",
-    "value": 0.4538,
-    "std": 0.0554,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_esophagus_immunotherapy_benefits_prediction_external_h26",
-    "value": 0.6153,
-    "std": 0.0407,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
     "modelId": "sichuan_ctranspath",
     "taskId": "pb_esophagus_immunotherapy_benefits_prediction_internal",
     "value": 0.5618,
@@ -38574,22 +36830,6 @@
     "retrievedAt": "2024-12-01"
   },
   {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_prostate_cancer_detection_internal",
-    "value": 0.6667,
-    "std": 0.0375,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_prostate_cancer_detection_external_h23",
-    "value": 0.55,
-    "std": 0.0686,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
     "modelId": "sichuan_ctranspath",
     "taskId": "pb_prostate_cancer_detection_internal",
     "value": 0.9465,
@@ -38906,38 +37146,6 @@
     "taskId": "pb_prostate_cancer_detection_external_h23",
     "value": 0.8782,
     "std": 0.0257,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_soft_tissue_histological_subtyping_internal",
-    "value": 0.8565,
-    "std": 0.0091,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_soft_tissue_histological_subtyping_external_h18",
-    "value": 0.8053,
-    "std": 0.0113,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_soft_tissue_liposarcoma_subtyping_internal",
-    "value": 0.8186,
-    "std": 0.0153,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_soft_tissue_liposarcoma_subtyping_external_h18",
-    "value": 0.7998,
-    "std": 0.0118,
     "source": "pathbench",
     "retrievedAt": "2024-12-01"
   },
@@ -39578,46 +37786,6 @@
     "taskId": "pb_soft_tissue_liposarcoma_subtyping_external_h18",
     "value": 0.7987,
     "std": 0.0045,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_thyroid_tnm_t_stage_prediction_internal",
-    "value": 0.8362,
-    "std": 0.0043,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_thyroid_tnm_t_stage_prediction_external_h8",
-    "value": 0.4408,
-    "std": 0.0184,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_thyroid_lymph_node_metastasis_internal",
-    "value": 0.9495,
-    "std": 0.0044,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_thyroid_overall_survival_internal",
-    "value": 0.8808,
-    "std": 0.095,
-    "source": "pathbench",
-    "retrievedAt": "2024-12-01"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "pb_thyroid_disease_free_survival_internal",
-    "value": 0.9271,
-    "std": 0.0163,
     "source": "pathbench",
     "retrievedAt": "2024-12-01"
   },
@@ -54432,13 +52600,6 @@
     "source": "sinai"
   },
   {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "sinai_mshs_bladder",
-    "value": 0.938,
-    "std": 0.027,
-    "source": "sinai"
-  },
-  {
     "modelId": "bioptimus_h_optimus_0",
     "taskId": "sinai_mshs_breast",
     "value": 0.981,
@@ -54506,13 +52667,6 @@
     "taskId": "sinai_mshs_breast",
     "value": 0.969,
     "std": 0.011,
-    "source": "sinai"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "sinai_mshs_breast",
-    "value": 0.932,
-    "std": 0.013,
     "source": "sinai"
   },
   {
@@ -54586,13 +52740,6 @@
     "source": "sinai"
   },
   {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "sinai_mshs_colorectal",
-    "value": 0.95,
-    "std": 0.022,
-    "source": "sinai"
-  },
-  {
     "modelId": "bioptimus_h_optimus_0",
     "taskId": "sinai_mshs_dcis",
     "value": 0.992,
@@ -54660,13 +52807,6 @@
     "taskId": "sinai_mshs_dcis",
     "value": 0.974,
     "std": 0.025,
-    "source": "sinai"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "sinai_mshs_dcis",
-    "value": 0.951,
-    "std": 0.034,
     "source": "sinai"
   },
   {
@@ -54740,13 +52880,6 @@
     "source": "sinai"
   },
   {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "sinai_mshs_ibd",
-    "value": 0.939,
-    "std": 0.02,
-    "source": "sinai"
-  },
-  {
     "modelId": "bioptimus_h_optimus_0",
     "taskId": "sinai_mshs_kidney",
     "value": 0.973,
@@ -54814,13 +52947,6 @@
     "taskId": "sinai_mshs_kidney",
     "value": 0.962,
     "std": 0.009,
-    "source": "sinai"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "sinai_mshs_kidney",
-    "value": 0.952,
-    "std": 0.012,
     "source": "sinai"
   },
   {
@@ -54894,13 +53020,6 @@
     "source": "sinai"
   },
   {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "sinai_mshs_oral",
-    "value": 0.966,
-    "std": 0.024,
-    "source": "sinai"
-  },
-  {
     "modelId": "bioptimus_h_optimus_0",
     "taskId": "sinai_mshs_prostate",
     "value": 0.991,
@@ -54971,13 +53090,6 @@
     "source": "sinai"
   },
   {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "sinai_mshs_prostate",
-    "value": 0.985,
-    "std": 0.007,
-    "source": "sinai"
-  },
-  {
     "modelId": "bioptimus_h_optimus_0",
     "taskId": "sinai_mshs_thyroid",
     "value": 0.975,
@@ -55044,13 +53156,6 @@
     "modelId": "sichuan_ctranspath",
     "taskId": "sinai_mshs_thyroid",
     "value": 0.971,
-    "std": 0.013,
-    "source": "sinai"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "sinai_mshs_thyroid",
-    "value": 0.968,
     "std": 0.013,
     "source": "sinai"
   },
@@ -55125,13 +53230,6 @@
     "source": "sinai"
   },
   {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "sinai_mshs_bca_er",
-    "value": 0.912,
-    "std": 0.022,
-    "source": "sinai"
-  },
-  {
     "modelId": "bioptimus_h_optimus_0",
     "taskId": "sinai_mshs_bca_her2",
     "value": 0.86,
@@ -55199,13 +53297,6 @@
     "taskId": "sinai_mshs_bca_her2",
     "value": 0.803,
     "std": 0.023,
-    "source": "sinai"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "sinai_mshs_bca_her2",
-    "value": 0.772,
-    "std": 0.039,
     "source": "sinai"
   },
   {
@@ -55279,13 +53370,6 @@
     "source": "sinai"
   },
   {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "sinai_mshs_bca_pr",
-    "value": 0.838,
-    "std": 0.027,
-    "source": "sinai"
-  },
-  {
     "modelId": "bioptimus_h_optimus_0",
     "taskId": "sinai_mshs_biome_hrd",
     "value": 0.695,
@@ -55353,13 +53437,6 @@
     "taskId": "sinai_mshs_biome_hrd",
     "value": 0.672,
     "std": 0.14,
-    "source": "sinai"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "sinai_mshs_biome_hrd",
-    "value": 0.545,
-    "std": 0.138,
     "source": "sinai"
   },
   {
@@ -55433,13 +53510,6 @@
     "source": "sinai"
   },
   {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "sinai_mshs_luad_egfr",
-    "value": 0.594,
-    "std": 0.057,
-    "source": "sinai"
-  },
-  {
     "modelId": "bioptimus_h_optimus_0",
     "taskId": "sinai_mskcc_luad_alk",
     "value": 0.821,
@@ -55507,13 +53577,6 @@
     "taskId": "sinai_mskcc_luad_alk",
     "value": 0.732,
     "std": 0.049,
-    "source": "sinai"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "sinai_mskcc_luad_alk",
-    "value": 0.625,
-    "std": 0.062,
     "source": "sinai"
   },
   {
@@ -55587,13 +53650,6 @@
     "source": "sinai"
   },
   {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "sinai_mskcc_luad_egfr",
-    "value": 0.649,
-    "std": 0.031,
-    "source": "sinai"
-  },
-  {
     "modelId": "bioptimus_h_optimus_0",
     "taskId": "sinai_mskcc_luad_kras",
     "value": 0.711,
@@ -55661,13 +53717,6 @@
     "taskId": "sinai_mskcc_luad_kras",
     "value": 0.633,
     "std": 0.032,
-    "source": "sinai"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "sinai_mskcc_luad_kras",
-    "value": 0.546,
-    "std": 0.062,
     "source": "sinai"
   },
   {
@@ -55741,13 +53790,6 @@
     "source": "sinai"
   },
   {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "sinai_mskcc_luad_stk11",
-    "value": 0.657,
-    "std": 0.061,
-    "source": "sinai"
-  },
-  {
     "modelId": "bioptimus_h_optimus_0",
     "taskId": "sinai_mskcc_luad_tp53",
     "value": 0.732,
@@ -55815,13 +53857,6 @@
     "taskId": "sinai_mskcc_luad_tp53",
     "value": 0.708,
     "std": 0.029,
-    "source": "sinai"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "sinai_mskcc_luad_tp53",
-    "value": 0.658,
-    "std": 0.043,
     "source": "sinai"
   },
   {
@@ -55895,13 +53930,6 @@
     "source": "sinai"
   },
   {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "sinai_mskcc_nsclc_io",
-    "value": 0.537,
-    "std": 0.077,
-    "source": "sinai"
-  },
-  {
     "modelId": "bioptimus_h_optimus_0",
     "taskId": "sinai_suh_melanoma_braf",
     "value": 0.705,
@@ -55972,13 +54000,6 @@
     "source": "sinai"
   },
   {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "sinai_suh_melanoma_braf",
-    "value": 0.567,
-    "std": 0.06,
-    "source": "sinai"
-  },
-  {
     "modelId": "bioptimus_h_optimus_0",
     "taskId": "sinai_suh_melanoma_nras",
     "value": 0.65,
@@ -56046,13 +54067,6 @@
     "taskId": "sinai_suh_melanoma_nras",
     "value": 0.575,
     "std": 0.055,
-    "source": "sinai"
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "sinai_suh_melanoma_nras",
-    "value": 0.53,
-    "std": 0.058,
     "source": "sinai"
   },
   {
@@ -61117,16 +59131,6 @@
     "rank": 25
   },
   {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "hest_idc",
-    "value": 0.4739,
-    "source": "hest",
-    "sourceUrl": "https://raw.githubusercontent.com/mahmoodlab/HEST/main/README.md",
-    "retrievedAt": "2026-12-02",
-    "protocol": "Official HEST repository leaderboard; PCA-256 ridge regression, nine tasks, Pearson correlation.",
-    "rank": 26
-  },
-  {
     "modelId": "bioptimus_h_optimus_0",
     "taskId": "hest_prad",
     "value": 0.3848,
@@ -61307,16 +59311,6 @@
     "rank": 22
   },
   {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "hest_prad",
-    "value": 0.3044,
-    "source": "hest",
-    "sourceUrl": "https://raw.githubusercontent.com/mahmoodlab/HEST/main/README.md",
-    "retrievedAt": "2026-12-02",
-    "protocol": "Official HEST repository leaderboard; PCA-256 ridge regression, nine tasks, Pearson correlation.",
-    "rank": 23
-  },
-  {
     "modelId": "hist_ai_hibou_l",
     "taskId": "hest_prad",
     "value": 0.2945,
@@ -61324,7 +59318,7 @@
     "sourceUrl": "https://raw.githubusercontent.com/mahmoodlab/HEST/main/README.md",
     "retrievedAt": "2026-12-02",
     "protocol": "Official HEST repository leaderboard; PCA-256 ridge regression, nine tasks, Pearson correlation.",
-    "rank": 24
+    "rank": 23
   },
   {
     "modelId": "mahmood_lab_uni",
@@ -61334,7 +59328,7 @@
     "sourceUrl": "https://raw.githubusercontent.com/mahmoodlab/HEST/main/README.md",
     "retrievedAt": "2026-12-02",
     "protocol": "Official HEST repository leaderboard; PCA-256 ridge regression, nine tasks, Pearson correlation.",
-    "rank": 25
+    "rank": 24
   },
   {
     "modelId": "lunit_vit_s_8",
@@ -61344,7 +59338,7 @@
     "sourceUrl": "https://raw.githubusercontent.com/mahmoodlab/HEST/main/README.md",
     "retrievedAt": "2026-12-02",
     "protocol": "Official HEST repository leaderboard; PCA-256 ridge regression, nine tasks, Pearson correlation.",
-    "rank": 26
+    "rank": 25
   },
   {
     "modelId": "paige_ai_virchow",
@@ -61557,16 +59551,6 @@
     "rank": 25
   },
   {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "hest_paad",
-    "value": 0.388,
-    "source": "hest",
-    "sourceUrl": "https://raw.githubusercontent.com/mahmoodlab/HEST/main/README.md",
-    "retrievedAt": "2026-12-02",
-    "protocol": "Official HEST repository leaderboard; PCA-256 ridge regression, nine tasks, Pearson correlation.",
-    "rank": 26
-  },
-  {
     "modelId": "mahmood_lab_uni2",
     "taskId": "hest_skcm",
     "value": 0.6606,
@@ -61777,16 +59761,6 @@
     "rank": 25
   },
   {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "hest_skcm",
-    "value": 0.4821,
-    "source": "hest",
-    "sourceUrl": "https://raw.githubusercontent.com/mahmoodlab/HEST/main/README.md",
-    "retrievedAt": "2026-12-02",
-    "protocol": "Official HEST repository leaderboard; PCA-256 ridge regression, nine tasks, Pearson correlation.",
-    "rank": 26
-  },
-  {
     "modelId": "bioptimus_h_optimus_1",
     "taskId": "hest_coad",
     "value": 0.3195,
@@ -61937,16 +59911,6 @@
     "rank": 17
   },
   {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "hest_coad",
-    "value": 0.25,
-    "source": "hest",
-    "sourceUrl": "https://raw.githubusercontent.com/mahmoodlab/HEST/main/README.md",
-    "retrievedAt": "2026-12-02",
-    "protocol": "Official HEST repository leaderboard; PCA-256 ridge regression, nine tasks, Pearson correlation.",
-    "rank": 18
-  },
-  {
     "modelId": "owkin_phikon_v2",
     "taskId": "hest_coad",
     "value": 0.25,
@@ -61964,7 +59928,7 @@
     "sourceUrl": "https://raw.githubusercontent.com/mahmoodlab/HEST/main/README.md",
     "retrievedAt": "2026-12-02",
     "protocol": "Official HEST repository leaderboard; PCA-256 ridge regression, nine tasks, Pearson correlation.",
-    "rank": 21
+    "rank": 20
   },
   {
     "modelId": "sichuan_ctranspath",
@@ -61974,7 +59938,7 @@
     "sourceUrl": "https://raw.githubusercontent.com/mahmoodlab/HEST/main/README.md",
     "retrievedAt": "2026-12-02",
     "protocol": "Official HEST repository leaderboard; PCA-256 ridge regression, nine tasks, Pearson correlation.",
-    "rank": 23
+    "rank": 22
   },
   {
     "modelId": "stanford_university_musk",
@@ -61984,7 +59948,7 @@
     "sourceUrl": "https://raw.githubusercontent.com/mahmoodlab/HEST/main/README.md",
     "retrievedAt": "2026-12-02",
     "protocol": "Official HEST repository leaderboard; PCA-256 ridge regression, nine tasks, Pearson correlation.",
-    "rank": 24
+    "rank": 23
   },
   {
     "modelId": "kaiko_ai_vit_s_8",
@@ -61994,7 +59958,7 @@
     "sourceUrl": "https://raw.githubusercontent.com/mahmoodlab/HEST/main/README.md",
     "retrievedAt": "2026-12-02",
     "protocol": "Official HEST repository leaderboard; PCA-256 ridge regression, nine tasks, Pearson correlation.",
-    "rank": 25
+    "rank": 24
   },
   {
     "modelId": "kaiko_ai_vit_s_16",
@@ -62004,7 +59968,7 @@
     "sourceUrl": "https://raw.githubusercontent.com/mahmoodlab/HEST/main/README.md",
     "retrievedAt": "2026-12-02",
     "protocol": "Official HEST repository leaderboard; PCA-256 ridge regression, nine tasks, Pearson correlation.",
-    "rank": 26
+    "rank": 25
   },
   {
     "modelId": "bioptimus_h_optimus_1",
@@ -62217,16 +60181,6 @@
     "rank": 25
   },
   {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "hest_read",
-    "value": 0.0783,
-    "source": "hest",
-    "sourceUrl": "https://raw.githubusercontent.com/mahmoodlab/HEST/main/README.md",
-    "retrievedAt": "2026-12-02",
-    "protocol": "Official HEST repository leaderboard; PCA-256 ridge regression, nine tasks, Pearson correlation.",
-    "rank": 26
-  },
-  {
     "modelId": "paige_ai_virchow2",
     "taskId": "hest_ccrcc",
     "value": 0.2719,
@@ -62377,16 +60331,6 @@
     "rank": 19
   },
   {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "hest_ccrcc",
-    "value": 0.2252,
-    "source": "hest",
-    "sourceUrl": "https://raw.githubusercontent.com/mahmoodlab/HEST/main/README.md",
-    "retrievedAt": "2026-12-02",
-    "protocol": "Official HEST repository leaderboard; PCA-256 ridge regression, nine tasks, Pearson correlation.",
-    "rank": 20
-  },
-  {
     "modelId": "kaiko_ai_vit_l_14",
     "taskId": "hest_ccrcc",
     "value": 0.2194,
@@ -62394,7 +60338,7 @@
     "sourceUrl": "https://raw.githubusercontent.com/mahmoodlab/HEST/main/README.md",
     "retrievedAt": "2026-12-02",
     "protocol": "Official HEST repository leaderboard; PCA-256 ridge regression, nine tasks, Pearson correlation.",
-    "rank": 21
+    "rank": 20
   },
   {
     "modelId": "mahmood_lab_conch",
@@ -62404,7 +60348,7 @@
     "sourceUrl": "https://raw.githubusercontent.com/mahmoodlab/HEST/main/README.md",
     "retrievedAt": "2026-12-02",
     "protocol": "Official HEST repository leaderboard; PCA-256 ridge regression, nine tasks, Pearson correlation.",
-    "rank": 22
+    "rank": 21
   },
   {
     "modelId": "mahmood_lab_conch_1_5",
@@ -62414,7 +60358,7 @@
     "sourceUrl": "https://raw.githubusercontent.com/mahmoodlab/HEST/main/README.md",
     "retrievedAt": "2026-12-02",
     "protocol": "Official HEST repository leaderboard; PCA-256 ridge regression, nine tasks, Pearson correlation.",
-    "rank": 23
+    "rank": 22
   },
   {
     "modelId": "kaiko_ai_midnight_12k",
@@ -62424,7 +60368,7 @@
     "sourceUrl": "https://raw.githubusercontent.com/mahmoodlab/HEST/main/README.md",
     "retrievedAt": "2026-12-02",
     "protocol": "Official HEST repository leaderboard; PCA-256 ridge regression, nine tasks, Pearson correlation.",
-    "rank": 24
+    "rank": 23
   },
   {
     "modelId": "kaiko_ai_vit_s_16",
@@ -62434,7 +60378,7 @@
     "sourceUrl": "https://raw.githubusercontent.com/mahmoodlab/HEST/main/README.md",
     "retrievedAt": "2026-12-02",
     "protocol": "Official HEST repository leaderboard; PCA-256 ridge regression, nine tasks, Pearson correlation.",
-    "rank": 25
+    "rank": 24
   },
   {
     "modelId": "stanford_university_musk",
@@ -62444,7 +60388,7 @@
     "sourceUrl": "https://raw.githubusercontent.com/mahmoodlab/HEST/main/README.md",
     "retrievedAt": "2026-12-02",
     "protocol": "Official HEST repository leaderboard; PCA-256 ridge regression, nine tasks, Pearson correlation.",
-    "rank": 26
+    "rank": 25
   },
   {
     "modelId": "bioptimus_h_optimus_1",
@@ -62657,16 +60601,6 @@
     "rank": 25
   },
   {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "hest_luad",
-    "value": 0.4949,
-    "source": "hest",
-    "sourceUrl": "https://raw.githubusercontent.com/mahmoodlab/HEST/main/README.md",
-    "retrievedAt": "2026-12-02",
-    "protocol": "Official HEST repository leaderboard; PCA-256 ridge regression, nine tasks, Pearson correlation.",
-    "rank": 26
-  },
-  {
     "modelId": "bioptimus_h_optimus_1",
     "taskId": "hest_lymph_idc",
     "value": 0.2774,
@@ -62847,16 +60781,6 @@
     "rank": 22
   },
   {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "hest_lymph_idc",
-    "value": 0.2305,
-    "source": "hest",
-    "sourceUrl": "https://raw.githubusercontent.com/mahmoodlab/HEST/main/README.md",
-    "retrievedAt": "2026-12-02",
-    "protocol": "Official HEST repository leaderboard; PCA-256 ridge regression, nine tasks, Pearson correlation.",
-    "rank": 23
-  },
-  {
     "modelId": "kaiko_ai_vit_l_14",
     "taskId": "hest_lymph_idc",
     "value": 0.2283,
@@ -62864,7 +60788,7 @@
     "sourceUrl": "https://raw.githubusercontent.com/mahmoodlab/HEST/main/README.md",
     "retrievedAt": "2026-12-02",
     "protocol": "Official HEST repository leaderboard; PCA-256 ridge regression, nine tasks, Pearson correlation.",
-    "rank": 24
+    "rank": 23
   },
   {
     "modelId": "kaiko_ai_vit_b_8",
@@ -62874,7 +60798,7 @@
     "sourceUrl": "https://raw.githubusercontent.com/mahmoodlab/HEST/main/README.md",
     "retrievedAt": "2026-12-02",
     "protocol": "Official HEST repository leaderboard; PCA-256 ridge regression, nine tasks, Pearson correlation.",
-    "rank": 25
+    "rank": 24
   },
   {
     "modelId": "kaiko_ai_vit_s_16",
@@ -62884,7 +60808,7 @@
     "sourceUrl": "https://raw.githubusercontent.com/mahmoodlab/HEST/main/README.md",
     "retrievedAt": "2026-12-02",
     "protocol": "Official HEST repository leaderboard; PCA-256 ridge regression, nine tasks, Pearson correlation.",
-    "rank": 26
+    "rank": 25
   },
   {
     "modelId": "sophont_ai_openmidnight",
@@ -63024,7 +60948,7 @@
     "sourceUrl": "https://raw.githubusercontent.com/mahmoodlab/HEST/main/README.md",
     "retrievedAt": "2026-12-02",
     "protocol": "Official HEST repository leaderboard; PCA-256 ridge regression, nine tasks, Pearson correlation.",
-    "rank": 20
+    "rank": 19
   },
   {
     "modelId": "hkust_gpfm",
@@ -63034,7 +60958,7 @@
     "sourceUrl": "https://raw.githubusercontent.com/mahmoodlab/HEST/main/README.md",
     "retrievedAt": "2026-12-02",
     "protocol": "Official HEST repository leaderboard; PCA-256 ridge regression, nine tasks, Pearson correlation.",
-    "rank": 22
+    "rank": 21
   },
   {
     "modelId": "bioptimus_h0_mini",
@@ -64953,16 +62877,6 @@
     "ciUpper": 0.655
   },
   {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "bc_survival_gustafsson_rfs_all",
-    "value": 0.612,
-    "rank": 13,
-    "source": "bc_survival_gustafsson",
-    "retrievedAt": "2026-05-05T00:00:00Z",
-    "ciLower": 0.588,
-    "ciUpper": 0.635
-  },
-  {
     "modelId": "bioptimus_h_optimus_1",
     "taskId": "bc_survival_gustafsson_rfs_erp_her2n",
     "value": 0.67,
@@ -65083,16 +62997,6 @@
     "ciUpper": 0.652
   },
   {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "bc_survival_gustafsson_rfs_erp_her2n",
-    "value": 0.6,
-    "rank": 13,
-    "source": "bc_survival_gustafsson",
-    "retrievedAt": "2026-05-05T00:00:00Z",
-    "ciLower": 0.572,
-    "ciUpper": 0.627
-  },
-  {
     "modelId": "bioptimus_h_optimus_1",
     "taskId": "bc_survival_gustafsson_pfs_all",
     "value": 0.702,
@@ -65201,16 +63105,6 @@
     "retrievedAt": "2026-05-05T00:00:00Z",
     "ciLower": 0.609,
     "ciUpper": 0.686
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "bc_survival_gustafsson_pfs_all",
-    "value": 0.628,
-    "rank": 12,
-    "source": "bc_survival_gustafsson",
-    "retrievedAt": "2026-05-05T00:00:00Z",
-    "ciLower": 0.59,
-    "ciUpper": 0.666
   },
   {
     "modelId": "sichuan_retccl",
@@ -65331,16 +63225,6 @@
     "retrievedAt": "2026-05-05T00:00:00Z",
     "ciLower": 0.573,
     "ciUpper": 0.67
-  },
-  {
-    "modelId": "meta_ai_resnet50_imagenet",
-    "taskId": "bc_survival_gustafsson_pfs_erp_her2n",
-    "value": 0.606,
-    "rank": 12,
-    "source": "bc_survival_gustafsson",
-    "retrievedAt": "2026-05-05T00:00:00Z",
-    "ciLower": 0.557,
-    "ciUpper": 0.655
   },
   {
     "modelId": "sichuan_retccl",

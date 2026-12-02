@@ -5,6 +5,8 @@ from pathlib import Path
 import shutil
 import tempfile
 import unittest
+from collections import defaultdict
+from statistics import mean
 
 ROOT = Path(__file__).resolve().parents[2]
 DATA = ROOT / 'frontend/src/data'
@@ -67,7 +69,7 @@ class RefreshTests(unittest.TestCase):
             self.assertFalse((target / 'evaluations.json').exists())
 
     def test_official_rosters_and_source_values(self):
-        for benchmark, count in [('eva', 15), ('hest', 26), ('pathorob', 27), ('thunder', 28)]:
+        for benchmark, count in [('eva', 15), ('hest', 25), ('pathorob', 27), ('thunder', 28)]:
             rows, ranks = refresh.official_results(benchmark, self.manifest['officialBenchmarks'][benchmark])
             self.assertEqual(len({r['modelId'] for r in rows}), count)
             self.assertTrue(all(r['sourceUrl'] == refresh.OFFICIAL_URLS[benchmark] for r in rows))
@@ -106,6 +108,58 @@ class RefreshTests(unittest.TestCase):
             self.assertEqual(len({r['modelId'] for r in rows}), entry['models'])
         publications = {b['id'] for b in benchmarks.values() if b['sourceKind'] == 'benchmark-publication'}
         self.assertEqual(publications, {'stamp', 'bc_survival_gustafsson'})
+
+    def test_pathology_scope_for_every_benchmark_and_importer(self):
+        self.assertTrue(all(m.get('domain') == 'pathology' for m in self.models.values()))
+        self.assertNotIn('meta_ai_resnet50_imagenet', self.models)
+        self.assertFalse(any(m['pretrainingData'] == 'ImageNet-1K' for m in self.models.values()))
+        benchmarks = refresh.read(DATA / 'benchmarks.json')
+        rankings = refresh.read(DATA / 'rankings.json')
+        for benchmark in benchmarks:
+            mid = benchmark['id']
+            with self.subTest(benchmark=mid):
+                self.assertTrue(set(rankings[mid]).issubset(self.models))
+                rows = [r for r in self.results if r['source'] == mid]
+                self.assertTrue(all(r['modelId'] in self.models for r in rows))
+        for panel in self.manifest['officialBenchmarks'].values():
+            self.assertTrue(set(panel['modelMap'].values()).issubset(self.models))
+        for filename, mapping in [('update_croma_data.py', 'MODEL_KEY_MAP'),
+                                  ('update_pfm_densebench_data.py', 'MODEL_KEY_MAP'),
+                                  ('update_stanford_data.py', 'MODEL_NAME_MAP')]:
+            module_spec = importlib.util.spec_from_file_location('updater', ROOT / 'scraper' / filename)
+            module = importlib.util.module_from_spec(module_spec)
+            module_spec.loader.exec_module(module)
+            self.assertTrue(set(getattr(module, mapping).values()).issubset(self.models), filename)
+        self.assertIn('sichuan_retccl', self.models)  # Pathology-trained ResNets remain eligible.
+        self.assertIn('toronto_ciga', self.models)
+
+    def test_refresh_rejects_unreviewed_model_and_keeps_generic_source_row_excluded(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            target = Path(tmp)
+            self.copy_data(target)
+            manifest = {**self.manifest, 'models': [*self.manifest['models'],
+                {'id': 'generic_baseline', 'name': 'Generic vision baseline'}]}
+            with self.assertRaisesRegex(AssertionError, 'Only reviewed pathology'):
+                refresh.apply_refresh(target, manifest)
+        panel = self.manifest['officialBenchmarks']['hest']
+        self.assertIn('ResNet50', panel['excludedModels'])
+        rows, _ = refresh.official_results('hest', panel)
+        self.assertEqual(len(rows), 25 * 9)
+        self.assertTrue(all(r['modelId'] in self.models for r in rows))
+
+    def test_derived_ranks_use_only_the_retained_pathology_field(self):
+        rankings = refresh.read(DATA / 'rankings.json')
+        for benchmark in ['pathbench', 'sinai', 'hest']:
+            by_task, by_model = defaultdict(list), defaultdict(list)
+            for row in self.results:
+                if row['source'] == benchmark:
+                    by_task[row['taskId']].append(row)
+            for rows in by_task.values():
+                for row in rows:
+                    rank = 1 + sum(other['value'] > row['value'] for other in rows)
+                    by_model[row['modelId']].append(rank)
+            for mid, ranks in by_model.items():
+                self.assertEqual(rankings[benchmark][mid]['avgRank'], round(mean(ranks), 4))
 
 
 if __name__ == '__main__':

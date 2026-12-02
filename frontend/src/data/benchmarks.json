@@ -53,7 +53,7 @@
     "paperUrl": "https://arxiv.org/abs/2505.20202",
     "resultsUrl": "https://github.com/birkhoffkiki/PathBench/blob/master/src/data/performance.json",
     "sourceCheckedAt": "2026-12-02",
-    "sourceNote": "Official performance.json; 21 models across 229 tasks. Means and sample standard deviations are calculated from the published runs and displayed to four decimals.",
+    "sourceNote": "Official performance.json; 20 pathology models across 229 tasks. Means and sample standard deviations are calculated from the published runs and displayed to four decimals. ImageNet ResNet50 is excluded; derived ranks use pathology models only.",
     "sourceKind": "repository"
   },
   {
@@ -114,7 +114,7 @@
     ],
     "taskCount": 9,
     "sourceCheckedAt": "2026-12-02",
-    "sourceNote": "Official README leaderboard; 26 models across nine tasks. Includes GenBio-PathFM. Neither Mettle nor RudolfV-2 appears in this source.",
+    "sourceNote": "Official README leaderboard; 25 pathology models across nine tasks. Includes GenBio-PathFM. Neither Mettle nor RudolfV-2 appears in this source. ImageNet ResNet50 is excluded.",
     "sourceKind": "repository"
   },
   {
@@ -174,7 +174,7 @@
     ],
     "taskCount": 22,
     "sourceCheckedAt": "2026-12-02",
-    "sourceNote": "Official README leaderboard; 11 models across 22 tasks. Means and standard deviations retain the source’s three decimal places.",
+    "sourceNote": "Official README leaderboard; 10 pathology models across 22 tasks. Means and standard deviations retain the source’s three decimal places. ImageNet ResNet50 is excluded; derived ranks use pathology models only.",
     "sourceKind": "repository"
   },
   {
@@ -305,7 +305,7 @@
       "survival",
       "H&E"
     ],
-    "description": "Multi-cohort benchmark by Gustafsson et al. (2026) evaluating 13 pathology foundation models on breast cancer survival prediction (RFS and PFS) across three independent Swedish clinical cohorts (N=5,434 patients). Models are assessed on all patients and on the ER+ & HER2− subgroup, using concordance index (C-index) as the primary metric.",
+    "description": "Multi-cohort benchmark by Gustafsson et al. (2026) evaluating 12 pathology models and an ImageNet baseline (excluded here) on breast cancer survival prediction (RFS and PFS) across three independent Swedish clinical cohorts (N=5,434 patients). Models are assessed on all patients and on the ER+ & HER2− subgroup, using concordance index (C-index) as the primary metric.",
     "url": "https://arxiv.org/abs/2604.24679",
     "paperUrl": "https://arxiv.org/abs/2604.24679",
     "organs": [
@@ -313,7 +313,7 @@
     ],
     "taskCount": 4,
     "sourceCheckedAt": "2026-12-02",
-    "sourceNote": "Original benchmark paper, Table 1 (arXiv:2604.24679v1). All 52 means, 104 confidence bounds and 52 task ranks verified. No official results repository was found; this benchmark uses the paper as its explicit source.",
+    "sourceNote": "Original benchmark paper, Table 1 (arXiv:2604.24679v1). All 48 pathology-model means, 96 confidence bounds and 48 task ranks verified. The paper’s ImageNet ResNet50 baseline is excluded. No official results repository was found; this benchmark uses the paper as its explicit source.",
     "sourceKind": "benchmark-publication",
     "resultsUrl": "https://arxiv.org/html/2604.24679v1#Sx1.T1"
   },

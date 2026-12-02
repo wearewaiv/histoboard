@@ -71,6 +71,9 @@ def official_results(benchmark: str, spec: dict) -> tuple[list[dict], dict]:
     entries, thunder_rankings, seen = [], {}, set()
 
     def add(name, task_ids, values, protocol):
+        if name in spec.get('excludedModels', {}):
+            assert name not in spec['modelMap'], 'Model cannot be included and excluded'
+            return None
         model_id = spec['modelMap'][name]  # Fail on unknown names; never fuzzy-match versions.
         assert model_id not in seen, f'Duplicate model: {name}'
         seen.add(model_id)
@@ -121,6 +124,7 @@ def apply_refresh(data_dir: Path, manifest: dict) -> None:
     assert not {'results', 'evaluations', 'thunderRankings'} & manifest.keys(), 'Use official repository snapshots, not supplied evaluation rows'
     models = {model['id']: model for model in read(data_dir / 'models.json')}
     models.update({model['id']: model for model in manifest['models']})
+    assert all(m.get('domain') == 'pathology' for m in models.values()), 'Only reviewed pathology models belong in the catalog'
     tasks = {task['id']: task for task in read(data_dir / 'tasks.json')}
     panels = manifest['officialBenchmarks']
     assert set(panels) == set(OFFICIAL_URLS)

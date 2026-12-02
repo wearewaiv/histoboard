@@ -93,87 +93,83 @@
   },
   "pathbench": {
     "paige_ai_virchow2": {
-      "avgRank": 6.35,
+      "avgRank": 6.2926,
       "taskCount": 229
     },
     "harvard_chief": {
-      "avgRank": 12.91,
+      "avgRank": 12.8341,
       "taskCount": 229
     },
     "mahmood_lab_uni": {
-      "avgRank": 8.03,
+      "avgRank": 7.9738,
       "taskCount": 229
     },
     "sichuan_patho_clip": {
-      "avgRank": 12.87,
+      "avgRank": 12.7904,
       "taskCount": 229
     },
     "tsinghua_hkust_mstar": {
-      "avgRank": 7.66,
+      "avgRank": 7.559,
       "taskCount": 229
     },
     "mahmood_lab_uni2": {
-      "avgRank": 7.14,
+      "avgRank": 7.0568,
       "taskCount": 229
     },
     "mahmood_lab_conch_1_5": {
-      "avgRank": 10.51,
+      "avgRank": 10.4192,
       "taskCount": 229
     },
     "microsoft_prov_gigapath": {
-      "avgRank": 8.96,
+      "avgRank": 8.8821,
       "taskCount": 229
     },
     "owkin_phikon_v2": {
-      "avgRank": 10.17,
+      "avgRank": 10.0873,
       "taskCount": 229
     },
     "mahmood_lab_conch": {
-      "avgRank": 9.68,
+      "avgRank": 9.6332,
       "taskCount": 229
     },
     "bioptimus_h_optimus_0": {
-      "avgRank": 6.86,
+      "avgRank": 6.7991,
       "taskCount": 229
     },
     "owkin_phikon": {
-      "avgRank": 10.8,
+      "avgRank": 10.7424,
       "taskCount": 229
     },
     "bioptimus_h_optimus_1": {
-      "avgRank": 6.08,
+      "avgRank": 6.0044,
       "taskCount": 229
     },
     "stanford_plip": {
-      "avgRank": 15.8,
+      "avgRank": 15.6288,
       "taskCount": 229
     },
     "sichuan_ctranspath": {
-      "avgRank": 12.37,
+      "avgRank": 12.31,
       "taskCount": 229
     },
     "hkust_gpfm": {
-      "avgRank": 8.5,
+      "avgRank": 8.4279,
       "taskCount": 229
     },
     "paige_ai_virchow": {
-      "avgRank": 11.95,
+      "avgRank": 11.8559,
       "taskCount": 229
     },
     "hist_ai_hibou_l": {
-      "avgRank": 13.83,
+      "avgRank": 13.6507,
       "taskCount": 229
     },
     "stanford_university_musk": {
-      "avgRank": 11.74,
+      "avgRank": 11.6725,
       "taskCount": 229
     },
     "houston_methodist_research_institute_omiclip": {
-      "avgRank": 19.73,
-      "taskCount": 229
-    },
-    "meta_ai_resnet50_imagenet": {
-      "avgRank": 19.07,
+      "avgRank": 19.0306,
       "taskCount": 229
     }
   },
@@ -292,59 +288,54 @@
   "pathobench": {},
   "sinai": {
     "paige_ai_virchow2": {
-      "avgRank": 4.82,
+      "avgRank": 4.6364,
       "taskCount": 22,
       "avgScore": 0.8465
     },
     "bioptimus_h_optimus_0": {
-      "avgRank": 2.05,
+      "avgRank": 2.0455,
       "taskCount": 22,
       "avgScore": 0.8648
     },
     "sinai_sp85m": {
-      "avgRank": 5.5,
+      "avgRank": 5.3636,
       "taskCount": 22,
       "avgScore": 0.8378
     },
     "owkin_phikon_v2": {
-      "avgRank": 6.68,
+      "avgRank": 6.5,
       "taskCount": 22,
       "avgScore": 0.8441
     },
     "microsoft_prov_gigapath": {
-      "avgRank": 3.59,
+      "avgRank": 3.4545,
       "taskCount": 22,
       "avgScore": 0.8595
     },
     "mahmood_lab_uni": {
-      "avgRank": 3.09,
+      "avgRank": 2.9091,
       "taskCount": 22,
       "avgScore": 0.8571
     },
     "sinai_sp22m": {
-      "avgRank": 6.91,
+      "avgRank": 6.5909,
       "taskCount": 22,
       "avgScore": 0.8348
     },
     "owkin_phikon": {
-      "avgRank": 5.95,
+      "avgRank": 5.7727,
       "taskCount": 22,
       "avgScore": 0.846
     },
     "sichuan_ctranspath": {
-      "avgRank": 9.27,
+      "avgRank": 9.1364,
       "taskCount": 22,
       "avgScore": 0.825
     },
     "paige_ai_virchow": {
-      "avgRank": 7.32,
+      "avgRank": 6.8182,
       "taskCount": 22,
       "avgScore": 0.8328
-    },
-    "meta_ai_resnet50_imagenet": {
-      "avgRank": 10.82,
-      "taskCount": 22,
-      "avgScore": 0.7732
     }
   },
   "stamp": {
@@ -791,7 +782,7 @@
   },
   "hest": {
     "bioptimus_h0_mini": {
-      "avgRank": 8.4444,
+      "avgRank": 8.3333,
       "taskCount": 9,
       "complete": true,
       "avgScore": 0.3958
@@ -815,19 +806,19 @@
       "avgScore": 0.4197
     },
     "hist_ai_hibou_l": {
-      "avgRank": 10.7778,
+      "avgRank": 10.6667,
       "taskCount": 9,
       "complete": true,
       "avgScore": 0.3881
     },
     "hkust_gpfm": {
-      "avgRank": 14.4444,
+      "avgRank": 14.3333,
       "taskCount": 9,
       "complete": true,
       "avgScore": 0.3793
     },
     "kaiko_ai_midnight_12k": {
-      "avgRank": 10.7778,
+      "avgRank": 10.6667,
       "taskCount": 9,
       "complete": true,
       "avgScore": 0.3952
@@ -839,49 +830,49 @@
       "avgScore": 0.3645
     },
     "kaiko_ai_vit_b_8": {
-      "avgRank": 15.4444,
+      "avgRank": 15.3333,
       "taskCount": 9,
       "complete": true,
       "avgScore": 0.3735
     },
     "kaiko_ai_vit_l_14": {
-      "avgRank": 18.7778,
+      "avgRank": 18.5556,
       "taskCount": 9,
       "complete": true,
       "avgScore": 0.3641
     },
     "kaiko_ai_vit_s_16": {
-      "avgRank": 22.3333,
+      "avgRank": 22,
       "taskCount": 9,
       "complete": true,
       "avgScore": 0.3493
     },
     "kaiko_ai_vit_s_8": {
-      "avgRank": 21.8889,
+      "avgRank": 21.7778,
       "taskCount": 9,
       "complete": true,
       "avgScore": 0.3512
     },
     "lunit_vit_s_8": {
-      "avgRank": 16.2222,
+      "avgRank": 16.1111,
       "taskCount": 9,
       "complete": true,
       "avgScore": 0.3678
     },
     "mahmood_lab_conch": {
-      "avgRank": 16.8889,
+      "avgRank": 16.6667,
       "taskCount": 9,
       "complete": true,
       "avgScore": 0.3696
     },
     "mahmood_lab_conch_1_5": {
-      "avgRank": 13.3333,
+      "avgRank": 13.2222,
       "taskCount": 9,
       "complete": true,
       "avgScore": 0.3792
     },
     "mahmood_lab_uni": {
-      "avgRank": 12.2222,
+      "avgRank": 12.1111,
       "taskCount": 9,
       "complete": true,
       "avgScore": 0.3873
@@ -891,12 +882,6 @@
       "taskCount": 9,
       "complete": true,
       "avgScore": 0.4141
-    },
-    "meta_ai_resnet50_imagenet": {
-      "avgRank": 23.7778,
-      "taskCount": 9,
-      "complete": true,
-      "avgScore": 0.3253
     },
     "microsoft_prov_gigapath": {
       "avgRank": 11.5556,
@@ -929,7 +914,7 @@
       "avgScore": 0.4034
     },
     "sichuan_ctranspath": {
-      "avgRank": 20.8889,
+      "avgRank": 20.7778,
       "taskCount": 9,
       "complete": true,
       "avgScore": 0.3468
@@ -941,7 +926,7 @@
       "avgScore": 0.3912
     },
     "stanford_university_musk": {
-      "avgRank": 21.4444,
+      "avgRank": 21.2222,
       "taskCount": 9,
       "complete": true,
       "avgScore": 0.3467
@@ -1077,11 +1062,6 @@
       "avgRank": 12.0,
       "taskCount": 4,
       "avgScore": 0.628
-    },
-    "meta_ai_resnet50_imagenet": {
-      "avgRank": 12.5,
-      "taskCount": 4,
-      "avgScore": 0.6115
     }
   },
   "croma": {

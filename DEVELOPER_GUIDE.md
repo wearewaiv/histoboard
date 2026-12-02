@@ -489,6 +489,15 @@ CRoMa has its own live importer: `python3 scraper/update_croma_data.py`.
 Partial panels stay in the detailed task tables but are marked `complete: false`
 in regenerated rankings and excluded from full-benchmark ranking badges.
 
+Only pathology models belong in the catalog and benchmark panels: pathology
+pretraining, adaptation or fine-tuning is required. Architecture alone does not
+determine eligibility (RetCCL and Ciga use ResNets trained on pathology). Each
+reviewed catalog entry declares `domain: "pathology"`; importer mappings and every
+result/ranking reference are checked against this catalog in CI. Generic vision
+controls (including ImageNet ResNet50) are excluded everywhere. Official aggregate
+scores retain their published definitions, even where upstream used a wider field;
+Histoboard derives its own comparisons using only the retained pathology rows.
+
 Benchmark result rows must come from the benchmark maintainers’ official
 repository, including its exact model versions and task protocols. Model papers,
 model cards and author-run evaluations cannot add rows, even if they use the same
