@@ -191,7 +191,7 @@ export function STAMPDetailedTable({
                   </td>
                   <td className="px-2 py-2 text-center tabular-nums bg-muted/30 font-semibold">
                     {modelAvgValues.get(model.id) !== undefined
-                      ? formatNumber(modelAvgValues.get(model.id)!, 3)
+                      ? formatNumber(modelAvgValues.get(model.id)!, 4)
                       : "-"}
                   </td>
                   {filteredTasks.map((task) => {
@@ -208,7 +208,7 @@ export function STAMPDetailedTable({
                       >
                         {value !== undefined ? (
                           <span className="font-medium">
-                            {formatNumber(value, 3)}
+                            {formatNumber(value, 4)}
                           </span>
                         ) : (
                           <span className="text-muted-foreground">-</span>

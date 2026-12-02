@@ -2,7 +2,7 @@
  * Root Layout
  *
  * Wraps all pages with the site Header, Footer, global styles (Inter font,
- * Tailwind CSS), and decorative CellBackground. Defines site-wide metadata
+ * Tailwind CSS), and a restrained Waiv palette. Defines site-wide metadata
  * (title, description, OpenGraph).
  */
 
@@ -11,7 +11,6 @@ import { Inter } from "next/font/google";
 import "./globals.css";
 import { Header } from "@/components/layout/Header";
 import { Footer } from "@/components/layout/Footer";
-import { CellBackground } from "@/components/ui/cell-background";
 
 const inter = Inter({ subsets: ["latin"] });
 
@@ -29,10 +28,10 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body className={inter.className}>
-        <CellBackground />
         <div className="relative flex min-h-screen flex-col z-10">
           <Header />
-          <main className="flex-1">{children}</main>
+          <a className="skip-link" href="#main-content">Skip to content</a>
+          <main id="main-content" className="flex-1">{children}</main>
           <Footer />
         </div>
       </body>

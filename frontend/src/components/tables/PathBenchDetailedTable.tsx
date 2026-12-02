@@ -329,7 +329,7 @@ export function PathBenchDetailedTable({
                   </td>
                   <td className="px-2 py-2 text-center tabular-nums bg-muted/30 font-semibold">
                     {modelAvgValues.get(model.id) !== undefined
-                      ? formatNumber(modelAvgValues.get(model.id)!, 3)
+                      ? formatNumber(modelAvgValues.get(model.id)!, 4)
                       : "-"}
                   </td>
                   {filteredTasks.map((task) => {
@@ -346,11 +346,11 @@ export function PathBenchDetailedTable({
                         {result !== undefined ? (
                           <div className="tabular-nums">
                             <span className="font-medium">
-                              {formatNumber(result.value, 3)}
+                              {formatNumber(result.value, 4)}
                             </span>
                             {result.std !== undefined && result.std > 0 && (
                               <span className="text-muted-foreground text-[10px] ml-0.5">
-                                ±{formatNumber(result.std, 3)}
+                                ±{formatNumber(result.std, 4)}
                               </span>
                             )}
                           </div>

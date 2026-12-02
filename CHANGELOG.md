@@ -1,5 +1,33 @@
 # Changelog
 
+## 2026-12-02
+
+- Enforced pathology-only scope across all 13 benchmarks and the catalog. Removed ImageNet ResNet50 and 264 results (HKUST PathBench, Sinai SSL, HEST, BC Survival); regenerated affected derived rankings. Added explicit training-domain metadata and cross-benchmark regression checks.
+
+- Audited all 13 benchmark sources; recorded source links, check dates, coverage and limitations. Corrected HEST and PFM-DenseBench links; added the BC Survival paper Source button.
+- Restricted scores to official benchmark repositories. Removed the separate study tables and non-official RudolfV-2 EVA/HEST and Mettle HEST rows. BC Survival retains its verified original benchmark paper data; STAMP retains the benchmark publication’s official source workbook.
+- Removed Patho-Bench’s 265 Atlas 2 model-paper scores and associated rankings pending an official repository results release.
+- Added the official HEST GenBio-PathFM row and current PathoROB Mettle 1.5 row (0.878 / 0.946 / 0.968; mean 0.931). Both Mettle releases remain in official CRoMa.
+- Benchmark metrics and confidence intervals use up to four decimal places or the source’s rounding. THUNDER ECE uses decimal units; corrected adversarial units and label to F1-score drop in percentage points.
+- Added source allowlist, snapshot integrity, full-panel replacement and provenance regression tests.
+
+## 2026-12-01
+
+### Models and evidence
+
+- Added 23 tile-encoder/checkpoint entries: SPECTRA variants, Mettle 1 and 1.5, OMNI, Nemo-Open, OpenMidnight 1.1, Path Foundation, BEPH, PathoDuet HE/IHC, PathDino, StainNet-Base and GigaPath-Flash tile encoder. Updated all three RudolfV-2 entries.
+- Refreshed official THUNDER and CRoMa panels with source and protocol annotations. CRoMa includes both Mettle releases and benchmark-selection flags.
+- No benchmark scores are inferred for Nemo-Open or other unbenchmarked catalog entries. Only official benchmark coverage is displayed.
+- Linked the broader Pathology Foundation Models catalog on the Models page. News now lists every model family and benchmark addition in this update.
+
+### Website proposal and plots
+
+- Refined Waiv palette, home page, cards and responsive navigation; added skip navigation and reduced-motion support.
+- Rebuilt scaling plots with connected model-name callouts, selectable points, a searchable model list and a detail panel. Both plots display a linear fit and R² by default, with CSV export and optional log size axes.
+- Corrected rank metric direction, robustness coverage and benchmark weighting in scaling calculations. Complete selected-benchmark coverage is required. Added importer and calculation regression tests to CI.
+
+---
+
 ## 2026-10-15
 
 ### Models added

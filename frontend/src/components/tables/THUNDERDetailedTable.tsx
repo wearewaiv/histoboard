@@ -5,7 +5,7 @@
  *
  * Renders per-task results for the THUNDER benchmark (MICS Lab). Uses manual
  * data computation instead of useDetailedTableData because:
- * - Some metrics are lower-is-better (ECE for calibration, ASR for adversarial)
+ * - Some metrics are lower-is-better (ECE for calibration, F1 drop for adversarial)
  * - Models are sorted by official rank sum (not computed average rank)
  *
  * Used by: app/benchmarks/[id]/page.tsx (benchmark ID "thunder")
@@ -145,19 +145,16 @@ export function THUNDERDetailedTable({
 
   // Format value with appropriate precision
   function formatValue(value: number, taskId: string): string {
-    if (
-      taskId === "thunder_calibration" ||
-      taskId === "thunder_adversarial"
-    ) {
-      return formatNumber(value, 1) + "%";
+    if (taskId === "thunder_adversarial") {
+      return formatNumber(value * 100, 1);
     }
     return formatNumber(value, 3);
   }
 
   // Get metric label for task
   function getMetricLabel(taskId: string): string {
-    if (taskId === "thunder_calibration") return "ECE (%)";
-    if (taskId === "thunder_adversarial") return "ASR (%)";
+    if (taskId === "thunder_calibration") return "ECE";
+    if (taskId === "thunder_adversarial") return "F1 drop (pp)";
     if (taskId === "thunder_segmentation") return "Dice";
     return "F1-score";
   }

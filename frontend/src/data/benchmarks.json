@@ -19,7 +19,10 @@
     "taskCount": 13,
     "description": "Comprehensive evaluation framework for pathology foundation models covering patch-level classification, slide-level analysis, and segmentation tasks.",
     "paperUrl": "https://openreview.net/forum?id=FNBQOPj18N&noteId=FNBQOPj18N",
-    "resultsUrl": "https://github.com/kaiko-ai/eva/blob/main/tools/data/leaderboards/pathology.csv"
+    "resultsUrl": "https://github.com/kaiko-ai/eva/blob/main/tools/data/leaderboards/pathology.csv",
+    "sourceCheckedAt": "2026-12-02",
+    "sourceNote": "Official pathology CSV; 15 catalogued models. Scores retain the source’s three decimal places.",
+    "sourceKind": "repository"
   },
   {
     "id": "pathbench",
@@ -48,7 +51,10 @@
     "taskCount": 229,
     "description": "Large-scale benchmark for pathology foundation models across 229 tasks including classification, OS prediction, DFS prediction, and DSS prediction.",
     "paperUrl": "https://arxiv.org/abs/2505.20202",
-    "resultsUrl": "https://github.com/birkhoffkiki/PathBench/blob/master/src/data/performance.json"
+    "resultsUrl": "https://github.com/birkhoffkiki/PathBench/blob/master/src/data/performance.json",
+    "sourceCheckedAt": "2026-12-02",
+    "sourceNote": "Official performance.json; 20 pathology models across 229 tasks. Means and sample standard deviations are calculated from the published runs and displayed to four decimals. ImageNet ResNet50 is excluded; derived ranks use pathology models only.",
+    "sourceKind": "repository"
   },
   {
     "id": "stanford",
@@ -58,7 +64,7 @@
       "pathology",
       "H&E"
     ],
-    "description": "Comprehensive benchmark evaluating 31 foundation models across 41 tasks from TCGA, CPTAC, and external datasets.",
+    "description": "Comprehensive benchmark evaluating 32 models across 41 tasks from TCGA, CPTAC, and external datasets.",
     "url": "https://pathbench.stanford.edu",
     "githubUrl": "https://github.com/gevaertlab/benchmarking-path-models",
     "paperUrl": "https://www.medrxiv.org/content/10.1101/2025.05.08.25327250v1",
@@ -76,7 +82,10 @@
       "gi",
       "multi-organ"
     ],
-    "taskCount": 41
+    "taskCount": 41,
+    "sourceCheckedAt": "2026-12-02",
+    "sourceNote": "Official benchmarking_updated_ncomm.csv; all 22 catalogued models across 41 tasks, including alternate metrics and confidence intervals. Generic vision controls are omitted.",
+    "sourceKind": "repository"
   },
   {
     "id": "hest",
@@ -91,7 +100,7 @@
     "githubUrl": "https://github.com/mahmoodlab/HEST",
     "paperUrl": "https://www.nature.com/articles/s41592-024-02461-y",
     "datasetUrl": "https://huggingface.co/datasets/MahmoodLab/hest",
-    "resultsUrl": "https://github.com/mahmoodlab/HEST?tab=readme-ov-file#hest-benchmark-results-030426",
+    "resultsUrl": "https://github.com/mahmoodlab/HEST/blob/main/README.md",
     "organs": [
       "breast",
       "prostate",
@@ -103,7 +112,10 @@
       "lung",
       "lymph"
     ],
-    "taskCount": 9
+    "taskCount": 9,
+    "sourceCheckedAt": "2026-12-02",
+    "sourceNote": "Official README leaderboard; 25 pathology models across nine tasks. Includes GenBio-PathFM. Neither Mettle nor RudolfV-2 appears in this source. ImageNet ResNet50 is excluded.",
+    "sourceKind": "repository"
   },
   {
     "id": "pathobench",
@@ -118,7 +130,7 @@
     "githubUrl": "https://github.com/mahmoodlab/Patho-Bench",
     "paperUrl": "https://arxiv.org/abs/2502.06750",
     "datasetUrl": "https://huggingface.co/datasets/MahmoodLab/Patho-Bench",
-    "resultsUrl": "https://arxiv.org/html/2601.05148",
+    "resultsUrl": "https://github.com/mahmoodlab/Patho-Bench",
     "organs": [
       "breast",
       "kidney",
@@ -130,7 +142,11 @@
       "cervix",
       "ovary"
     ],
-    "taskCount": 95
+    "taskCount": 95,
+    "sourceCheckedAt": "2026-12-02",
+    "sourceNote": "No public results table was found in the official repository. Scores previously taken from the Atlas 2 model paper have been removed; repository-backed results are required before this table can be restored.",
+    "sourceKind": "repository",
+    "resultsAvailable": false
   },
   {
     "id": "sinai",
@@ -156,7 +172,10 @@
       "lung",
       "skin"
     ],
-    "taskCount": 22
+    "taskCount": 22,
+    "sourceCheckedAt": "2026-12-02",
+    "sourceNote": "Official README leaderboard; 10 pathology models across 22 tasks. Means and standard deviations retain the source’s three decimal places. ImageNet ResNet50 is excluded; derived ranks use pathology models only.",
+    "sourceKind": "repository"
   },
   {
     "id": "stamp",
@@ -177,7 +196,10 @@
       "colorectal",
       "gastric"
     ],
-    "taskCount": 31
+    "taskCount": 31,
+    "sourceCheckedAt": "2026-12-02",
+    "sourceNote": "Benchmark authors’ published Source Data for Figure 2, sheets 2C–2E; 13 catalogued models across 31 tasks. This is the original benchmark publication’s data, not a model-paper evaluation.",
+    "sourceKind": "benchmark-publication"
   },
   {
     "id": "thunder",
@@ -191,11 +213,14 @@
     "url": "https://mics-lab.github.io/thunder/",
     "githubUrl": "https://github.com/MICS-Lab/thunder",
     "paperUrl": "https://arxiv.org/abs/2507.07860",
-    "resultsUrl": "https://mics-lab.github.io/thunder/leaderboards/",
+    "resultsUrl": "https://github.com/MICS-Lab/thunder/blob/main/docs/leaderboards.md",
     "organs": [
       "multi-organ"
     ],
-    "taskCount": 6
+    "taskCount": 6,
+    "sourceCheckedAt": "2026-12-02",
+    "sourceNote": "Official current rank-sum leaderboard (16 datasets), including the November 24 additions; 28 pathology models. ECE is displayed on the 0–1 scale. Official ranks include natural-image controls.",
+    "sourceKind": "repository"
   },
   {
     "id": "pathorob",
@@ -217,7 +242,10 @@
       "breast",
       "esophagus"
     ],
-    "taskCount": 3
+    "taskCount": 3,
+    "sourceCheckedAt": "2026-12-02",
+    "sourceNote": "Official README leaderboard; 27 models. Mettle 1.5 is now listed with a mean robustness index of 0.931. Mettle 1 is absent. External-result footnotes accepted by the benchmark maintainers are preserved.",
+    "sourceKind": "repository"
   },
   {
     "id": "plism",
@@ -237,7 +265,10 @@
     "organs": [
       "multi-organ"
     ],
-    "taskCount": 4
+    "taskCount": 4,
+    "sourceCheckedAt": "2026-12-02",
+    "sourceNote": "Official README benchmark table; 16 models across four metrics, retaining the source’s three decimal places.",
+    "sourceKind": "repository"
   },
   {
     "id": "pfm_densebench",
@@ -250,9 +281,9 @@
     ],
     "description": "Dense prediction benchmark evaluating pathology foundation models on 18 segmentation datasets covering nuclear, tissue, and gland segmentation tasks. Rankings are average ranks across datasets (lower is better).",
     "url": "https://m4a1tastegood.github.io/PFM-DenseBench/leaderboard.html",
-    "githubUrl": "https://github.com/lingxitong/PFM_Segmentation",
+    "githubUrl": "https://github.com/M4A1TasteGood/PFM-DenseBench",
     "paperUrl": "https://arxiv.org/abs/2602.03887",
-    "resultsUrl": "https://raw.githubusercontent.com/m4a1tastegood/PFM-DenseBench/main/data_computed/stats.json",
+    "resultsUrl": "https://github.com/M4A1TasteGood/PFM-DenseBench/tree/main/Data",
     "organs": [
       "multi-organ",
       "breast",
@@ -260,7 +291,10 @@
       "lung",
       "kidney"
     ],
-    "taskCount": 18
+    "taskCount": 18,
+    "sourceCheckedAt": "2026-12-02",
+    "sourceNote": "Official PFM-DenseBench repository: five adaptation-method JSON files and computed aggregate ranks. All 17 models across 18 datasets verified. Scores are displayed to four decimals; ranks retain the official two-decimal display.",
+    "sourceKind": "repository"
   },
   {
     "id": "bc_survival_gustafsson",
@@ -271,13 +305,17 @@
       "survival",
       "H&E"
     ],
-    "description": "Multi-cohort benchmark by Gustafsson et al. (2026) evaluating 13 pathology foundation models on breast cancer survival prediction (RFS and PFS) across three independent Swedish clinical cohorts (N=5,434 patients). Models are assessed on all patients and on the ER+ & HER2\u2212 subgroup, using concordance index (C-index) as the primary metric.",
+    "description": "Multi-cohort benchmark by Gustafsson et al. (2026) evaluating 12 pathology models and an ImageNet baseline (excluded here) on breast cancer survival prediction (RFS and PFS) across three independent Swedish clinical cohorts (N=5,434 patients). Models are assessed on all patients and on the ER+ & HER2− subgroup, using concordance index (C-index) as the primary metric.",
     "url": "https://arxiv.org/abs/2604.24679",
     "paperUrl": "https://arxiv.org/abs/2604.24679",
     "organs": [
       "breast"
     ],
-    "taskCount": 4
+    "taskCount": 4,
+    "sourceCheckedAt": "2026-12-02",
+    "sourceNote": "Original benchmark paper, Table 1 (arXiv:2604.24679v1). All 48 pathology-model means, 96 confidence bounds and 48 task ranks verified. The paper’s ImageNet ResNet50 baseline is excluded. No official results repository was found; this benchmark uses the paper as its explicit source.",
+    "sourceKind": "benchmark-publication",
+    "resultsUrl": "https://arxiv.org/html/2604.24679v1#Sx1.T1"
   },
   {
     "id": "croma",
@@ -288,7 +326,7 @@
       "robustness",
       "H&E"
     ],
-    "description": "Cross-confounder robustness margin measuring how much of a model's embedding neighbourhood is driven by biology rather than by the acquisition center. Builds on PathoROB's Robustness Index and scores 25 encoders on its three tile cohorts, reporting a median margin alongside a lower-tail severity.",
+    "description": "Cross-confounder robustness margin measuring how much of a model's embedding neighbourhood is driven by biology rather than by the acquisition center. Builds on PathoROB's Robustness Index and scores 27 pathology encoders on its three tile cohorts, reporting a median margin alongside a lower-tail severity.",
     "url": "https://clemsgrs.github.io/croma/",
     "githubUrl": "https://github.com/clemsgrs/croma",
     "paperUrl": "https://arxiv.org/abs/2607.25497",
@@ -299,6 +337,9 @@
       "breast",
       "esophagus"
     ],
-    "taskCount": 3
+    "taskCount": 3,
+    "sourceCheckedAt": "2026-12-02",
+    "sourceNote": "Official cross_benchmark.csv and three cohort CSVs; 27 pathology encoders, including Mettle 1 and 1.5. Benchmark-selection flags are retained.",
+    "sourceKind": "repository"
   }
 ]

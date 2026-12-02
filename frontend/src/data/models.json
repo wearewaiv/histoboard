@@ -12,7 +12,8 @@
     "modelType": "vision",
     "trainingMethod": "DINOv2",
     "paperUrl": "https://arxiv.org/abs/2408.00738",
-    "weightsUrl": "https://huggingface.co/paige-ai/Virchow2"
+    "weightsUrl": "https://huggingface.co/paige-ai/Virchow2",
+    "domain": "pathology"
   },
   {
     "id": "bioptimus_h_optimus_1",
@@ -27,7 +28,8 @@
     "modelType": "vision",
     "trainingMethod": "DINOv2",
     "blogUrl": "https://www.bioptimus.com/h-optimus-1",
-    "weightsUrl": "https://huggingface.co/bioptimus/H-optimus-1"
+    "weightsUrl": "https://huggingface.co/bioptimus/H-optimus-1",
+    "domain": "pathology"
   },
   {
     "id": "bioptimus_h_optimus_0",
@@ -42,7 +44,8 @@
     "modelType": "vision",
     "trainingMethod": "DINOv2",
     "blogUrl": "https://www.bioptimus.com/news/bioptimus-launches-h-optimus-0-the-worlds-largest-open-source-ai-foundation-model-for-pathology",
-    "weightsUrl": "https://huggingface.co/bioptimus/H-optimus-0"
+    "weightsUrl": "https://huggingface.co/bioptimus/H-optimus-0",
+    "domain": "pathology"
   },
   {
     "id": "mahmood_lab_uni2",
@@ -58,7 +61,8 @@
     "trainingMethod": "DINOv2",
     "blogUrl": "https://www.linkedin.com/pulse/announcing-uni-2-tong-ding-mfk9e/",
     "codeUrl": "https://github.com/mahmoodlab/UNI",
-    "weightsUrl": "https://huggingface.co/MahmoodLab/UNI2-h"
+    "weightsUrl": "https://huggingface.co/MahmoodLab/UNI2-h",
+    "domain": "pathology"
   },
   {
     "id": "tsinghua_hkust_mstar",
@@ -74,7 +78,8 @@
     "trainingMethod": "Contrastive (custom)",
     "paperUrl": "https://www.nature.com/articles/s41467-025-66220-x",
     "codeUrl": "https://github.com/Innse/mSTAR",
-    "weightsUrl": "https://huggingface.co/Wangyh/mSTAR"
+    "weightsUrl": "https://huggingface.co/Wangyh/mSTAR",
+    "domain": "pathology"
   },
   {
     "id": "mahmood_lab_uni",
@@ -90,7 +95,8 @@
     "trainingMethod": "DINOv2",
     "paperUrl": "https://www.nature.com/articles/s41591-024-02857-3",
     "codeUrl": "https://github.com/mahmoodlab/UNI",
-    "weightsUrl": "https://huggingface.co/MahmoodLab/UNI"
+    "weightsUrl": "https://huggingface.co/MahmoodLab/UNI",
+    "domain": "pathology"
   },
   {
     "id": "hkust_gpfm",
@@ -106,7 +112,8 @@
     "trainingMethod": "DINOv2 (distillation)",
     "paperUrl": "https://www.nature.com/articles/s41551-025-01488-4",
     "codeUrl": "https://github.com/birkhoffkiki/GPFM/",
-    "weightsUrl": "https://huggingface.co/majiabo/GPFM"
+    "weightsUrl": "https://huggingface.co/majiabo/GPFM",
+    "domain": "pathology"
   },
   {
     "id": "microsoft_prov_gigapath",
@@ -122,7 +129,8 @@
     "trainingMethod": "DINOv2",
     "paperUrl": "https://www.nature.com/articles/s41586-024-07441-w",
     "codeUrl": "https://github.com/prov-gigapath/prov-gigapath",
-    "weightsUrl": "https://huggingface.co/prov-gigapath/prov-gigapath"
+    "weightsUrl": "https://huggingface.co/prov-gigapath/prov-gigapath",
+    "domain": "pathology"
   },
   {
     "id": "mahmood_lab_conch",
@@ -138,7 +146,8 @@
     "trainingMethod": "CoCa, iBOT",
     "paperUrl": "https://www.nature.com/articles/s41591-024-02856-4",
     "codeUrl": "https://github.com/mahmoodlab/CONCH",
-    "weightsUrl": "https://huggingface.co/MahmoodLab/CONCH"
+    "weightsUrl": "https://huggingface.co/MahmoodLab/CONCH",
+    "domain": "pathology"
   },
   {
     "id": "owkin_phikon_v2",
@@ -153,7 +162,8 @@
     "modelType": "vision",
     "trainingMethod": "DINOv2",
     "paperUrl": "https://arxiv.org/abs/2409.09173",
-    "weightsUrl": "https://huggingface.co/owkin/phikon-v2"
+    "weightsUrl": "https://huggingface.co/owkin/phikon-v2",
+    "domain": "pathology"
   },
   {
     "id": "mahmood_lab_conch_1_5",
@@ -169,7 +179,8 @@
     "trainingMethod": "CoCa, iBOT",
     "paperUrl": "https://www.nature.com/articles/s41591-025-03982-3",
     "codeUrl": "https://github.com/mahmoodlab/TITAN",
-    "weightsUrl": "https://huggingface.co/MahmoodLab/TITAN"
+    "weightsUrl": "https://huggingface.co/MahmoodLab/TITAN",
+    "domain": "pathology"
   },
   {
     "id": "owkin_phikon",
@@ -185,7 +196,8 @@
     "trainingMethod": "iBOT",
     "paperUrl": "https://www.medrxiv.org/content/10.1101/2023.07.21.23292757v2",
     "codeUrl": "https://github.com/owkin/HistoSSLscaling",
-    "weightsUrl": "https://huggingface.co/owkin/phikon"
+    "weightsUrl": "https://huggingface.co/owkin/phikon",
+    "domain": "pathology"
   },
   {
     "id": "stanford_university_musk",
@@ -201,7 +213,8 @@
     "trainingMethod": "CoCa, BEiT-3",
     "paperUrl": "https://www.nature.com/articles/s41586-024-08378-w",
     "codeUrl": "https://github.com/lilab-stanford/MUSK",
-    "weightsUrl": "https://huggingface.co/xiangjx/musk"
+    "weightsUrl": "https://huggingface.co/xiangjx/musk",
+    "domain": "pathology"
   },
   {
     "id": "paige_ai_virchow",
@@ -216,7 +229,8 @@
     "modelType": "vision",
     "trainingMethod": "DINOv2",
     "paperUrl": "https://www.nature.com/articles/s41591-024-03141-0",
-    "weightsUrl": "https://huggingface.co/paige-ai/Virchow"
+    "weightsUrl": "https://huggingface.co/paige-ai/Virchow",
+    "domain": "pathology"
   },
   {
     "id": "sichuan_ctranspath",
@@ -231,7 +245,8 @@
     "modelType": "vision",
     "trainingMethod": "SRCL",
     "paperUrl": "https://www.sciencedirect.com/science/article/pii/S1361841522002043",
-    "codeUrl": "https://github.com/Xiyue-Wang/TransPath"
+    "codeUrl": "https://github.com/Xiyue-Wang/TransPath",
+    "domain": "pathology"
   },
   {
     "id": "sichuan_patho_clip",
@@ -247,7 +262,8 @@
     "trainingMethod": "CLIP",
     "paperUrl": "https://arxiv.org/abs/2505.11404",
     "codeUrl": "https://github.com/Wenchuan-Zhang/Patho-R1",
-    "weightsUrl": "https://huggingface.co/WenchuanZhang/Patho-CLIP-L"
+    "weightsUrl": "https://huggingface.co/WenchuanZhang/Patho-CLIP-L",
+    "domain": "pathology"
   },
   {
     "id": "hist_ai_hibou_l",
@@ -262,7 +278,8 @@
     "modelType": "vision",
     "trainingMethod": "DINOv2",
     "paperUrl": "https://arxiv.org/abs/2406.05074",
-    "weightsUrl": "https://huggingface.co/histai/hibou-L"
+    "weightsUrl": "https://huggingface.co/histai/hibou-L",
+    "domain": "pathology"
   },
   {
     "id": "stanford_plip",
@@ -278,7 +295,8 @@
     "trainingMethod": "CLIP",
     "paperUrl": "https://www.nature.com/articles/s41591-023-02504-3",
     "codeUrl": "https://github.com/PathologyFoundation/plip",
-    "weightsUrl": "https://huggingface.co/vinid/plip"
+    "weightsUrl": "https://huggingface.co/vinid/plip",
+    "domain": "pathology"
   },
   {
     "id": "houston_methodist_research_institute_omiclip",
@@ -294,7 +312,8 @@
     "trainingMethod": "CLIP",
     "paperUrl": "https://www.nature.com/articles/s41592-025-02707-1",
     "codeUrl": "https://github.com/GuangyuWangLab2021/Loki",
-    "weightsUrl": "https://github.com/GuangyuWangLab2021/Loki"
+    "weightsUrl": "https://github.com/GuangyuWangLab2021/Loki",
+    "domain": "pathology"
   },
   {
     "id": "kaiko_ai_midnight_12k",
@@ -309,7 +328,8 @@
     "modelType": "vision",
     "trainingMethod": "DINOv2",
     "paperUrl": "https://papers.miccai.org/miccai-2025/0947-Paper4651.html",
-    "weightsUrl": "https://huggingface.co/kaiko-ai/midnight"
+    "weightsUrl": "https://huggingface.co/kaiko-ai/midnight",
+    "domain": "pathology"
   },
   {
     "id": "kaiko_ai_vit_b_8",
@@ -325,7 +345,8 @@
     "trainingMethod": "DINO",
     "paperUrl": "https://arxiv.org/abs/2404.15217",
     "codeUrl": "https://github.com/kaiko-ai/towards_large_pathology_fms",
-    "weightsUrl": "https://github.com/kaiko-ai/towards_large_pathology_fms"
+    "weightsUrl": "https://github.com/kaiko-ai/towards_large_pathology_fms",
+    "domain": "pathology"
   },
   {
     "id": "kaiko_ai_vit_l_14",
@@ -341,7 +362,8 @@
     "trainingMethod": "DINOv2",
     "paperUrl": "https://arxiv.org/abs/2404.15217",
     "codeUrl": "https://github.com/kaiko-ai/towards_large_pathology_fms",
-    "weightsUrl": "https://github.com/kaiko-ai/towards_large_pathology_fms"
+    "weightsUrl": "https://github.com/kaiko-ai/towards_large_pathology_fms",
+    "domain": "pathology"
   },
   {
     "id": "kaiko_ai_vit_b_16",
@@ -357,7 +379,8 @@
     "trainingMethod": "DINO",
     "paperUrl": "https://arxiv.org/abs/2404.15217",
     "codeUrl": "https://github.com/kaiko-ai/towards_large_pathology_fms",
-    "weightsUrl": "https://github.com/kaiko-ai/towards_large_pathology_fms"
+    "weightsUrl": "https://github.com/kaiko-ai/towards_large_pathology_fms",
+    "domain": "pathology"
   },
   {
     "id": "kaiko_ai_vit_s_8",
@@ -373,7 +396,8 @@
     "trainingMethod": "DINO",
     "paperUrl": "https://arxiv.org/abs/2404.15217",
     "codeUrl": "https://github.com/kaiko-ai/towards_large_pathology_fms",
-    "weightsUrl": "https://github.com/kaiko-ai/towards_large_pathology_fms"
+    "weightsUrl": "https://github.com/kaiko-ai/towards_large_pathology_fms",
+    "domain": "pathology"
   },
   {
     "id": "kaiko_ai_vit_s_16",
@@ -389,7 +413,8 @@
     "trainingMethod": "DINO",
     "paperUrl": "https://arxiv.org/abs/2404.15217",
     "codeUrl": "https://github.com/kaiko-ai/towards_large_pathology_fms",
-    "weightsUrl": "https://github.com/kaiko-ai/towards_large_pathology_fms"
+    "weightsUrl": "https://github.com/kaiko-ai/towards_large_pathology_fms",
+    "domain": "pathology"
   },
   {
     "id": "lunit_vit_s_16",
@@ -405,7 +430,8 @@
     "trainingMethod": "DINO",
     "paperUrl": "https://openaccess.thecvf.com/content/CVPR2023/papers/Kang_Benchmarking_Self-Supervised_Learning_on_Diverse_Pathology_Datasets_CVPR_2023_paper.pdf",
     "codeUrl": "https://github.com/lunit-io/benchmark-ssl-pathology",
-    "weightsUrl": "https://github.com/lunit-io/benchmark-ssl-pathology#pre-trained-weights"
+    "weightsUrl": "https://github.com/lunit-io/benchmark-ssl-pathology#pre-trained-weights",
+    "domain": "pathology"
   },
   {
     "id": "mahmood_lab_hipt",
@@ -420,7 +446,8 @@
     "modelType": "vision",
     "trainingMethod": "DINO",
     "paperUrl": "https://openaccess.thecvf.com/content/CVPR2022/papers/Chen_Scaling_Vision_Transformers_to_Gigapixel_Images_via_Hierarchical_Self-Supervised_Learning_CVPR_2022_paper.pdf",
-    "codeUrl": "https://github.com/mahmoodlab/HIPT"
+    "codeUrl": "https://github.com/mahmoodlab/HIPT",
+    "domain": "pathology"
   },
   {
     "id": "university_of_washington_quiltnet",
@@ -437,7 +464,8 @@
     "paperUrl": "https://proceedings.neurips.cc/paper_files/paper/2023/file/775ec578876fa6812c062644964b9870-Paper-Datasets_and_Benchmarks.pdf",
     "codeUrl": "https://github.com/wisdomikezogwo/quilt1m?tab=readme-ov-file",
     "weightsUrl": "https://github.com/wisdomikezogwo/quilt1m?tab=readme-ov-file",
-    "datasetUrl": "https://quilt1m.github.io/"
+    "datasetUrl": "https://quilt1m.github.io/",
+    "domain": "pathology"
   },
   {
     "id": "mahmood_lab_titan",
@@ -453,7 +481,8 @@
     "trainingMethod": "iBOT, CoCa",
     "paperUrl": "https://www.nature.com/articles/s41591-025-03982-3",
     "codeUrl": "https://github.com/mahmoodlab/TITAN?tab=readme-ov-file",
-    "weightsUrl": "https://huggingface.co/MahmoodLab/TITAN"
+    "weightsUrl": "https://huggingface.co/MahmoodLab/TITAN",
+    "domain": "pathology"
   },
   {
     "id": "bioptimus_h0_mini",
@@ -468,7 +497,8 @@
     "modelType": "vision",
     "trainingMethod": "DINOv2 (distillation)",
     "paperUrl": "https://papers.miccai.org/miccai-2025/paper/4289_paper.pdf",
-    "weightsUrl": "https://huggingface.co/bioptimus/H0-mini"
+    "weightsUrl": "https://huggingface.co/bioptimus/H0-mini",
+    "domain": "pathology"
   },
   {
     "id": "aignostics_atlas_2",
@@ -482,7 +512,8 @@
     "publicationType": "preprint",
     "modelType": "vision",
     "trainingMethod": "DINOv2",
-    "paperUrl": "https://arxiv.org/abs/2601.05148"
+    "paperUrl": "https://arxiv.org/abs/2601.05148",
+    "domain": "pathology"
   },
   {
     "id": "aignostics_atlas",
@@ -496,7 +527,8 @@
     "publicationType": "preprint",
     "modelType": "vision",
     "trainingMethod": "DINOv2",
-    "paperUrl": "https://arxiv.org/abs/2501.05409"
+    "paperUrl": "https://arxiv.org/abs/2501.05409",
+    "domain": "pathology"
   },
   {
     "id": "hist_ai_hibou_b",
@@ -511,7 +543,8 @@
     "modelType": "vision",
     "trainingMethod": "DINOv2",
     "paperUrl": "https://arxiv.org/abs/2406.05074",
-    "weightsUrl": "https://huggingface.co/histai/hibou-B"
+    "weightsUrl": "https://huggingface.co/histai/hibou-B",
+    "domain": "pathology"
   },
   {
     "id": "shanghai_university_and_others_keep",
@@ -528,7 +561,8 @@
     "paperUrl": "https://arxiv.org/abs/2412.13126",
     "codeUrl": "https://github.com/MAGIC-AI4Med/KEEP",
     "weightsUrl": "https://huggingface.co/Astaxanthin/KEEP",
-    "datasetUrl": "https://huggingface.co/datasets/Loie/KEEP_dataset"
+    "datasetUrl": "https://huggingface.co/datasets/Loie/KEEP_dataset",
+    "domain": "pathology"
   },
   {
     "id": "sophont_ai_openmidnight",
@@ -543,7 +577,8 @@
     "modelType": "vision",
     "trainingMethod": "DINOv2",
     "blogUrl": "https://sophontai.com/blog/openmidnight",
-    "weightsUrl": "https://huggingface.co/SophontAI/OpenMidnight"
+    "weightsUrl": "https://huggingface.co/SophontAI/OpenMidnight",
+    "domain": "pathology"
   },
   {
     "id": "lunit_vit_s_8",
@@ -559,21 +594,8 @@
     "trainingMethod": "DINO",
     "paperUrl": "https://openaccess.thecvf.com/content/CVPR2023/papers/Kang_Benchmarking_Self-Supervised_Learning_on_Diverse_Pathology_Datasets_CVPR_2023_paper.pdf",
     "codeUrl": "https://github.com/lunit-io/benchmark-ssl-pathology",
-    "weightsUrl": "https://github.com/lunit-io/benchmark-ssl-pathology#pre-trained-weights"
-  },
-  {
-    "id": "meta_ai_resnet50_imagenet",
-    "name": "ResNet50 (ImageNet)",
-    "organization": "Meta AI",
-    "architecture": "ResNet-50",
-    "params": "25M",
-    "pretrainingData": "ImageNet-1K",
-    "publicationDate": "2015-12",
-    "license": "open-source",
-    "publicationType": "peer-reviewed",
-    "modelType": "vision",
-    "trainingMethod": "Supervised",
-    "paperUrl": "https://arxiv.org/abs/1512.03385"
+    "weightsUrl": "https://github.com/lunit-io/benchmark-ssl-pathology#pre-trained-weights",
+    "domain": "pathology"
   },
   {
     "id": "harvard_chief",
@@ -588,7 +610,8 @@
     "publicationType": "peer-reviewed",
     "trainingMethod": "Contrastive (SRCL) + Weakly supervised (CLIP)",
     "paperUrl": "https://www.nature.com/articles/s41586-024-07894-z",
-    "weightsUrl": "https://github.com/hms-dbmi/CHIEF"
+    "weightsUrl": "https://github.com/hms-dbmi/CHIEF",
+    "domain": "pathology"
   },
   {
     "id": "toronto_ciga",
@@ -603,7 +626,8 @@
     "publicationType": "peer-reviewed",
     "trainingMethod": "SimCLR",
     "paperUrl": "https://www.sciencedirect.com/science/article/pii/S2666827021000992",
-    "weightsUrl": "https://github.com/ozanciga/self-supervised-histopathology/releases/tag/tenpercent"
+    "weightsUrl": "https://github.com/ozanciga/self-supervised-histopathology/releases/tag/tenpercent",
+    "domain": "pathology"
   },
   {
     "id": "sichuan_retccl",
@@ -618,7 +642,8 @@
     "publicationType": "peer-reviewed",
     "trainingMethod": "Clustering-guided Contrastive Learning (CCL)",
     "paperUrl": "https://www.sciencedirect.com/science/article/abs/pii/S1361841522002730",
-    "weightsUrl": "https://drive.google.com/drive/folders/1AhstAFVqtTqxeS9WlBpU41BV08LYFUnL"
+    "weightsUrl": "https://drive.google.com/drive/folders/1AhstAFVqtTqxeS9WlBpU41BV08LYFUnL",
+    "domain": "pathology"
   },
   {
     "id": "aignostics_rudolfv",
@@ -632,7 +657,8 @@
     "license": "closed-source",
     "publicationType": "preprint",
     "trainingMethod": "DINOv2",
-    "paperUrl": "https://arxiv.org/abs/2401.04079"
+    "paperUrl": "https://arxiv.org/abs/2401.04079",
+    "domain": "pathology"
   },
   {
     "id": "sinai_sp22m",
@@ -647,7 +673,8 @@
     "publicationType": "preprint",
     "trainingMethod": "DINO",
     "paperUrl": "https://arxiv.org/abs/2407.06508v3",
-    "weightsUrl": "https://huggingface.co/MountSinaiCompPath/SP22M"
+    "weightsUrl": "https://huggingface.co/MountSinaiCompPath/SP22M",
+    "domain": "pathology"
   },
   {
     "id": "sinai_sp85m",
@@ -662,7 +689,8 @@
     "publicationType": "preprint",
     "trainingMethod": "DINO",
     "paperUrl": "https://arxiv.org/abs/2407.06508v3",
-    "weightsUrl": "https://huggingface.co/MountSinaiCompPath/SP85M"
+    "weightsUrl": "https://huggingface.co/MountSinaiCompPath/SP85M",
+    "domain": "pathology"
   },
   {
     "id": "mahmood_lab_mizero_bioclinical",
@@ -677,7 +705,8 @@
     "publicationType": "preprint",
     "trainingMethod": "CLIP",
     "paperUrl": "https://arxiv.org/abs/2306.07831",
-    "weightsUrl": "https://github.com/mahmoodlab/MI-Zero?tab=readme-ov-file#pretrained-models"
+    "weightsUrl": "https://github.com/mahmoodlab/MI-Zero?tab=readme-ov-file#pretrained-models",
+    "domain": "pathology"
   },
   {
     "id": "mahmood_lab_mizero_pubmed",
@@ -692,7 +721,8 @@
     "publicationType": "preprint",
     "trainingMethod": "CLIP",
     "paperUrl": "https://arxiv.org/abs/2306.07831",
-    "weightsUrl": "https://github.com/mahmoodlab/MI-Zero?tab=readme-ov-file#pretrained-models"
+    "weightsUrl": "https://github.com/mahmoodlab/MI-Zero?tab=readme-ov-file#pretrained-models",
+    "domain": "pathology"
   },
   {
     "id": "lgai_exaone_path",
@@ -707,7 +737,8 @@
     "modelType": "vision",
     "trainingMethod": "DINOv2",
     "paperUrl": "https://arxiv.org/abs/2408.00380",
-    "weightsUrl": "https://huggingface.co/LGAI-EXAONE/EXAONEPath"
+    "weightsUrl": "https://huggingface.co/LGAI-EXAONE/EXAONEPath",
+    "domain": "pathology"
   },
   {
     "id": "genbio_ai_genbio_pathfm",
@@ -723,7 +754,8 @@
     "trainingMethod": "DINOv3 + JEPA",
     "paperUrl": "https://www.biorxiv.org/content/10.64898/2026.03.17.712534v1",
     "weightsUrl": "https://huggingface.co/genbio-ai/genbio-pathfm",
-    "codeUrl": "https://github.com/genbio-ai/genbio-pathfm"
+    "codeUrl": "https://github.com/genbio-ai/genbio-pathfm",
+    "domain": "pathology"
   },
   {
     "id": "ai4pathology_pathorchestra",
@@ -738,7 +770,8 @@
     "modelType": "vision",
     "trainingMethod": "DINOv2",
     "paperUrl": "https://arxiv.org/abs/2503.24345",
-    "weightsUrl": "https://huggingface.co/AI4Pathology/PathOrchestra"
+    "weightsUrl": "https://huggingface.co/AI4Pathology/PathOrchestra",
+    "domain": "pathology"
   },
   {
     "id": "waiv_mascaret",
@@ -753,7 +786,8 @@
     "modelType": "vision",
     "trainingMethod": "DINOv2 + robustness fine-tuning",
     "paperUrl": "https://arxiv.org/abs/2607.22861",
-    "weightsUrl": "https://huggingface.co/wearewaiv/mascaret"
+    "weightsUrl": "https://huggingface.co/wearewaiv/mascaret",
+    "domain": "pathology"
   },
   {
     "id": "waiv_phaet",
@@ -768,7 +802,8 @@
     "modelType": "vision",
     "trainingMethod": "DINOv2 + robustness fine-tuning",
     "paperUrl": "https://arxiv.org/abs/2607.22861",
-    "weightsUrl": "https://huggingface.co/wearewaiv/phaet"
+    "weightsUrl": "https://huggingface.co/wearewaiv/phaet",
+    "domain": "pathology"
   },
   {
     "id": "aignostics_rudolfv_2",
@@ -784,7 +819,9 @@
     "trainingMethod": "DINOv2/DINOv3 + post-training",
     "paperUrl": "https://cdn.prod.website-files.com/67adb01f31489469b513304a/6a74e2f9f1d4aef06489a3f1_RudolfV_2_260806.pdf",
     "blogUrl": "https://www.aignostics.com/blog/rudolfv-2-a-state-of-the-art-open-weight-pathology-foundation-model",
-    "weightsUrl": "https://huggingface.co/Aignostics/RudolfV-2"
+    "weightsUrl": "https://huggingface.co/Aignostics/RudolfV-2",
+    "notes": "Gated academic research weights, CC BY-NC-ND 4.0 plus supplementary restrictions. Benchmark results are included only where listed by the official benchmark repositories.",
+    "domain": "pathology"
   },
   {
     "id": "aignostics_rudolfv_2_b",
@@ -800,7 +837,9 @@
     "trainingMethod": "DINOv2 (distillation)",
     "paperUrl": "https://cdn.prod.website-files.com/67adb01f31489469b513304a/6a74e2f9f1d4aef06489a3f1_RudolfV_2_260806.pdf",
     "blogUrl": "https://www.aignostics.com/blog/rudolfv-2-a-state-of-the-art-open-weight-pathology-foundation-model",
-    "weightsUrl": "https://huggingface.co/Aignostics/RudolfV-2-B"
+    "weightsUrl": "https://huggingface.co/Aignostics/RudolfV-2-B",
+    "notes": "Gated academic research weights, CC BY-NC-ND 4.0 plus supplementary restrictions. Benchmark results are included only where listed by the official benchmark repositories.",
+    "domain": "pathology"
   },
   {
     "id": "aignostics_rudolfv_2_s",
@@ -816,7 +855,9 @@
     "trainingMethod": "DINOv2 (distillation)",
     "paperUrl": "https://cdn.prod.website-files.com/67adb01f31489469b513304a/6a74e2f9f1d4aef06489a3f1_RudolfV_2_260806.pdf",
     "blogUrl": "https://www.aignostics.com/blog/rudolfv-2-a-state-of-the-art-open-weight-pathology-foundation-model",
-    "weightsUrl": "https://huggingface.co/Aignostics/RudolfV-2-S"
+    "weightsUrl": "https://huggingface.co/Aignostics/RudolfV-2-S",
+    "notes": "Gated academic research weights, CC BY-NC-ND 4.0 plus supplementary restrictions. Benchmark results are included only where listed by the official benchmark repositories.",
+    "domain": "pathology"
   },
   {
     "id": "radboud_prost40m",
@@ -831,7 +872,8 @@
     "modelType": "vision",
     "trainingMethod": "DINO",
     "paperUrl": "https://arxiv.org/abs/2603.14187",
-    "weightsUrl": "https://huggingface.co/waticlems/Prost40M"
+    "weightsUrl": "https://huggingface.co/waticlems/Prost40M",
+    "domain": "pathology"
   },
   {
     "id": "caris_hero",
@@ -845,6 +887,451 @@
     "publicationType": "preprint",
     "modelType": "vision",
     "trainingMethod": "DINOv2 + Gram anchoring",
-    "paperUrl": "https://arxiv.org/abs/2609.35943"
+    "paperUrl": "https://arxiv.org/abs/2609.35943",
+    "domain": "pathology"
+  },
+  {
+    "id": "medarc_spectra_phikon_v2",
+    "name": "Phikon-v2-SPECTRA",
+    "organization": "MedARC / Sophont",
+    "architecture": "ViT-L/14",
+    "params": "307M",
+    "pretrainingData": "60K+ WSIs (base); registered PLISM tiles (adaptation)",
+    "publicationDate": "2026-11",
+    "modelType": "vision",
+    "trainingMethod": "Contrastive LoRA fine-tuning",
+    "paperUrl": "https://arxiv.org/abs/2611.10093v1",
+    "codeUrl": "https://github.com/MedARC-AI/SPECTRA",
+    "publicationType": "preprint",
+    "metadataSources": [
+      "https://github.com/MedARC-AI/SPECTRA"
+    ],
+    "notes": "SPECTRA LoRA adaptation of Phikon-v2. PathoROB is used for checkpoint selection; its scores are not an untouched holdout. Evaluated in the SPECTRA paper; no public adapter or merged-weight release was found in the MedARC model collection at the review date. Base-model license restrictions still apply.",
+    "domain": "pathology"
+  },
+  {
+    "id": "medarc_spectra_midnight_12k",
+    "name": "Midnight-12k-SPECTRA",
+    "organization": "MedARC / Sophont",
+    "architecture": "ViT-g/14",
+    "params": "1.1B",
+    "pretrainingData": "12K WSIs (base); registered PLISM tiles (adaptation)",
+    "publicationDate": "2026-11",
+    "modelType": "vision",
+    "trainingMethod": "Contrastive LoRA fine-tuning",
+    "paperUrl": "https://arxiv.org/abs/2611.10093v1",
+    "codeUrl": "https://github.com/MedARC-AI/SPECTRA",
+    "publicationType": "preprint",
+    "metadataSources": [
+      "https://github.com/MedARC-AI/SPECTRA"
+    ],
+    "weightsUrl": "https://huggingface.co/medarc/Midnight-12k-SPECTRA",
+    "license": "open-source",
+    "notes": "SPECTRA LoRA adaptation of Midnight-12k. PathoROB is used for checkpoint selection; its scores are not an untouched holdout. Public release contains a selected checkpoint; paper evaluations average three independently selected adapter seeds.",
+    "domain": "pathology"
+  },
+  {
+    "id": "medarc_spectra_virchow2",
+    "name": "Virchow2-SPECTRA",
+    "organization": "MedARC / Sophont",
+    "architecture": "ViT-H/14",
+    "params": "632M",
+    "pretrainingData": "3M+ WSIs (base); registered PLISM tiles (adaptation)",
+    "publicationDate": "2026-11",
+    "modelType": "vision",
+    "trainingMethod": "Contrastive LoRA fine-tuning",
+    "paperUrl": "https://arxiv.org/abs/2611.10093v1",
+    "codeUrl": "https://github.com/MedARC-AI/SPECTRA",
+    "publicationType": "preprint",
+    "metadataSources": [
+      "https://github.com/MedARC-AI/SPECTRA"
+    ],
+    "notes": "SPECTRA LoRA adaptation of Virchow2. PathoROB is used for checkpoint selection; its scores are not an untouched holdout. Evaluated in the SPECTRA paper; no public adapter or merged-weight release was found in the MedARC model collection at the review date. Base-model license restrictions still apply.",
+    "domain": "pathology"
+  },
+  {
+    "id": "medarc_spectra_h_optimus_0",
+    "name": "H-optimus-0-SPECTRA",
+    "organization": "MedARC / Sophont",
+    "architecture": "ViT-g/14",
+    "params": "1.1B",
+    "pretrainingData": "500K+ WSIs (base); registered PLISM tiles (adaptation)",
+    "publicationDate": "2026-11",
+    "modelType": "vision",
+    "trainingMethod": "Contrastive LoRA fine-tuning",
+    "paperUrl": "https://arxiv.org/abs/2611.10093v1",
+    "codeUrl": "https://github.com/MedARC-AI/SPECTRA",
+    "publicationType": "preprint",
+    "metadataSources": [
+      "https://github.com/MedARC-AI/SPECTRA"
+    ],
+    "weightsUrl": "https://huggingface.co/medarc/H-optimus-0-SPECTRA",
+    "license": "open-source",
+    "notes": "SPECTRA LoRA adaptation of H-optimus-0. PathoROB is used for checkpoint selection; its scores are not an untouched holdout. Public release contains a selected checkpoint; paper evaluations average three independently selected adapter seeds.",
+    "domain": "pathology"
+  },
+  {
+    "id": "medarc_spectra_uni2_h",
+    "name": "UNI2-h-SPECTRA",
+    "organization": "MedARC / Sophont",
+    "architecture": "ViT-H/14",
+    "params": "682M",
+    "pretrainingData": "350K WSIs (base); registered PLISM tiles (adaptation)",
+    "publicationDate": "2026-11",
+    "modelType": "vision",
+    "trainingMethod": "Contrastive LoRA fine-tuning",
+    "paperUrl": "https://arxiv.org/abs/2611.10093v1",
+    "codeUrl": "https://github.com/MedARC-AI/SPECTRA",
+    "publicationType": "preprint",
+    "metadataSources": [
+      "https://github.com/MedARC-AI/SPECTRA"
+    ],
+    "notes": "SPECTRA LoRA adaptation of UNI2-h. PathoROB is used for checkpoint selection; its scores are not an untouched holdout. Evaluated in the SPECTRA paper; no public adapter or merged-weight release was found in the MedARC model collection at the review date. Base-model license restrictions still apply.",
+    "domain": "pathology"
+  },
+  {
+    "id": "medarc_spectra_virchow",
+    "name": "Virchow-SPECTRA",
+    "organization": "MedARC / Sophont",
+    "architecture": "ViT-H/14",
+    "params": "632M",
+    "pretrainingData": "1.5M WSIs (base); registered PLISM tiles (adaptation)",
+    "publicationDate": "2026-11",
+    "modelType": "vision",
+    "trainingMethod": "Contrastive LoRA fine-tuning",
+    "paperUrl": "https://arxiv.org/abs/2611.10093v1",
+    "codeUrl": "https://github.com/MedARC-AI/SPECTRA",
+    "publicationType": "preprint",
+    "metadataSources": [
+      "https://github.com/MedARC-AI/SPECTRA"
+    ],
+    "weightsUrl": "https://huggingface.co/medarc/Virchow-SPECTRA",
+    "license": "open-source",
+    "notes": "SPECTRA LoRA adaptation of Virchow. PathoROB is used for checkpoint selection; its scores are not an untouched holdout. Public release contains a selected checkpoint; paper evaluations average three independently selected adapter seeds.",
+    "domain": "pathology"
+  },
+  {
+    "id": "medarc_spectra_openmidnight_1_0",
+    "name": "OpenMidnight 1.0-SPECTRA",
+    "organization": "MedARC / Sophont",
+    "architecture": "ViT-g/14",
+    "params": "1.1B",
+    "pretrainingData": "12K+ WSIs (base); registered PLISM tiles (adaptation)",
+    "publicationDate": "2026-11",
+    "modelType": "vision",
+    "trainingMethod": "Contrastive LoRA fine-tuning",
+    "paperUrl": "https://arxiv.org/abs/2611.10093v1",
+    "codeUrl": "https://github.com/MedARC-AI/SPECTRA",
+    "publicationType": "preprint",
+    "metadataSources": [
+      "https://github.com/MedARC-AI/SPECTRA"
+    ],
+    "weightsUrl": "https://huggingface.co/medarc/OpenMidnight-1.0-SPECTRA",
+    "license": "open-source",
+    "notes": "SPECTRA LoRA adaptation of OpenMidnight 1.0. PathoROB is used for checkpoint selection; its scores are not an untouched holdout. Public release contains a selected checkpoint; paper evaluations average three independently selected adapter seeds. This is the earlier 1.0 checkpoint in the repository tables, distinct from OpenMidnight 1.1 in the paper.",
+    "domain": "pathology"
+  },
+  {
+    "id": "medarc_spectra_openmidnight_1_1",
+    "name": "OpenMidnight 1.1-SPECTRA",
+    "organization": "MedARC / Sophont",
+    "architecture": "ViT-g/14",
+    "params": "1.1B",
+    "pretrainingData": "12K+ WSIs (base); registered PLISM tiles (adaptation)",
+    "publicationDate": "2026-11",
+    "modelType": "vision",
+    "trainingMethod": "Contrastive LoRA fine-tuning",
+    "paperUrl": "https://arxiv.org/abs/2611.10093v1",
+    "codeUrl": "https://github.com/MedARC-AI/SPECTRA",
+    "publicationType": "preprint",
+    "metadataSources": [
+      "https://github.com/MedARC-AI/SPECTRA"
+    ],
+    "weightsUrl": "https://huggingface.co/medarc/OpenMidnight-1.1-SPECTRA",
+    "license": "open-source",
+    "notes": "SPECTRA LoRA adaptation of OpenMidnight 1.1. PathoROB is used for checkpoint selection; its scores are not an untouched holdout. Public release contains a selected checkpoint; paper evaluations average three independently selected adapter seeds.",
+    "domain": "pathology"
+  },
+  {
+    "id": "medarc_openmidnight_1_1",
+    "name": "OpenMidnight 1.1",
+    "organization": "MedARC / Sophont",
+    "architecture": "ViT-g/14",
+    "params": "1.1B",
+    "pretrainingData": "12K TCGA WSIs",
+    "publicationDate": "2026-10",
+    "modelType": "vision",
+    "trainingMethod": "DINOv2",
+    "license": "open-source",
+    "publicationType": "preprint",
+    "paperUrl": "https://arxiv.org/abs/2611.00064",
+    "weightsUrl": "https://huggingface.co/medarc/OpenMidnight-1.1",
+    "codeUrl": "https://github.com/MedARC-AI/OpenMidnight",
+    "notes": "Separate release from SophontAI/OpenMidnight (1.0). Uses CLS features and full-tile bicubic resizing.",
+    "domain": "pathology"
+  },
+  {
+    "id": "slideflow_mettle_1",
+    "name": "Mettle 1",
+    "organization": "Slideflow Labs",
+    "architecture": "ViT-g/14 + CLS head",
+    "params": "1.1B",
+    "pretrainingData": "H-optimus-0 base; registered cross-scanner tiles for tempering",
+    "publicationDate": "2026-07",
+    "modelType": "vision",
+    "trainingMethod": "LoRA robustness fine-tuning",
+    "license": "non-commercial",
+    "publicationType": "blog",
+    "weightsUrl": "https://huggingface.co/slideflow-labs/mettle-1",
+    "metadataSources": [
+      "https://huggingface.co/slideflow-labs/mettle-1",
+      "https://huggingface.co/api/models/slideflow-labs/mettle-1"
+    ],
+    "notes": "Public results use the 3,072-dimensional refined CLS + mean-patch representation. This checkpoint is distinct from Mettle 1.5. PathoROB informed development/checkpoint selection; the CRoMa source flags benchmark selection. CC BY-NC-ND 4.0. Catalog date uses the Hub creation month (2026-07-30); benchmark evidence was checked in December 2026.",
+    "domain": "pathology"
+  },
+  {
+    "id": "slideflow_mettle_1_5",
+    "name": "Mettle 1.5",
+    "organization": "Slideflow Labs",
+    "architecture": "ViT-g/14 + CLS head",
+    "params": "1.1B",
+    "pretrainingData": "H-optimus-0 base; registered cross-scanner tiles for tempering",
+    "publicationDate": "2026-11",
+    "modelType": "vision",
+    "trainingMethod": "LoRA robustness fine-tuning",
+    "license": "non-commercial",
+    "publicationType": "preprint",
+    "weightsUrl": "https://huggingface.co/slideflow-labs/mettle-1.5",
+    "metadataSources": [
+      "https://huggingface.co/slideflow-labs/mettle-1.5"
+    ],
+    "paperUrl": "https://arxiv.org/abs/2611.31536v1",
+    "notes": "Separate checkpoint from Mettle 1. Benchmark results come from the official CRoMa and PathoROB repositories. PathoROB informed development/checkpoint selection; CRoMa flags benchmark selection. CC BY-NC-ND 4.0.",
+    "domain": "pathology"
+  },
+  {
+    "id": "prism_omni_tiny",
+    "name": "OMNI-T",
+    "organization": "PRISM / CentraleSupélec",
+    "architecture": "ViT-T/14 + MoE",
+    "params": "7.3M",
+    "pretrainingData": "10M tiles from 10K TCGA WSIs",
+    "publicationDate": "2026-10",
+    "modelType": "vision",
+    "trainingMethod": "Multi-teacher distillation",
+    "license": "non-commercial",
+    "publicationType": "peer-reviewed",
+    "paperUrl": "https://arxiv.org/abs/2610.12574v1",
+    "codeUrl": "https://github.com/prism-oncology/omni",
+    "metadataSources": [
+      "https://huggingface.co/collections/sofieneb/omni-models"
+    ],
+    "weightsUrl": "https://huggingface.co/sofieneb/omni-tiny",
+    "notes": "The current public release uses nine teachers, different from the ten-teacher research checkpoint in the paper. Benchmark results are included only when listed by the official benchmark repositories. CC BY-NC 4.0.",
+    "domain": "pathology"
+  },
+  {
+    "id": "prism_omni_small",
+    "name": "OMNI-S",
+    "organization": "PRISM / CentraleSupélec",
+    "architecture": "ViT-S/14 + MoE",
+    "params": "28.7M",
+    "pretrainingData": "10M tiles from 10K TCGA WSIs",
+    "publicationDate": "2026-10",
+    "modelType": "vision",
+    "trainingMethod": "Multi-teacher distillation",
+    "license": "non-commercial",
+    "publicationType": "peer-reviewed",
+    "paperUrl": "https://arxiv.org/abs/2610.12574v1",
+    "codeUrl": "https://github.com/prism-oncology/omni",
+    "metadataSources": [
+      "https://huggingface.co/collections/sofieneb/omni-models"
+    ],
+    "weightsUrl": "https://huggingface.co/sofieneb/omni-small",
+    "notes": "The current public release uses nine teachers, different from the ten-teacher research checkpoint in the paper. Benchmark results are included only when listed by the official benchmark repositories. CC BY-NC 4.0.",
+    "domain": "pathology"
+  },
+  {
+    "id": "prism_omni_base",
+    "name": "OMNI-B",
+    "organization": "PRISM / CentraleSupélec",
+    "architecture": "ViT-B/14 + MoE",
+    "params": "114M",
+    "pretrainingData": "10M tiles from 10K TCGA WSIs",
+    "publicationDate": "2026-10",
+    "modelType": "vision",
+    "trainingMethod": "Multi-teacher distillation",
+    "license": "non-commercial",
+    "publicationType": "peer-reviewed",
+    "paperUrl": "https://arxiv.org/abs/2610.12574v1",
+    "codeUrl": "https://github.com/prism-oncology/omni",
+    "metadataSources": [
+      "https://huggingface.co/collections/sofieneb/omni-models"
+    ],
+    "weightsUrl": "https://huggingface.co/sofieneb/omni-base",
+    "notes": "The current public release uses nine teachers, different from the ten-teacher research checkpoint in the paper. Benchmark results are included only when listed by the official benchmark repositories. CC BY-NC 4.0.",
+    "domain": "pathology"
+  },
+  {
+    "id": "prism_omni_large",
+    "name": "OMNI-L",
+    "organization": "PRISM / CentraleSupélec",
+    "architecture": "ViT-L/14 + MoE",
+    "params": "330M",
+    "pretrainingData": "10M tiles from 10K TCGA WSIs",
+    "publicationDate": "2026-10",
+    "modelType": "vision",
+    "trainingMethod": "Multi-teacher distillation",
+    "license": "non-commercial",
+    "publicationType": "peer-reviewed",
+    "paperUrl": "https://arxiv.org/abs/2610.12574v1",
+    "codeUrl": "https://github.com/prism-oncology/omni",
+    "metadataSources": [
+      "https://huggingface.co/collections/sofieneb/omni-models"
+    ],
+    "notes": "Ten-teacher research model from the paper. The previously listed omni-large Hub repository was inaccessible on 2026-12-01; the current public model cards list Tiny, Small and Base only. No available weights are asserted.",
+    "domain": "pathology"
+  },
+  {
+    "id": "octopath_nemo_open",
+    "name": "Nemo-Open",
+    "organization": "Octopath AI",
+    "architecture": "ViT-H/14 (UNI2-h backbone)",
+    "params": "681.4M",
+    "pretrainingData": "UNI2-h base; supervised IHC cell-detection fine-tuning",
+    "publicationDate": "2026-11",
+    "modelType": "vision",
+    "trainingMethod": "Supervised fine-tuning (UNI2-h)",
+    "license": "non-commercial",
+    "publicationType": "blog",
+    "weightsUrl": "https://huggingface.co/octopath-ai/Nemo-Open",
+    "blogUrl": "https://octopath.ai/blog/nemo-nov2026",
+    "metadataSources": [
+      "https://huggingface.co/octopath-ai/Nemo-Open/blob/main/config.json",
+      "https://huggingface.co/octopath-ai/Nemo-Open/blob/main/run_rfdetr.py"
+    ],
+    "notes": "Specialized IHC foundation encoder extracted from the RF-DETR detector checkpoint. Catalog metadata describes the fine-tuned UNI2-h backbone (24 blocks, 1,536 dimensions, eight registers), excluding detector heads. No results were found for the benchmarks currently tracked by Histoboard. The original model card describes whole-slide detection inference; feature extraction requires isolating the encoder.",
+    "domain": "pathology"
+  },
+  {
+    "id": "google_path_foundation",
+    "name": "Path Foundation",
+    "organization": "Google",
+    "architecture": "ViT-S",
+    "params": "22M",
+    "pretrainingData": "60M TCGA H&E patches",
+    "publicationDate": "2023-12",
+    "modelType": "vision",
+    "trainingMethod": "Masked Siamese Networks",
+    "publicationType": "preprint",
+    "paperUrl": "https://arxiv.org/abs/2310.13259",
+    "weightsUrl": "https://huggingface.co/google/path-foundation",
+    "codeUrl": "https://github.com/Google-Health/path-foundation",
+    "notes": "384-dimensional patch encoder. Gated under the Health AI Developer Foundations terms; these custom terms are not classified as an open-source license. No matching results found in Histoboard benchmark releases.",
+    "domain": "pathology"
+  },
+  {
+    "id": "zhang_beph",
+    "name": "BEPH",
+    "organization": "Zhang et al.",
+    "architecture": "ViT-B/16",
+    "params": "86M",
+    "pretrainingData": "11M TCGA tiles",
+    "publicationDate": "2025-03",
+    "modelType": "vision",
+    "trainingMethod": "BEiT",
+    "publicationType": "peer-reviewed",
+    "paperUrl": "https://www.nature.com/articles/s41467-025-57587-y",
+    "codeUrl": "https://github.com/Zhcyoung/BEPH",
+    "notes": "Tile encoder from the BEPH release. Published downstream studies do not establish matching Histoboard benchmark protocols.",
+    "domain": "pathology"
+  },
+  {
+    "id": "openmedlab_pathoduet_he",
+    "name": "PathoDuet-HE",
+    "organization": "OpenMedLab",
+    "architecture": "ViT-B/16",
+    "params": "86M",
+    "pretrainingData": "11K TCGA WSIs; cross-scale/cross-stain training",
+    "publicationDate": "2024-07",
+    "modelType": "vision",
+    "trainingMethod": "MoCo v3 + cross-scale/cross-stain pretext",
+    "license": "non-commercial",
+    "publicationType": "peer-reviewed",
+    "paperUrl": "https://www.sciencedirect.com/science/article/pii/S1361841524002147",
+    "codeUrl": "https://github.com/openmedlab/PathoDuet",
+    "notes": "The HE tile checkpoint. Dataset overlap alone is not treated as an EVA or other benchmark result.",
+    "domain": "pathology"
+  },
+  {
+    "id": "openmedlab_pathoduet_ihc",
+    "name": "PathoDuet-IHC",
+    "organization": "OpenMedLab",
+    "architecture": "ViT-B/16",
+    "params": "86M",
+    "pretrainingData": "11K TCGA WSIs; cross-scale/cross-stain training",
+    "publicationDate": "2024-07",
+    "modelType": "vision",
+    "trainingMethod": "MoCo v3 + cross-scale/cross-stain pretext",
+    "license": "non-commercial",
+    "publicationType": "peer-reviewed",
+    "paperUrl": "https://www.sciencedirect.com/science/article/pii/S1361841524002147",
+    "codeUrl": "https://github.com/openmedlab/PathoDuet",
+    "notes": "The IHC tile checkpoint. Dataset overlap alone is not treated as an EVA or other benchmark result.",
+    "domain": "pathology"
+  },
+  {
+    "id": "kimia_pathdino",
+    "name": "PathDino",
+    "organization": "Kimia Lab / Mayo Clinic",
+    "architecture": "ViT (5 small blocks)",
+    "params": "9M",
+    "pretrainingData": "11,765 TCGA WSIs",
+    "publicationDate": "2024-06",
+    "modelType": "vision",
+    "trainingMethod": "DINO + HistoRotate",
+    "publicationType": "peer-reviewed",
+    "paperUrl": "https://openaccess.thecvf.com/content/CVPR2024/html/Alfasly_Rotation-Agnostic_Image_Representation_Learning_for_Digital_Pathology_CVPR_2024_paper.html",
+    "codeUrl": "https://github.com/KimiaLabMayo/PathDino",
+    "weightsUrl": "https://huggingface.co/spaces/Saghir/PathDino/tree/main",
+    "notes": "Compact patch encoder; whole-slide retrieval results are not remapped onto unrelated benchmark protocols.",
+    "domain": "pathology"
+  },
+  {
+    "id": "hust_stainnet_base",
+    "name": "StainNet-Base",
+    "organization": "Huazhong University of Science and Technology",
+    "architecture": "ViT-B/16",
+    "params": "85.8M",
+    "pretrainingData": "1.42M patches from 20,231 IHC/special-stain WSIs",
+    "publicationDate": "2025-12",
+    "modelType": "vision",
+    "trainingMethod": "DINO",
+    "license": "non-commercial",
+    "publicationType": "peer-reviewed",
+    "paperUrl": "https://proceedings.mlr.press/v315/li26c.html",
+    "weightsUrl": "https://huggingface.co/JWonderLand/StainNet-Base",
+    "codeUrl": "https://github.com/WonderLandxD/StainNet",
+    "notes": "Specialized IHC and special-stain tile encoder. CC BY-NC-ND 4.0; no matched Histoboard benchmark results found.",
+    "domain": "pathology"
+  },
+  {
+    "id": "microsoft_gigapath_flash_tile",
+    "name": "GigaPath-Flash (tile encoder)",
+    "organization": "Microsoft / Providence",
+    "architecture": "ViT-S/16",
+    "params": "22M",
+    "pretrainingData": "Distilled from Prov-GigaPath",
+    "publicationDate": "2026-07",
+    "modelType": "vision",
+    "trainingMethod": "Knowledge distillation",
+    "license": "open-source",
+    "publicationType": "preprint",
+    "paperUrl": "https://arxiv.org/abs/2607.18218",
+    "weightsUrl": "https://huggingface.co/prov-gigapath/prov-gigapath-flash",
+    "codeUrl": "https://github.com/prov-gigapath/prov-gigapath",
+    "notes": "Only the 384-dimensional tile encoder is cataloged. The separate LongNet slide encoder is excluded. No matched results found in the currently tracked benchmark releases.",
+    "domain": "pathology"
   }
 ]

@@ -125,4 +125,6 @@ export interface CromaResult extends Result {
   onFrontier?: boolean;
   /** Disclosed pretraining overlaps TCGA, one of the three cohorts. */
   tcgaExposed?: boolean;
+  /** Source flags benchmark-informed training or checkpoint selection. */
+  benchmarkSelected?: boolean;
 }

@@ -35,7 +35,6 @@ export const BENCHMARK_REFS: BenchmarkRef[] = [
   { id: "pathbench", name: "HKUST PathBench" },
   { id: "stanford", name: "Stanford PathBench" },
   { id: "hest", name: "HEST" },
-  { id: "pathobench", name: "Patho-Bench" },
   { id: "sinai", name: "Sinai SSL" },
   { id: "stamp", name: "STAMP" },
   { id: "thunder", name: "THUNDER", scoreHigherIsBetter: false },
@@ -70,7 +69,7 @@ export function getMedal(rank: number): string | null {
 /** Shape of the rankings data from rankings.json. */
 type RankingsData = Record<
   string,
-  Record<string, { avgRank: number; avgScore?: number; taskCount: number }>
+  Record<string, { avgRank: number; avgScore?: number; taskCount: number; complete?: boolean }>
 >;
 
 /** Result of computeBenchmarkRanks for a single benchmark. */
@@ -102,7 +101,8 @@ export function computeBenchmarkRanks(
     const benchmarkData = rankings[benchmark.id];
     if (!benchmarkData) continue;
 
-    const entries = Object.entries(benchmarkData);
+    // Partial matched results remain visible on benchmark pages, without a full-panel rank.
+    const entries = Object.entries(benchmarkData).filter(([, data]) => data.complete !== false);
     const useAvgScore = entries.some(([, data]) => data.avgScore !== undefined);
     const higherIsBetter = benchmark.scoreHigherIsBetter !== false;
 

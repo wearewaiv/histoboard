@@ -92,6 +92,10 @@ export function DetailedResultsTable({
     return avgValues;
   }, [models, filteredTasks, resultsMap]);
 
+  // Keep partial rows visible after complete rows, without a misleading ordinal.
+  const coverage = (id: string) => filteredTasks.filter(task => resultsMap.get(id)?.has(task.id)).length;
+  const displayModels = [...sortedModels].sort((a, b) => Number(coverage(b.id) === filteredTasks.length) - Number(coverage(a.id) === filteredTasks.length));
+
   // Build dropdown options
   const organOptions = buildOrganOptions(availableOrgans);
   const categoryOptions = buildDropdownOptions(availableCategories, getTaskTypeLabel);
@@ -156,7 +160,7 @@ export function DetailedResultsTable({
             </tr>
           </thead>
           <tbody>
-            {sortedModels.map((model, sortIdx) => {
+            {displayModels.map((model, sortIdx) => {
               const modelResults = resultsMap.get(model.id);
               const avgRank = modelAvgRanks.get(model.id);
 
@@ -173,7 +177,7 @@ export function DetailedResultsTable({
                   <td className="sticky left-0 z-10 bg-background px-3 py-2 border-r">
                     <div className="flex items-center gap-2">
                       <span className="inline-flex h-5 w-5 items-center justify-center rounded-full bg-muted text-xs font-medium">
-                        {sortIdx + 1}
+                        {coverage(model.id) === filteredTasks.length ? sortIdx + 1 : "—"}
                       </span>
                       <Link
                         href={`/models/${model.id}`}
@@ -182,6 +186,7 @@ export function DetailedResultsTable({
                         {model.name}
                       </Link>
                     </div>
+                    {coverage(model.id) < filteredTasks.length && <span className="text-xs text-muted-foreground">Partial coverage: {coverage(model.id)}/{filteredTasks.length} selected tasks</span>}
                   </td>
                   <td className="px-2 py-2 text-center tabular-nums bg-muted/30 font-semibold">
                     {avgRank !== undefined ? formatNumber(avgRank, 2) : "-"}

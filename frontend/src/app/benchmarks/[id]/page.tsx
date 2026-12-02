@@ -26,6 +26,7 @@ import { PLISMDetailedTable } from "@/components/tables/PLISMDetailedTable";
 import { PFMDenseBenchDetailedTable } from "@/components/tables/PFMDenseBenchDetailedTable";
 import { BCGustaffssonDetailedTable } from "@/components/tables/BCGustaffssonDetailedTable";
 import { CromaDetailedTable } from "@/components/tables/CromaDetailedTable";
+import { ResultSources } from "@/components/tables/ResultSources";
 
 import modelsData from "@/data/models.json";
 import tasksData from "@/data/tasks.json";
@@ -214,20 +215,30 @@ export default async function BenchmarkDetailPage({ params }: { params: Promise<
         </CardHeader>
       </Card>
 
+      {benchmark.sourceCheckedAt && (
+        <aside className="mb-6 rounded-xl border bg-muted/30 p-4 text-sm">
+          <p className="font-medium">Source checked {benchmark.sourceCheckedAt} · {benchmark.sourceKind === "benchmark-publication" ? "Original benchmark publication" : "Official repository"}</p>
+          <p className="mt-1 text-muted-foreground">{benchmark.sourceNote}</p>
+        </aside>
+      )}
+
       {/* Results table */}
       <Card>
         <CardHeader>
           <CardTitle>Detailed Results</CardTitle>
         </CardHeader>
         <CardContent>
-          <TableComponent
+          {benchmark.resultsAvailable === false ? (
+            <p className="text-sm text-muted-foreground">Awaiting verifiable results from the official benchmark repository.</p>
+          ) : <TableComponent
             models={benchmarkModels}
             tasks={benchmarkTasks}
             results={benchmarkResults}
             modelRankings={modelRankings}
-          />
+          />}
         </CardContent>
       </Card>
+      <ResultSources benchmarkId={id} />
     </div>
   );
 }

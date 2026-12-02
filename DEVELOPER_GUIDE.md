@@ -6,7 +6,7 @@ This guide helps you get oriented in the Histoboard codebase and explains how to
 
 ### Prerequisites
 
-- **Node.js 18+** (recommended: use [nvm](https://github.com/nvm-sh/nvm))
+- **Node.js 20.9+** (recommended: use [nvm](https://github.com/nvm-sh/nvm))
 - **npm** (comes with Node.js)
 - **Python 3.10+** (only if working on the scraper)
 
@@ -476,3 +476,89 @@ The static files in `frontend/out/` are deployed to **GitHub Pages** via the CI 
 ### Base Path
 
 In production, the app is served at `/histoboard`. The `basePath` config handles this automatically. In development, pages are served at the root (`/`).
+
+
+## Curated model refresh (December 2026)
+
+`python3 scraper/update_model_refresh.py` applies the reviewed, offline manifest
+in `scraper/data/model_refresh_2026_12.json`. It preserves unrelated benchmark
+results and recomputes affected task ranks. The manifest contains source URLs,
+protocol decisions and SHA-256 fingerprints of the reviewed source snapshots.
+CRoMa has its own live importer: `python3 scraper/update_croma_data.py`.
+
+Partial panels stay in the detailed task tables but are marked `complete: false`
+in regenerated rankings and excluded from full-benchmark ranking badges.
+
+Only pathology models belong in the catalog and benchmark panels: pathology
+pretraining, adaptation or fine-tuning is required. Architecture alone does not
+determine eligibility (RetCCL and Ciga use ResNets trained on pathology). Each
+reviewed catalog entry declares `domain: "pathology"`; importer mappings and every
+result/ranking reference are checked against this catalog in CI. Generic vision
+controls (including ImageNet ResNet50) are excluded everywhere. Official aggregate
+scores retain their published definitions, even where upstream used a wider field;
+Histoboard derives its own comparisons using only the retained pathology rows.
+
+Benchmark result rows must come from the benchmark maintainers’ official
+repository, including its exact model versions and task protocols. Model papers,
+model cards and author-run evaluations cannot add rows, even if they use the same
+benchmark. The retired `evaluations.json` store and UI have been removed.
+
+The refresh manifest includes SHA-256-checked official snapshots for EVA, HEST,
+PathoROB and THUNDER. `update_model_refresh.py` replaces whole panels and rankings,
+so rows absent upstream are removed. It rejects arbitrary supplied scores and
+non-allowlisted sources. CRoMa and PFM-DenseBench have dedicated repository
+importers. See `scraper/data/source_audit_2026_12_02.json` for the all-benchmark
+audit, source fingerprints, counts and limitations.
+
+Two explicitly labeled original-benchmark-publication sources are retained:
+BC Survival Table 1 (paper provenance confirmed by the owner) and STAMP’s
+published Source Data for Figure 2. These exceptions do not admit model papers.
+Patho-Bench currently has no verified official repository results table; its
+Atlas 2 model-paper scores and ranks have been removed. Keep that panel empty
+until an official source can be verified.
+
+Key model distinctions:
+
+- OpenMidnight 1.0 and 1.1 remain separate checkpoints. Only the THUNDER models
+  actually listed in the official 16-dataset panel receive those scores.
+- OMNI’s released nine-teacher checkpoints differ from the paper variants.
+  Neither the paper nor model cards supply benchmark table rows.
+- RudolfV-2 appears in the official PathoROB and CRoMa repositories, but is absent
+  from the current official EVA and HEST panels.
+- Mettle 1 and 1.5 are separate releases. Both appear in CRoMa; only Mettle 1.5
+  appears in PathoROB (official mean 0.931). Neither appears in HEST or EVA.
+- Nemo-Open is the specialized, fine-tuned UNI2-h encoder extracted from its
+  RF-DETR checkpoint, excluding detector heads. No benchmark scores are inferred.
+- New additions are tile encoders. Existing slide-model entries are preserved.
+
+Display metrics to at most four decimal places when sources expose more precision;
+retain shorter published rounding (e.g. EVA, Sinai and BC Survival: three decimals).
+Confidence intervals follow the same precision as scores. HEST uses four decimals.
+THUNDER ECE uses decimal units (`0.XXX`), never a percentage. Rank precision follows
+the upstream display where applicable (e.g. PFM-DenseBench: two decimals).
+
+Run `python3 -m unittest discover -s scraper/tests -v` from the repository root
+and `npm test` from `frontend` before building. CI runs both checks.
+
+### Scaling plots and local design review
+
+The shared `ScalingScatterPlot` connects each point to a model-name callout in
+a dedicated column. Callouts are spaced vertically and the chart grows for larger
+model selections, keeping names apart. A searchable list also lets users select
+coincident points with mouse, touch or keyboard. Both plots show a linear OLS fit
+and R² by default; size starts on a linear axis, with an optional log axis and a
+fit in that coordinate system. Names and fits can be toggled. On narrow screens,
+the labeled chart scrolls horizontally; hiding names restores the compact view.
+CSV export uses the displayed data.
+
+`scalingLaws.ts` requires complete task coverage for each selected benchmark, or
+its official aggregate, and a known parameter count. THUNDER, CRoMa and
+PFM-DenseBench use their official lower-is-better rank aggregates. Each benchmark
+is independently min–max normalized over its complete-coverage field, oriented
+higher-is-better, then equally weighted. Constant benchmarks map to 0.5. Model
+visibility filters do not alter the normalization field. Only verified benchmark results enter the plots.
+
+For local review, run `npm run dev -- --hostname 127.0.0.1 --port 3000` in
+`frontend` and open `http://127.0.0.1:3000`. The home, model and leaderboard pages
+carry the design proposal, preserving Waiv violet `#7678b9` and coral `#FF5A60`.
+The static production export retains its `/histoboard` base path.

@@ -155,6 +155,8 @@ export type TieBreakingStrategy = "average" | "min" | "max";
  * Contains metadata about the model's architecture, training, and availability.
  */
 export interface Model {
+  /** Reviewed training domain; generic vision baselines are excluded. */
+  domain: "pathology";
   /** Unique identifier (e.g., "mahmood_uni", "paige_virchow2") */
   id: string;
   /** Display name of the model */
@@ -187,6 +189,10 @@ export interface Model {
   weightsUrl?: string;
   /** URL to pretraining dataset information */
   datasetUrl?: string;
+  /** Checkpoint scope, availability, and interpretation notes from primary sources. */
+  notes?: string;
+  /** Sources supporting metadata beyond the paper and weights links. */
+  metadataSources?: string[];
 }
 
 /**
@@ -218,6 +224,12 @@ export interface Benchmark {
   datasetUrl?: string;
   /** URL to the source data (CSV, JSON, etc.) used for results */
   resultsUrl?: string;
+  /** Date results and model coverage were compared with the source. */
+  sourceCheckedAt?: string;
+  sourceKind?: "repository" | "benchmark-publication";
+  /** Provenance, coverage and any limitations of the latest source audit. */
+  sourceNote?: string;
+  resultsAvailable?: boolean;
 }
 
 /**
@@ -262,6 +274,10 @@ export interface Result {
   ciLower?: number;
   /** Upper bound of the confidence interval (optional) */
   ciUpper?: number;
+  /** Exact publication or leaderboard supplying this result. */
+  sourceUrl?: string;
+  /** Representation and evaluation details needed to interpret this score. */
+  protocol?: string;
 }
 
 // =============================================================================

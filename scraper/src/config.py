@@ -125,13 +125,36 @@ DATA_SOURCES: list[DataSource] = [
         type="markdown",
         section="up-to-date-rank-sum-leaderboard",
     ),
-    # HTML-based benchmarks
+    # Watch the benchmark repository for a future official results release.
+    # Model-paper evaluations (previously Atlas 2) are not eligible sources.
     DataSource(
         id="pathobench",
         name="Patho-Bench",
-        url="https://arxiv.org/html/2601.05148",
+        url="https://raw.githubusercontent.com/mahmoodlab/Patho-Bench/main/README.md",
+        type="readme",
+    ),
+    # Explicit original-benchmark-publication exception, confirmed by the owner.
+    DataSource(
+        id="bc_survival_gustafsson",
+        name="BC Survival Benchmark",
+        url="https://arxiv.org/html/2604.24679",
         type="html",
     ),
+    DataSource(
+        id="pfm_densebench",
+        name="PFM-DenseBench aggregate ranks",
+        url="https://raw.githubusercontent.com/M4A1TasteGood/PFM-DenseBench/main/data_computed/stats.json",
+        type="json",
+    ),
+    *[
+        DataSource(
+            id=f"pfm_densebench_{method}",
+            name=f"PFM-DenseBench ({method})",
+            url=f"https://raw.githubusercontent.com/M4A1TasteGood/PFM-DenseBench/main/Data/{method}.json",
+            type="json",
+        )
+        for method in ("cnn", "dora", "frozen", "lora", "transformer")
+    ],
     # Binary file benchmarks
     DataSource(
         id="stamp",

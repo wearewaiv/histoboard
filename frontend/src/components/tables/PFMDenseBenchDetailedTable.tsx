@@ -376,7 +376,7 @@ export function PFMDenseBenchDetailedTable({
                   </td>
                   <td className={TD_AVG_CLASSES}>
                     {avgVal !== undefined
-                      ? formatNumber(avgVal, lowerIsBetter ? 2 : 3)
+                      ? formatNumber(avgVal, lowerIsBetter ? 2 : 4)
                       : "-"}
                   </td>
                   {filteredTasks.map((task) => {
@@ -401,7 +401,7 @@ export function PFMDenseBenchDetailedTable({
                         {value !== undefined ? (
                           <div className="flex flex-col items-center leading-tight">
                             <span className="font-medium">
-                              {formatNumber(value, lowerIsBetter ? 2 : 3)}
+                              {formatNumber(value, lowerIsBetter ? 2 : 4)}
                             </span>
                             {annotation.kind === "std" && (
                               <span className="text-[9px] text-muted-foreground opacity-80">
@@ -410,8 +410,8 @@ export function PFMDenseBenchDetailedTable({
                             )}
                             {annotation.kind === "ci" && (
                               <span className="text-[9px] text-muted-foreground opacity-80">
-                                [{formatNumber(annotation.lower, 3)}–
-                                {formatNumber(annotation.upper, 3)}]
+                                [{formatNumber(annotation.lower, 4)}–
+                                {formatNumber(annotation.upper, 4)}]
                               </span>
                             )}
                           </div>

@@ -20,6 +20,7 @@ import rankingsData from "@/data/rankings.json";
 
 import type { Model } from "@/types";
 import { BENCHMARK_REFS, getMedal, computeBenchmarkRanks } from "@/lib/benchmarkConfig";
+import { ResultSources } from "@/components/tables/ResultSources";
 
 const models = modelsData as Model[];
 const rankings = rankingsData as Record<string, Record<string, { avgRank: number; taskCount: number }>>;
@@ -189,6 +190,8 @@ export default async function ModelDetailPage({ params }: PageProps) {
         </CardContent>
       </Card>
 
+      {model.notes && <p className="mb-6 rounded-xl border bg-card p-5 text-sm leading-relaxed">{model.notes}</p>}
+      {model.metadataSources && <p className="mb-6 flex flex-wrap gap-4 text-sm">{model.metadataSources.map((url, index) => <a key={url} href={url} target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-4">Metadata source {index + 1}</a>)}</p>}
       {/* Benchmark Rankings */}
       {hasRankings && (
         <Card>
@@ -226,6 +229,7 @@ export default async function ModelDetailPage({ params }: PageProps) {
           </CardContent>
         </Card>
       )}
+      <ResultSources modelId={model.id} />
     </div>
   );
 }

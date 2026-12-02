@@ -87,13 +87,6 @@ _CTRANSPATH_ALIASES = {
     "c-transpath": ModelAlias("ctranspath"),
 }
 
-_RESNET_ALIASES = {
-    "resnet50": ModelAlias("resnet50-imagenet"),
-    "resnet-50": ModelAlias("resnet50-imagenet"),
-    "resnet50-imagenet": ModelAlias("resnet50-imagenet"),
-    "imagenet-resnet50": ModelAlias("resnet50-imagenet"),
-}
-
 _CONCH_ALIASES = {
     "conch": ModelAlias("conch"),
     "mahmoodlab/conch": ModelAlias("conch"),
@@ -135,7 +128,6 @@ class ModelMapper:
         **_HIBOU_ALIASES,
         **_PHIKON_ALIASES,
         **_CTRANSPATH_ALIASES,
-        **_RESNET_ALIASES,
         **_CONCH_ALIASES,
     }
 

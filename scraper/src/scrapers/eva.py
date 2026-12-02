@@ -35,7 +35,6 @@ MODEL_NAME_MAPPING: dict[str, str] = {
     "phikon": "phikon",
     "phikon-v2": "phikon-v2",
     "ctranspath": "ctranspath",
-    "resnet50": "resnet50-imagenet",
     "conch": "conch",
 }
 

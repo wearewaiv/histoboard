@@ -18,6 +18,206 @@ interface NewsItem {
 
 const NEWS: NewsItem[] = [
   {
+    date: "2026-12-02",
+    entries: [
+      { text: "Applied pathology-only model scope across every benchmark, ranking and scaling plot. Removed ImageNet ResNet50 from HKUST PathBench, Sinai SSL, HEST and BC Survival (264 scores), and from the catalog. Pathology-trained ResNet encoders remain included." },
+      { text: "Audited all 13 benchmark sources. Results now follow official benchmark repositories; removed author-run additions and the separate study tables. BC Survival uses its original benchmark paper, and STAMP uses the benchmark authors’ published source data." },
+      { text: "Refreshed EVA, HEST, PathoROB, THUNDER and CRoMa from their official sources. Added HEST’s GenBio-PathFM row. PathoROB now officially includes Mettle 1.5 (mean robustness index 0.931); Mettle 1 remains limited to CRoMa. Removed RudolfV-2 EVA/HEST scores and all Mettle HEST scores." },
+      { text: "Corrected the HEST and PFM-DenseBench source links and added BC Survival’s paper Source button. Withheld Patho-Bench’s Atlas 2 model-paper results pending an official repository results release. Every benchmark page now shows its source check date and provenance." },
+      { text: "Benchmark tables now retain the source’s rounding or show up to four decimal places, including confidence intervals. THUNDER calibration is shown as decimal ECE (0.XXX)." },
+    ],
+  },
+  {
+  "date": "2026-12-01",
+  "entries": [
+    {
+      "text": "Added eight SPECTRA-adapted encoders, with released checkpoints distinguished from research variants and OpenMidnight 1.0 kept separate from 1.1:",
+      "links": [
+        {
+          "label": "Phikon-v2-SPECTRA",
+          "href": "/models/medarc_spectra_phikon_v2"
+        },
+        {
+          "label": "Midnight-12k-SPECTRA",
+          "href": "/models/medarc_spectra_midnight_12k"
+        },
+        {
+          "label": "Virchow2-SPECTRA",
+          "href": "/models/medarc_spectra_virchow2"
+        },
+        {
+          "label": "H-optimus-0-SPECTRA",
+          "href": "/models/medarc_spectra_h_optimus_0"
+        },
+        {
+          "label": "UNI2-h-SPECTRA",
+          "href": "/models/medarc_spectra_uni2_h"
+        },
+        {
+          "label": "Virchow-SPECTRA",
+          "href": "/models/medarc_spectra_virchow"
+        },
+        {
+          "label": "OpenMidnight 1.0-SPECTRA",
+          "href": "/models/medarc_spectra_openmidnight_1_0"
+        },
+        {
+          "label": "OpenMidnight 1.1-SPECTRA",
+          "href": "/models/medarc_spectra_openmidnight_1_1"
+        }
+      ]
+    },
+    {
+      "text": "Added Mettle 1 and Mettle 1.5 from Slideflow Labs, with separate checkpoint evidence and CRoMa results:",
+      "links": [
+        {
+          "label": "Mettle 1",
+          "href": "/models/slideflow_mettle_1"
+        },
+        {
+          "label": "Mettle 1.5",
+          "href": "/models/slideflow_mettle_1_5"
+        }
+      ]
+    },
+    {
+      "text": "Added the OMNI family. Current nine-teacher releases are distinguished from the paper’s ten-teacher models; OMNI-L is identified as a research checkpoint. Scores await official benchmark coverage:",
+      "links": [
+        {
+          "label": "OMNI-T",
+          "href": "/models/prism_omni_tiny"
+        },
+        {
+          "label": "OMNI-S",
+          "href": "/models/prism_omni_small"
+        },
+        {
+          "label": "OMNI-B",
+          "href": "/models/prism_omni_base"
+        },
+        {
+          "label": "OMNI-L",
+          "href": "/models/prism_omni_large"
+        }
+      ]
+    },
+    {
+      "text": "Added Nemo-Open as a specialized, fine-tuned UNI2-h foundation encoder, excluding detector heads. No matched benchmark scores are inferred:",
+      "links": [
+        {
+          "label": "Nemo-Open",
+          "href": "/models/octopath_nemo_open"
+        }
+      ]
+    },
+    {
+      "text": "Expanded the tile-encoder catalog with OpenMidnight 1.1, Path Foundation, BEPH, PathoDuet HE and IHC, PathDino, StainNet-Base and GigaPath-Flash’s tile encoder:",
+      "links": [
+        {
+          "label": "OpenMidnight 1.1",
+          "href": "/models/medarc_openmidnight_1_1"
+        },
+        {
+          "label": "Path Foundation",
+          "href": "/models/google_path_foundation"
+        },
+        {
+          "label": "BEPH",
+          "href": "/models/zhang_beph"
+        },
+        {
+          "label": "PathoDuet-HE",
+          "href": "/models/openmedlab_pathoduet_he"
+        },
+        {
+          "label": "PathoDuet-IHC",
+          "href": "/models/openmedlab_pathoduet_ihc"
+        },
+        {
+          "label": "PathDino",
+          "href": "/models/kimia_pathdino"
+        },
+        {
+          "label": "StainNet-Base",
+          "href": "/models/hust_stainnet_base"
+        },
+        {
+          "label": "GigaPath-Flash (tile encoder)",
+          "href": "/models/microsoft_gigapath_flash_tile"
+        }
+      ]
+    },
+    {
+      "text": "Updated the RudolfV-2 family’s metadata and retained its official PathoROB and CRoMa coverage:",
+      "links": [
+        {
+          "label": "RudolfV-2",
+          "href": "/models/aignostics_rudolfv_2"
+        },
+        {
+          "label": "RudolfV-2-B",
+          "href": "/models/aignostics_rudolfv_2_b"
+        },
+        {
+          "label": "RudolfV-2-S",
+          "href": "/models/aignostics_rudolfv_2_s"
+        }
+      ]
+    },
+    {
+      "text": "Refreshed official benchmark results with source annotations. Model-paper evaluations do not supply additional rows. Partial panels and benchmark-informed selection are identified explicitly:",
+      "links": [
+        {
+          "label": "THUNDER",
+          "href": "/benchmarks/thunder"
+        },
+        {
+          "label": "CRoMa",
+          "href": "/benchmarks/croma"
+        },
+        {
+          "label": "HEST",
+          "href": "/benchmarks/hest"
+        },
+        {
+          "label": "EVA",
+          "href": "/benchmarks/eva"
+        },
+        {
+          "label": "PathoROB",
+          "href": "/benchmarks/pathorob"
+        },
+        {
+          "label": "Plismbench",
+          "href": "/benchmarks/plism"
+        },
+        {
+          "label": "Patho-Bench",
+          "href": "/benchmarks/pathobench"
+        }
+      ]
+    },
+    {
+      "text": "Introduced a refreshed Waiv-palette design, responsive navigation and rebuilt scaling plots. Model names are connected to their points without overlapping labels; both plots show a linear fit and R² by default, with search, model selection, log-size controls and CSV export. Calculations now respect metric direction, complete benchmark coverage and equal benchmark weighting:",
+      "links": [
+        {
+          "label": "Explore the leaderboard",
+          "href": "/leaderboard"
+        }
+      ]
+    },
+    {
+      "text": "Added a link on the Models page to a broader overview of pathology foundation models:",
+      "links": [
+        {
+          "label": "Pathology Foundation Models catalog",
+          "href": "https://pathologyfms.github.io/"
+        }
+      ]
+    }
+  ]
+},
+  {
     date: "2026-10-15",
     entries: [
       {
@@ -55,7 +255,7 @@ const NEWS: NewsItem[] = [
     date: "2026-05-05",
     entries: [
       {
-        text: "Added the BC Survival Benchmark (Gustafsson et al., 2026, arXiv:2604.24679), evaluating 13 pathology foundation models on breast cancer survival prediction (RFS & PFS) across 3 independent Swedish cohorts (N=5,434 patients). Results were provided by the first author. C-index values with 95% bootstrap confidence intervals are shown. Check the benchmark on",
+        text: "Added the BC Survival Benchmark (Gustafsson et al., 2026, arXiv:2604.24679), evaluating 13 pathology foundation models on breast cancer survival prediction (RFS & PFS) across 3 independent Swedish cohorts (N=5,434 patients). Results were extracted from Table 1 of the benchmark paper. C-index values with 95% bootstrap confidence intervals are shown. Check the benchmark on",
         links: [
           { label: "BC Survival", href: "/benchmarks/bc_survival_gustafsson" },
         ],

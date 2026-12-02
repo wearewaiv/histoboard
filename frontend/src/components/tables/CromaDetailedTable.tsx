@@ -128,9 +128,9 @@ const LOWER_IS_BETTER: Set<CromaMetric> = new Set(["f0", "confBacc"]);
 /** Metrics that carry no ordering, so cells stay uncoloured. */
 const UNORDERED: Set<CromaMetric> = new Set(["delta"]);
 
-/** Decimals per metric — the margins need more precision than the indices. */
-function metricDecimals(metric: CromaMetric): number {
-  return metric === "delta" ? 4 : 3;
+/** Repository CSVs retain more precision; display metrics to four decimals. */
+function metricDecimals(): number {
+  return 4;
 }
 
 /**
@@ -246,7 +246,7 @@ export function CromaDetailedTable({
   const taskOptions = buildTaskNameOptions(availableTaskNames);
   const lowerIsBetter = LOWER_IS_BETTER.has(selectedMetric);
   const unordered = UNORDERED.has(selectedMetric);
-  const decimals = metricDecimals(selectedMetric);
+  const decimals = metricDecimals();
 
   return (
     <div>
@@ -387,6 +387,9 @@ export function CromaDetailedTable({
                           ★
                         </span>
                       )}
+                      {panel?.benchmarkSelected && (
+                        <span className="rounded border border-amber-300 bg-amber-50 px-1.5 py-0.5 text-xs text-amber-900" title="The source flags benchmark-informed model development or checkpoint selection; this is not an untouched holdout.">Benchmark selected</span>
+                      )}
                       {panel?.tcgaExposed && (
                         <span
                           className={EXPOSURE_BADGE_CLASSES}
@@ -450,7 +453,7 @@ export function CromaDetailedTable({
                             {selectedMetric === "croma" &&
                               result?.ltm10 !== undefined && (
                                 <span className="text-[9px] text-muted-foreground opacity-80">
-                                  tail {formatNumber(result.ltm10, 3)}
+                                  tail {formatNumber(result.ltm10, 4)}
                                 </span>
                               )}
                           </div>
