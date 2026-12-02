@@ -18,6 +18,15 @@ interface NewsItem {
 
 const NEWS: NewsItem[] = [
   {
+    date: "2026-12-02",
+    entries: [
+      { text: "Audited all 13 benchmark sources. Results now follow official benchmark repositories; removed author-run additions and the separate study tables. BC Survival uses its original benchmark paper, and STAMP uses the benchmark authors’ published source data." },
+      { text: "Refreshed EVA, HEST, PathoROB, THUNDER and CRoMa from their official sources. Added HEST’s GenBio-PathFM row. PathoROB now officially includes Mettle 1.5 (mean robustness index 0.931); Mettle 1 remains limited to CRoMa. Removed RudolfV-2 EVA/HEST scores and all Mettle HEST scores." },
+      { text: "Corrected the HEST and PFM-DenseBench source links and added BC Survival’s paper Source button. Withheld Patho-Bench’s Atlas 2 model-paper results pending an official repository results release. Every benchmark page now shows its source check date and provenance." },
+      { text: "Benchmark tables now retain the source’s rounding or show up to four decimal places, including confidence intervals. THUNDER calibration is shown as decimal ECE (0.XXX)." },
+    ],
+  },
+  {
   "date": "2026-12-01",
   "entries": [
     {
@@ -71,7 +80,7 @@ const NEWS: NewsItem[] = [
       ]
     },
     {
-      "text": "Added the OMNI family. Current nine-teacher releases and ten-teacher paper results are shown separately; OMNI-L is identified as a research checkpoint:",
+      "text": "Added the OMNI family. Current nine-teacher releases are distinguished from the paper’s ten-teacher models; OMNI-L is identified as a research checkpoint. Scores await official benchmark coverage:",
       "links": [
         {
           "label": "OMNI-T",
@@ -138,7 +147,7 @@ const NEWS: NewsItem[] = [
       ]
     },
     {
-      "text": "Updated the RudolfV-2 family with HEST results and compatible EVA task scores. Balanced accuracy is kept separate from AUROC and QWK:",
+      "text": "Updated the RudolfV-2 family’s metadata and retained its official PathoROB and CRoMa coverage:",
       "links": [
         {
           "label": "RudolfV-2",
@@ -155,7 +164,7 @@ const NEWS: NewsItem[] = [
       ]
     },
     {
-      "text": "Refreshed official THUNDER and CRoMa results, added matched HEST, EVA and PathoROB evidence, and introduced 12 source-linked study tables, including all 38 SPECTRA CPTAC task means. Alternative metrics, benchmark subsets and research checkpoints remain outside main rankings. Partial panels and benchmark-informed selection are identified explicitly:",
+      "text": "Refreshed official benchmark results with source annotations. Model-paper evaluations do not supply additional rows. Partial panels and benchmark-informed selection are identified explicitly:",
       "links": [
         {
           "label": "THUNDER",
@@ -245,7 +254,7 @@ const NEWS: NewsItem[] = [
     date: "2026-05-05",
     entries: [
       {
-        text: "Added the BC Survival Benchmark (Gustafsson et al., 2026, arXiv:2604.24679), evaluating 13 pathology foundation models on breast cancer survival prediction (RFS & PFS) across 3 independent Swedish cohorts (N=5,434 patients). Results were provided by the first author. C-index values with 95% bootstrap confidence intervals are shown. Check the benchmark on",
+        text: "Added the BC Survival Benchmark (Gustafsson et al., 2026, arXiv:2604.24679), evaluating 13 pathology foundation models on breast cancer survival prediction (RFS & PFS) across 3 independent Swedish cohorts (N=5,434 patients). Results were extracted from Table 1 of the benchmark paper. C-index values with 95% bootstrap confidence intervals are shown. Check the benchmark on",
         links: [
           { label: "BC Survival", href: "/benchmarks/bc_survival_gustafsson" },
         ],

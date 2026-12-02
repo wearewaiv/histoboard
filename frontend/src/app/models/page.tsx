@@ -21,7 +21,6 @@ import { getLicenseLabel, getPublicationTypeLabel } from "@/lib/modelFilters";
 
 import modelsData from "@/data/models.json";
 import rankingsData from "@/data/rankings.json";
-import evaluationsData from "@/data/evaluations.json";
 
 import type { Model } from "@/types";
 import { BENCHMARK_REFS, getMedal, computeBenchmarkRanks } from "@/lib/benchmarkConfig";
@@ -161,7 +160,6 @@ export default function ModelsPage() {
                 </dl>
 
                 {model.notes && <p className="mt-4 line-clamp-3 text-xs leading-relaxed text-muted-foreground">{model.notes}</p>}
-                {evaluationsData.some(group => group.rows.some(row => row.modelId === model.id)) && <p className="mt-3 text-xs font-medium text-primary">Published protocol-specific evaluations available</p>}
                 {!hasRankings && <p className="mt-3 text-xs text-muted-foreground">No matched main-leaderboard results</p>}
                 {/* Benchmark Rankings */}
                 {hasRankings && (

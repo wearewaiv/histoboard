@@ -35,7 +35,6 @@ export const BENCHMARK_REFS: BenchmarkRef[] = [
   { id: "pathbench", name: "HKUST PathBench" },
   { id: "stanford", name: "Stanford PathBench" },
   { id: "hest", name: "HEST" },
-  { id: "pathobench", name: "Patho-Bench" },
   { id: "sinai", name: "Sinai SSL" },
   { id: "stamp", name: "STAMP" },
   { id: "thunder", name: "THUNDER", scoreHigherIsBetter: false },

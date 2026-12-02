@@ -20,13 +20,13 @@ export const DEFAULT_SELECTED_ROBUSTNESS = new Set(["pathorob", "plism"]);
 
 /**
  * Available performance benchmarks (excluding robustness-focused ones).
+ * Patho-Bench is withheld until official repository results are available.
  */
 export const ALL_PERFORMANCE_BENCHMARKS: BenchmarkOption[] = [
   { id: "eva", label: "EVA" },
   { id: "pathbench", label: "HKUST PathBench" },
   { id: "stanford", label: "Stanford PathBench" },
   { id: "hest", label: "HEST" },
-  { id: "pathobench", label: "Patho-Bench" },
   { id: "pfm_densebench", label: "PFM-DenseBench" },
   { id: "sinai", label: "Sinai SSL" },
   { id: "stamp", label: "STAMP" },
@@ -43,7 +43,6 @@ export const ALL_BENCHMARKS: BenchmarkOption[] = [
   { id: "pathbench", label: "HKUST PathBench" },
   { id: "stanford", label: "Stanford PathBench" },
   { id: "hest", label: "HEST" },
-  { id: "pathobench", label: "Patho-Bench" },
   { id: "sinai", label: "Sinai SSL" },
   { id: "stamp", label: "STAMP" },
   { id: "thunder", label: "THUNDER" },

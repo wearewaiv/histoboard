@@ -27,31 +27,33 @@ import { buildOrganOptions, buildTaskNameOptions } from "@/lib/tableUtils";
 import { useSimpleTaskFiltering } from "@/hooks";
 import { useDetailedTableData } from "@/hooks/useDetailedTableData";
 
-// Footnotes for results sourced from external publications rather than
-// the PathoROB authors' own benchmarking study.
+// Preserve provenance footnotes for external results accepted into the
+// official PathoROB leaderboard; scores are imported from that repository.
 const FOOTNOTES: { text: string; url: string }[] = [
+  { text: "Mettle 1.5 results listed in the official PathoROB repository", url: "https://github.com/bifold-pathomics/PathoROB#leaderboard-robustness-index" },
   {
-    text: "Results taken from Atlas 2 preprint",
+    text: "Official repository row; original evaluation in Atlas 2 preprint",
     url: "https://arxiv.org/pdf/2601.05148",
   },
   {
-    text: "Results taken from RudolfV 2 preprint",
+    text: "Official repository row; original evaluation in RudolfV 2 preprint",
     url: "https://cdn.prod.website-files.com/67adb01f31489469b513304a/6a74e2f9f1d4aef06489a3f1_RudolfV_2_260806.pdf",
   },
   {
-    text: "Results taken from GenBio-PathFM preprint",
+    text: "Official repository row; original evaluation in GenBio-PathFM preprint",
     url: "https://www.biorxiv.org/content/10.64898/2026.03.17.712534v1.full.pdf",
   },
 ];
 
 // Map model ID → 1-based footnote index (into FOOTNOTES array above)
 const MODEL_FOOTNOTE: Record<string, number> = {
-  aignostics_atlas_2: 1,
-  aignostics_rudolfv_2: 2,
-  aignostics_rudolfv_2_b: 2,
-  aignostics_rudolfv_2_s: 2,
-  bioptimus_h_optimus_1: 3,
-  genbio_ai_genbio_pathfm: 3,
+  slideflow_mettle_1_5: 1,
+  aignostics_atlas_2: 2,
+  aignostics_rudolfv_2: 3,
+  aignostics_rudolfv_2_b: 3,
+  aignostics_rudolfv_2_s: 3,
+  bioptimus_h_optimus_1: 4,
+  genbio_ai_genbio_pathfm: 4,
 };
 
 interface PathoROBDetailedTableProps {

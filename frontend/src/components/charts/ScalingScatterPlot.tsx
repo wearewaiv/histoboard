@@ -132,7 +132,7 @@ export function ScalingScatterPlot({ points, sizeAxis = false }: { points: Point
     </div>
     <details className="rounded-lg bg-muted/60 p-4 text-xs leading-relaxed text-muted-foreground">
       <summary className="cursor-pointer font-medium">How these scores are calculated</summary>
-      <p className="mt-2">Only models with every registered task in every selected benchmark, or its official aggregate, and a known parameter count are shown. THUNDER uses its official rank sum; PFM-DenseBench and CRoMa use their official rank aggregates (lower is better). Other benchmarks use the mean of their task scores. Each benchmark is min–max normalized over its complete-coverage field, oriented so higher is better, then weighted equally. A constant benchmark maps to 0.5. Filtering displayed models does not change this reference field. Author evaluations with different protocols stay outside these plots. Scores are relative to the available field, not measures of clinical utility.</p>
+      <p className="mt-2">Only models with every registered task in every selected benchmark, or its official aggregate, and a known parameter count are shown. THUNDER uses its official rank sum; PFM-DenseBench and CRoMa use their official rank aggregates (lower is better). Other benchmarks use the mean of their task scores. Each benchmark is min–max normalized over its complete-coverage field, oriented so higher is better, then weighted equally. A constant benchmark maps to 0.5. Filtering displayed models does not change this reference field. Only results from official benchmark sources enter these plots. Scores are relative to the available field, not measures of clinical utility.</p>
     </details>
   </div>;
 }

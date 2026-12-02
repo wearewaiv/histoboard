@@ -489,34 +489,44 @@ CRoMa has its own live importer: `python3 scraper/update_croma_data.py`.
 Partial panels stay in the detailed task tables but are marked `complete: false`
 in regenerated rankings and excluded from full-benchmark ranking badges.
 
-Primary results belong in `results.json` only when the metric and task protocol
-match. Store author-run subsets, alternative metrics and research checkpoint
-variants in `evaluations.json`, through the manifest's `evaluations` section.
-These appear on both model and benchmark pages but never enter cross-benchmark
-ranks or scaling calculations. Preserve the reported uncertainty definition
-(e.g. SD versus two SD); do not label it a confidence interval. Model cards with
-no matched results can still have catalog entries with explicit notes.
+Benchmark result rows must come from the benchmark maintainers’ official
+repository, including its exact model versions and task protocols. Model papers,
+model cards and author-run evaluations cannot add rows, even if they use the same
+benchmark. The retired `evaluations.json` store and UI have been removed.
 
-Key distinctions in this refresh:
+The refresh manifest includes SHA-256-checked official snapshots for EVA, HEST,
+PathoROB and THUNDER. `update_model_refresh.py` replaces whole panels and rankings,
+so rows absent upstream are removed. It rejects arbitrary supplied scores and
+non-allowlisted sources. CRoMa and PFM-DenseBench have dedicated repository
+importers. See `scraper/data/source_audit_2026_12_02.json` for the all-benchmark
+audit, source fingerprints, counts and limitations.
 
-- SPECTRA's OpenMidnight 1.0 and 1.1 are separate checkpoints. Author evaluations
-  and the official THUNDER leaderboard are separate sources. PathoROB informed
-  checkpoint selection; fp32 author runs are not directly equated to mixed-precision
-  published baselines. All 38 CPTAC task means are retained as a separate protocol.
-- OMNI's public nine-teacher Tiny/Small/Base checkpoints differ from the paper's
-  ten-teacher models. The 13-dataset THUNDER subset does not supply a rank for the
-  official 16-dataset panel. OMNI-L is identified as a paper model without an
-  asserted available weight download.
-- RudolfV-2's EVA balanced accuracy cannot replace AUROC or QWK. Only matched
-  metrics are imported into the primary table; other scores remain separate.
-- Mettle 1 and 1.5 are separate releases. The 1.5 paper supplies an aggregate
-  PathoROB score, but no numerical per-task HEST/EVA scores. CRoMa selection flags
-  are preserved and displayed.
+Two explicitly labeled original-benchmark-publication sources are retained:
+BC Survival Table 1 (paper provenance confirmed by the owner) and STAMP’s
+published Source Data for Figure 2. These exceptions do not admit model papers.
+Patho-Bench currently has no verified official repository results table; its
+Atlas 2 model-paper scores and ranks have been removed. Keep that panel empty
+until an official source can be verified.
+
+Key model distinctions:
+
+- OpenMidnight 1.0 and 1.1 remain separate checkpoints. Only the THUNDER models
+  actually listed in the official 16-dataset panel receive those scores.
+- OMNI’s released nine-teacher checkpoints differ from the paper variants.
+  Neither the paper nor model cards supply benchmark table rows.
+- RudolfV-2 appears in the official PathoROB and CRoMa repositories, but is absent
+  from the current official EVA and HEST panels.
+- Mettle 1 and 1.5 are separate releases. Both appear in CRoMa; only Mettle 1.5
+  appears in PathoROB (official mean 0.931). Neither appears in HEST or EVA.
 - Nemo-Open is the specialized, fine-tuned UNI2-h encoder extracted from its
-  RF-DETR checkpoint, excluding detector heads. No matched benchmark scores
-  were found; no scores from private local implementations were copied.
-- New additions are tile encoders. GigaPath-Flash's separate slide encoder is
-  excluded. Existing slide-model entries are preserved.
+  RF-DETR checkpoint, excluding detector heads. No benchmark scores are inferred.
+- New additions are tile encoders. Existing slide-model entries are preserved.
+
+Display metrics to at most four decimal places when sources expose more precision;
+retain shorter published rounding (e.g. EVA, Sinai and BC Survival: three decimals).
+Confidence intervals follow the same precision as scores. HEST uses four decimals.
+THUNDER ECE uses decimal units (`0.XXX`), never a percentage. Rank precision follows
+the upstream display where applicable (e.g. PFM-DenseBench: two decimals).
 
 Run `python3 -m unittest discover -s scraper/tests -v` from the repository root
 and `npm test` from `frontend` before building. CI runs both checks.
@@ -537,8 +547,7 @@ its official aggregate, and a known parameter count. THUNDER, CRoMa and
 PFM-DenseBench use their official lower-is-better rank aggregates. Each benchmark
 is independently min–max normalized over its complete-coverage field, oriented
 higher-is-better, then equally weighted. Constant benchmarks map to 0.5. Model
-visibility filters do not alter the normalization field. Protocol-specific
-reported evaluations never enter the plots.
+visibility filters do not alter the normalization field. Only verified benchmark results enter the plots.
 
 For local review, run `npm run dev -- --hostname 127.0.0.1 --port 3000` in
 `frontend` and open `http://127.0.0.1:3000`. The home, model and leaderboard pages

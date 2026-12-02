@@ -21,7 +21,6 @@ import rankingsData from "@/data/rankings.json";
 import type { Model } from "@/types";
 import { BENCHMARK_REFS, getMedal, computeBenchmarkRanks } from "@/lib/benchmarkConfig";
 import { ResultSources } from "@/components/tables/ResultSources";
-import { ReportedEvaluations } from "@/components/tables/ReportedEvaluations";
 
 const models = modelsData as Model[];
 const rankings = rankingsData as Record<string, Record<string, { avgRank: number; taskCount: number }>>;
@@ -231,7 +230,6 @@ export default async function ModelDetailPage({ params }: PageProps) {
         </Card>
       )}
       <ResultSources modelId={model.id} />
-      <ReportedEvaluations modelId={model.id} />
     </div>
   );
 }

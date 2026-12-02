@@ -439,7 +439,7 @@ export function StanfordDetailedTable({
                   </td>
                   <td className="px-2 py-2 text-center tabular-nums bg-muted/30 font-semibold">
                     {modelAvgValues.get(model.id) !== undefined
-                      ? formatNumber(modelAvgValues.get(model.id)!, 3)
+                      ? formatNumber(modelAvgValues.get(model.id)!, 4)
                       : "-"}
                   </td>
                   {filteredTasks.map((task) => {
@@ -485,12 +485,12 @@ export function StanfordDetailedTable({
                         {value !== undefined ? (
                           <div>
                             <span className="font-medium">
-                              {formatNumber(value, 3)}
+                              {formatNumber(value, 4)}
                             </span>
                             {lower !== undefined && upper !== undefined && (
                               <div className="text-[10px] text-muted-foreground">
-                                [{formatNumber(lower, 2)}-
-                                {formatNumber(upper, 2)}]
+                                [{formatNumber(lower, 4)}-
+                                {formatNumber(upper, 4)}]
                               </div>
                             )}
                           </div>

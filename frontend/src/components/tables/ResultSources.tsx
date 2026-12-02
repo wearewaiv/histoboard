@@ -2,7 +2,7 @@ import resultsData from "@/data/results.json";
 import models from "@/data/models.json";
 import type { Result } from "@/types";
 
-/** Row-level citations for curated primary-table additions. */
+/** Row-level citations for official repository imports. */
 export function ResultSources({ benchmarkId, modelId }: { benchmarkId?: string; modelId?: string }) {
   const groups = new Map<string, { url: string; protocol: string; models: Set<string>; date: string }>();
   for (const result of resultsData as Result[]) {
@@ -13,8 +13,8 @@ export function ResultSources({ benchmarkId, modelId }: { benchmarkId?: string; 
   }
   if (!groups.size) return null;
   return <details className="mt-6 rounded-xl border bg-card p-5 text-sm">
-    <summary className="cursor-pointer font-semibold">Sources & protocols for curated leaderboard results</summary>
-    <p className="mt-3 text-xs text-muted-foreground">Matched partial results remain in task tables; incomplete panels do not receive a full-benchmark rank.</p>
+    <summary className="cursor-pointer font-semibold">Official benchmark sources</summary>
+    <p className="mt-3 text-xs text-muted-foreground">These rows come from the official benchmark repositories. Model papers and cards do not supply additional benchmark rows.</p>
     <ul className="mt-4 space-y-4">
       {[...groups.entries()].map(([key, group]) => <li key={key}>
         <p>{group.protocol}</p>

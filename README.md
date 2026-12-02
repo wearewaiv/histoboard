@@ -31,7 +31,7 @@
 
 ## What is Histoboard?
 
-Histoboard provides a **unified view** of pathology foundation model performance across multiple benchmarks. It enables researchers and practitioners to make informed decisions when selecting models for computational pathology applications. Data sources are taken directly from the official benchmarks or papers.
+Histoboard provides a **unified view** of pathology foundation model performance across multiple benchmarks. It enables researchers and practitioners to make informed decisions when selecting models for computational pathology applications. Results come from the official benchmark repositories. BC Survival and STAMP are explicitly labeled exceptions using their original benchmark publication’s results or source data. Model papers and model cards never add benchmark rows.
 
 | Metric | Count |
 |--------|-------|

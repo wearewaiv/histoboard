@@ -785,7 +785,7 @@
     "paperUrl": "https://cdn.prod.website-files.com/67adb01f31489469b513304a/6a74e2f9f1d4aef06489a3f1_RudolfV_2_260806.pdf",
     "blogUrl": "https://www.aignostics.com/blog/rudolfv-2-a-state-of-the-art-open-weight-pathology-foundation-model",
     "weightsUrl": "https://huggingface.co/Aignostics/RudolfV-2",
-    "notes": "Gated academic research weights, CC BY-NC-ND 4.0 plus supplementary restrictions. HEST uses CLS+mean features (Table 1). EVA results use balanced accuracy for classification, including tasks stored as AUROC or kappa elsewhere; those are displayed separately."
+    "notes": "Gated academic research weights, CC BY-NC-ND 4.0 plus supplementary restrictions. Benchmark results are included only where listed by the official benchmark repositories."
   },
   {
     "id": "aignostics_rudolfv_2_b",
@@ -802,7 +802,7 @@
     "paperUrl": "https://cdn.prod.website-files.com/67adb01f31489469b513304a/6a74e2f9f1d4aef06489a3f1_RudolfV_2_260806.pdf",
     "blogUrl": "https://www.aignostics.com/blog/rudolfv-2-a-state-of-the-art-open-weight-pathology-foundation-model",
     "weightsUrl": "https://huggingface.co/Aignostics/RudolfV-2-B",
-    "notes": "Gated academic research weights, CC BY-NC-ND 4.0 plus supplementary restrictions. HEST uses CLS+mean features (Table 1). EVA results use balanced accuracy for classification, including tasks stored as AUROC or kappa elsewhere; those are displayed separately."
+    "notes": "Gated academic research weights, CC BY-NC-ND 4.0 plus supplementary restrictions. Benchmark results are included only where listed by the official benchmark repositories."
   },
   {
     "id": "aignostics_rudolfv_2_s",
@@ -819,7 +819,7 @@
     "paperUrl": "https://cdn.prod.website-files.com/67adb01f31489469b513304a/6a74e2f9f1d4aef06489a3f1_RudolfV_2_260806.pdf",
     "blogUrl": "https://www.aignostics.com/blog/rudolfv-2-a-state-of-the-art-open-weight-pathology-foundation-model",
     "weightsUrl": "https://huggingface.co/Aignostics/RudolfV-2-S",
-    "notes": "Gated academic research weights, CC BY-NC-ND 4.0 plus supplementary restrictions. HEST uses CLS+mean features (Table 1). EVA results use balanced accuracy for classification, including tasks stored as AUROC or kappa elsewhere; those are displayed separately."
+    "notes": "Gated academic research weights, CC BY-NC-ND 4.0 plus supplementary restrictions. Benchmark results are included only where listed by the official benchmark repositories."
   },
   {
     "id": "radboud_prost40m",
@@ -1057,7 +1057,7 @@
       "https://huggingface.co/slideflow-labs/mettle-1.5"
     ],
     "paperUrl": "https://arxiv.org/abs/2611.31536v1",
-    "notes": "Separate checkpoint from Mettle 1. The paper reports a PathoROB mean RI of 0.934 using CLS features, and qualitative HEST/EVA comparisons without per-task scores. PathoROB informed development/checkpoint selection; the CRoMa source flags benchmark selection. CC BY-NC-ND 4.0."
+    "notes": "Separate checkpoint from Mettle 1. Benchmark results come from the official CRoMa and PathoROB repositories. PathoROB informed development/checkpoint selection; CRoMa flags benchmark selection. CC BY-NC-ND 4.0."
   },
   {
     "id": "prism_omni_tiny",
@@ -1077,7 +1077,7 @@
       "https://huggingface.co/collections/sofieneb/omni-models"
     ],
     "weightsUrl": "https://huggingface.co/sofieneb/omni-tiny",
-    "notes": "The current public release uses nine teachers, different from the ten-teacher research checkpoint in the paper. Released-checkpoint scores and paper scores are explicitly separated. CC BY-NC 4.0."
+    "notes": "The current public release uses nine teachers, different from the ten-teacher research checkpoint in the paper. Benchmark results are included only when listed by the official benchmark repositories. CC BY-NC 4.0."
   },
   {
     "id": "prism_omni_small",
@@ -1097,7 +1097,7 @@
       "https://huggingface.co/collections/sofieneb/omni-models"
     ],
     "weightsUrl": "https://huggingface.co/sofieneb/omni-small",
-    "notes": "The current public release uses nine teachers, different from the ten-teacher research checkpoint in the paper. Released-checkpoint scores and paper scores are explicitly separated. CC BY-NC 4.0."
+    "notes": "The current public release uses nine teachers, different from the ten-teacher research checkpoint in the paper. Benchmark results are included only when listed by the official benchmark repositories. CC BY-NC 4.0."
   },
   {
     "id": "prism_omni_base",
@@ -1117,7 +1117,7 @@
       "https://huggingface.co/collections/sofieneb/omni-models"
     ],
     "weightsUrl": "https://huggingface.co/sofieneb/omni-base",
-    "notes": "The current public release uses nine teachers, different from the ten-teacher research checkpoint in the paper. Released-checkpoint scores and paper scores are explicitly separated. CC BY-NC 4.0."
+    "notes": "The current public release uses nine teachers, different from the ten-teacher research checkpoint in the paper. Benchmark results are included only when listed by the official benchmark repositories. CC BY-NC 4.0."
   },
   {
     "id": "prism_omni_large",

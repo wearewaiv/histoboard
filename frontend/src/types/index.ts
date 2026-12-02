@@ -222,6 +222,12 @@ export interface Benchmark {
   datasetUrl?: string;
   /** URL to the source data (CSV, JSON, etc.) used for results */
   resultsUrl?: string;
+  /** Date results and model coverage were compared with the source. */
+  sourceCheckedAt?: string;
+  sourceKind?: "repository" | "benchmark-publication";
+  /** Provenance, coverage and any limitations of the latest source audit. */
+  sourceNote?: string;
+  resultsAvailable?: boolean;
 }
 
 /**
