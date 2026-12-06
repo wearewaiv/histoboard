@@ -63237,6 +63237,441 @@
     "ciUpper": 0.653
   },
   {
+    "modelId": "medarc_spectra_midnight_12k",
+    "taskId": "thunder_knn",
+    "value": 0.8190000000000001,
+    "source": "thunder",
+    "sourceUrl": "https://raw.githubusercontent.com/MICS-Lab/thunder/main/docs/leaderboards.md",
+    "retrievedAt": "2026-12-02",
+    "protocol": "Official repository 16-dataset panel, six task families; percentage scores divided by 100. Rank sum retains the complete upstream field including natural-image controls."
+  },
+  {
+    "modelId": "medarc_spectra_midnight_12k",
+    "taskId": "thunder_linear_prob",
+    "value": 0.857,
+    "source": "thunder",
+    "sourceUrl": "https://raw.githubusercontent.com/MICS-Lab/thunder/main/docs/leaderboards.md",
+    "retrievedAt": "2026-12-02",
+    "protocol": "Official repository 16-dataset panel, six task families; percentage scores divided by 100. Rank sum retains the complete upstream field including natural-image controls."
+  },
+  {
+    "modelId": "medarc_spectra_midnight_12k",
+    "taskId": "thunder_few_shot",
+    "value": 0.77,
+    "source": "thunder",
+    "sourceUrl": "https://raw.githubusercontent.com/MICS-Lab/thunder/main/docs/leaderboards.md",
+    "retrievedAt": "2026-12-02",
+    "protocol": "Official repository 16-dataset panel, six task families; percentage scores divided by 100. Rank sum retains the complete upstream field including natural-image controls."
+  },
+  {
+    "modelId": "medarc_spectra_midnight_12k",
+    "taskId": "thunder_segmentation",
+    "value": 0.6829999999999999,
+    "source": "thunder",
+    "sourceUrl": "https://raw.githubusercontent.com/MICS-Lab/thunder/main/docs/leaderboards.md",
+    "retrievedAt": "2026-12-02",
+    "protocol": "Official repository 16-dataset panel, six task families; percentage scores divided by 100. Rank sum retains the complete upstream field including natural-image controls."
+  },
+  {
+    "modelId": "medarc_spectra_midnight_12k",
+    "taskId": "thunder_calibration",
+    "value": 0.04,
+    "source": "thunder",
+    "sourceUrl": "https://raw.githubusercontent.com/MICS-Lab/thunder/main/docs/leaderboards.md",
+    "retrievedAt": "2026-12-02",
+    "protocol": "Official repository 16-dataset panel, six task families; percentage scores divided by 100. Rank sum retains the complete upstream field including natural-image controls."
+  },
+  {
+    "modelId": "medarc_spectra_midnight_12k",
+    "taskId": "thunder_adversarial",
+    "value": 0.307,
+    "source": "thunder",
+    "sourceUrl": "https://raw.githubusercontent.com/MICS-Lab/thunder/main/docs/leaderboards.md",
+    "retrievedAt": "2026-12-02",
+    "protocol": "Official repository 16-dataset panel, six task families; percentage scores divided by 100. Rank sum retains the complete upstream field including natural-image controls."
+  },
+  {
+    "modelId": "medarc_spectra_midnight_12k",
+    "taskId": "thunder_ranksum",
+    "value": 31.0,
+    "source": "thunder",
+    "sourceUrl": "https://raw.githubusercontent.com/MICS-Lab/thunder/main/docs/leaderboards.md",
+    "retrievedAt": "2026-12-02",
+    "protocol": "Official repository 16-dataset panel, six task families; percentage scores divided by 100. Rank sum retains the complete upstream field including natural-image controls."
+  },
+  {
+    "modelId": "medarc_spectra_virchow",
+    "taskId": "thunder_knn",
+    "value": 0.79,
+    "source": "thunder",
+    "sourceUrl": "https://raw.githubusercontent.com/MICS-Lab/thunder/main/docs/leaderboards.md",
+    "retrievedAt": "2026-12-02",
+    "protocol": "Official repository 16-dataset panel, six task families; percentage scores divided by 100. Rank sum retains the complete upstream field including natural-image controls."
+  },
+  {
+    "modelId": "medarc_spectra_virchow",
+    "taskId": "thunder_linear_prob",
+    "value": 0.8340000000000001,
+    "source": "thunder",
+    "sourceUrl": "https://raw.githubusercontent.com/MICS-Lab/thunder/main/docs/leaderboards.md",
+    "retrievedAt": "2026-12-02",
+    "protocol": "Official repository 16-dataset panel, six task families; percentage scores divided by 100. Rank sum retains the complete upstream field including natural-image controls."
+  },
+  {
+    "modelId": "medarc_spectra_virchow",
+    "taskId": "thunder_few_shot",
+    "value": 0.7390000000000001,
+    "source": "thunder",
+    "sourceUrl": "https://raw.githubusercontent.com/MICS-Lab/thunder/main/docs/leaderboards.md",
+    "retrievedAt": "2026-12-02",
+    "protocol": "Official repository 16-dataset panel, six task families; percentage scores divided by 100. Rank sum retains the complete upstream field including natural-image controls."
+  },
+  {
+    "modelId": "medarc_spectra_virchow",
+    "taskId": "thunder_segmentation",
+    "value": 0.6809999999999999,
+    "source": "thunder",
+    "sourceUrl": "https://raw.githubusercontent.com/MICS-Lab/thunder/main/docs/leaderboards.md",
+    "retrievedAt": "2026-12-02",
+    "protocol": "Official repository 16-dataset panel, six task families; percentage scores divided by 100. Rank sum retains the complete upstream field including natural-image controls."
+  },
+  {
+    "modelId": "medarc_spectra_virchow",
+    "taskId": "thunder_calibration",
+    "value": 0.038,
+    "source": "thunder",
+    "sourceUrl": "https://raw.githubusercontent.com/MICS-Lab/thunder/main/docs/leaderboards.md",
+    "retrievedAt": "2026-12-02",
+    "protocol": "Official repository 16-dataset panel, six task families; percentage scores divided by 100. Rank sum retains the complete upstream field including natural-image controls."
+  },
+  {
+    "modelId": "medarc_spectra_virchow",
+    "taskId": "thunder_adversarial",
+    "value": 0.309,
+    "source": "thunder",
+    "sourceUrl": "https://raw.githubusercontent.com/MICS-Lab/thunder/main/docs/leaderboards.md",
+    "retrievedAt": "2026-12-02",
+    "protocol": "Official repository 16-dataset panel, six task families; percentage scores divided by 100. Rank sum retains the complete upstream field including natural-image controls."
+  },
+  {
+    "modelId": "medarc_spectra_virchow",
+    "taskId": "thunder_ranksum",
+    "value": 60.0,
+    "source": "thunder",
+    "sourceUrl": "https://raw.githubusercontent.com/MICS-Lab/thunder/main/docs/leaderboards.md",
+    "retrievedAt": "2026-12-02",
+    "protocol": "Official repository 16-dataset panel, six task families; percentage scores divided by 100. Rank sum retains the complete upstream field including natural-image controls."
+  },
+  {
+    "modelId": "medarc_spectra_h_optimus_0",
+    "taskId": "thunder_knn",
+    "value": 0.813,
+    "source": "thunder",
+    "sourceUrl": "https://raw.githubusercontent.com/MICS-Lab/thunder/main/docs/leaderboards.md",
+    "retrievedAt": "2026-12-02",
+    "protocol": "Official repository 16-dataset panel, six task families; percentage scores divided by 100. Rank sum retains the complete upstream field including natural-image controls."
+  },
+  {
+    "modelId": "medarc_spectra_h_optimus_0",
+    "taskId": "thunder_linear_prob",
+    "value": 0.8440000000000001,
+    "source": "thunder",
+    "sourceUrl": "https://raw.githubusercontent.com/MICS-Lab/thunder/main/docs/leaderboards.md",
+    "retrievedAt": "2026-12-02",
+    "protocol": "Official repository 16-dataset panel, six task families; percentage scores divided by 100. Rank sum retains the complete upstream field including natural-image controls."
+  },
+  {
+    "modelId": "medarc_spectra_h_optimus_0",
+    "taskId": "thunder_few_shot",
+    "value": 0.769,
+    "source": "thunder",
+    "sourceUrl": "https://raw.githubusercontent.com/MICS-Lab/thunder/main/docs/leaderboards.md",
+    "retrievedAt": "2026-12-02",
+    "protocol": "Official repository 16-dataset panel, six task families; percentage scores divided by 100. Rank sum retains the complete upstream field including natural-image controls."
+  },
+  {
+    "modelId": "medarc_spectra_h_optimus_0",
+    "taskId": "thunder_segmentation",
+    "value": 0.6920000000000001,
+    "source": "thunder",
+    "sourceUrl": "https://raw.githubusercontent.com/MICS-Lab/thunder/main/docs/leaderboards.md",
+    "retrievedAt": "2026-12-02",
+    "protocol": "Official repository 16-dataset panel, six task families; percentage scores divided by 100. Rank sum retains the complete upstream field including natural-image controls."
+  },
+  {
+    "modelId": "medarc_spectra_h_optimus_0",
+    "taskId": "thunder_calibration",
+    "value": 0.037000000000000005,
+    "source": "thunder",
+    "sourceUrl": "https://raw.githubusercontent.com/MICS-Lab/thunder/main/docs/leaderboards.md",
+    "retrievedAt": "2026-12-02",
+    "protocol": "Official repository 16-dataset panel, six task families; percentage scores divided by 100. Rank sum retains the complete upstream field including natural-image controls."
+  },
+  {
+    "modelId": "medarc_spectra_h_optimus_0",
+    "taskId": "thunder_adversarial",
+    "value": 0.348,
+    "source": "thunder",
+    "sourceUrl": "https://raw.githubusercontent.com/MICS-Lab/thunder/main/docs/leaderboards.md",
+    "retrievedAt": "2026-12-02",
+    "protocol": "Official repository 16-dataset panel, six task families; percentage scores divided by 100. Rank sum retains the complete upstream field including natural-image controls."
+  },
+  {
+    "modelId": "medarc_spectra_h_optimus_0",
+    "taskId": "thunder_ranksum",
+    "value": 40.0,
+    "source": "thunder",
+    "sourceUrl": "https://raw.githubusercontent.com/MICS-Lab/thunder/main/docs/leaderboards.md",
+    "retrievedAt": "2026-12-02",
+    "protocol": "Official repository 16-dataset panel, six task families; percentage scores divided by 100. Rank sum retains the complete upstream field including natural-image controls."
+  },
+  {
+    "modelId": "medarc_openmidnight_1_1",
+    "taskId": "thunder_knn",
+    "value": 0.8140000000000001,
+    "source": "thunder",
+    "sourceUrl": "https://raw.githubusercontent.com/MICS-Lab/thunder/main/docs/leaderboards.md",
+    "retrievedAt": "2026-12-02",
+    "protocol": "Official repository 16-dataset panel, six task families; percentage scores divided by 100. Rank sum retains the complete upstream field including natural-image controls."
+  },
+  {
+    "modelId": "medarc_openmidnight_1_1",
+    "taskId": "thunder_linear_prob",
+    "value": 0.8540000000000001,
+    "source": "thunder",
+    "sourceUrl": "https://raw.githubusercontent.com/MICS-Lab/thunder/main/docs/leaderboards.md",
+    "retrievedAt": "2026-12-02",
+    "protocol": "Official repository 16-dataset panel, six task families; percentage scores divided by 100. Rank sum retains the complete upstream field including natural-image controls."
+  },
+  {
+    "modelId": "medarc_openmidnight_1_1",
+    "taskId": "thunder_few_shot",
+    "value": 0.738,
+    "source": "thunder",
+    "sourceUrl": "https://raw.githubusercontent.com/MICS-Lab/thunder/main/docs/leaderboards.md",
+    "retrievedAt": "2026-12-02",
+    "protocol": "Official repository 16-dataset panel, six task families; percentage scores divided by 100. Rank sum retains the complete upstream field including natural-image controls."
+  },
+  {
+    "modelId": "medarc_openmidnight_1_1",
+    "taskId": "thunder_segmentation",
+    "value": 0.69,
+    "source": "thunder",
+    "sourceUrl": "https://raw.githubusercontent.com/MICS-Lab/thunder/main/docs/leaderboards.md",
+    "retrievedAt": "2026-12-02",
+    "protocol": "Official repository 16-dataset panel, six task families; percentage scores divided by 100. Rank sum retains the complete upstream field including natural-image controls."
+  },
+  {
+    "modelId": "medarc_openmidnight_1_1",
+    "taskId": "thunder_calibration",
+    "value": 0.049,
+    "source": "thunder",
+    "sourceUrl": "https://raw.githubusercontent.com/MICS-Lab/thunder/main/docs/leaderboards.md",
+    "retrievedAt": "2026-12-02",
+    "protocol": "Official repository 16-dataset panel, six task families; percentage scores divided by 100. Rank sum retains the complete upstream field including natural-image controls."
+  },
+  {
+    "modelId": "medarc_openmidnight_1_1",
+    "taskId": "thunder_adversarial",
+    "value": 0.35100000000000003,
+    "source": "thunder",
+    "sourceUrl": "https://raw.githubusercontent.com/MICS-Lab/thunder/main/docs/leaderboards.md",
+    "retrievedAt": "2026-12-02",
+    "protocol": "Official repository 16-dataset panel, six task families; percentage scores divided by 100. Rank sum retains the complete upstream field including natural-image controls."
+  },
+  {
+    "modelId": "medarc_openmidnight_1_1",
+    "taskId": "thunder_ranksum",
+    "value": 55.0,
+    "source": "thunder",
+    "sourceUrl": "https://raw.githubusercontent.com/MICS-Lab/thunder/main/docs/leaderboards.md",
+    "retrievedAt": "2026-12-02",
+    "protocol": "Official repository 16-dataset panel, six task families; percentage scores divided by 100. Rank sum retains the complete upstream field including natural-image controls."
+  },
+  {
+    "modelId": "medarc_spectra_openmidnight_1_1",
+    "taskId": "thunder_knn",
+    "value": 0.815,
+    "source": "thunder",
+    "sourceUrl": "https://raw.githubusercontent.com/MICS-Lab/thunder/main/docs/leaderboards.md",
+    "retrievedAt": "2026-12-02",
+    "protocol": "Official repository 16-dataset panel, six task families; percentage scores divided by 100. Rank sum retains the complete upstream field including natural-image controls."
+  },
+  {
+    "modelId": "medarc_spectra_openmidnight_1_1",
+    "taskId": "thunder_linear_prob",
+    "value": 0.846,
+    "source": "thunder",
+    "sourceUrl": "https://raw.githubusercontent.com/MICS-Lab/thunder/main/docs/leaderboards.md",
+    "retrievedAt": "2026-12-02",
+    "protocol": "Official repository 16-dataset panel, six task families; percentage scores divided by 100. Rank sum retains the complete upstream field including natural-image controls."
+  },
+  {
+    "modelId": "medarc_spectra_openmidnight_1_1",
+    "taskId": "thunder_few_shot",
+    "value": 0.764,
+    "source": "thunder",
+    "sourceUrl": "https://raw.githubusercontent.com/MICS-Lab/thunder/main/docs/leaderboards.md",
+    "retrievedAt": "2026-12-02",
+    "protocol": "Official repository 16-dataset panel, six task families; percentage scores divided by 100. Rank sum retains the complete upstream field including natural-image controls."
+  },
+  {
+    "modelId": "medarc_spectra_openmidnight_1_1",
+    "taskId": "thunder_segmentation",
+    "value": 0.688,
+    "source": "thunder",
+    "sourceUrl": "https://raw.githubusercontent.com/MICS-Lab/thunder/main/docs/leaderboards.md",
+    "retrievedAt": "2026-12-02",
+    "protocol": "Official repository 16-dataset panel, six task families; percentage scores divided by 100. Rank sum retains the complete upstream field including natural-image controls."
+  },
+  {
+    "modelId": "medarc_spectra_openmidnight_1_1",
+    "taskId": "thunder_calibration",
+    "value": 0.052000000000000005,
+    "source": "thunder",
+    "sourceUrl": "https://raw.githubusercontent.com/MICS-Lab/thunder/main/docs/leaderboards.md",
+    "retrievedAt": "2026-12-02",
+    "protocol": "Official repository 16-dataset panel, six task families; percentage scores divided by 100. Rank sum retains the complete upstream field including natural-image controls."
+  },
+  {
+    "modelId": "medarc_spectra_openmidnight_1_1",
+    "taskId": "thunder_adversarial",
+    "value": 0.26,
+    "source": "thunder",
+    "sourceUrl": "https://raw.githubusercontent.com/MICS-Lab/thunder/main/docs/leaderboards.md",
+    "retrievedAt": "2026-12-02",
+    "protocol": "Official repository 16-dataset panel, six task families; percentage scores divided by 100. Rank sum retains the complete upstream field including natural-image controls."
+  },
+  {
+    "modelId": "medarc_spectra_openmidnight_1_1",
+    "taskId": "thunder_ranksum",
+    "value": 46.0,
+    "source": "thunder",
+    "sourceUrl": "https://raw.githubusercontent.com/MICS-Lab/thunder/main/docs/leaderboards.md",
+    "retrievedAt": "2026-12-02",
+    "protocol": "Official repository 16-dataset panel, six task families; percentage scores divided by 100. Rank sum retains the complete upstream field including natural-image controls."
+  },
+  {
+    "modelId": "genbio_ai_genbio_pathfm",
+    "taskId": "hest_idc",
+    "value": 0.5872,
+    "source": "hest",
+    "sourceUrl": "https://raw.githubusercontent.com/mahmoodlab/HEST/main/README.md",
+    "retrievedAt": "2026-12-02",
+    "protocol": "Official HEST repository leaderboard; PCA-256 ridge regression, nine tasks, Pearson correlation.",
+    "rank": 6
+  },
+  {
+    "modelId": "genbio_ai_genbio_pathfm",
+    "taskId": "hest_prad",
+    "value": 0.3913,
+    "source": "hest",
+    "sourceUrl": "https://raw.githubusercontent.com/mahmoodlab/HEST/main/README.md",
+    "retrievedAt": "2026-12-02",
+    "protocol": "Official HEST repository leaderboard; PCA-256 ridge regression, nine tasks, Pearson correlation.",
+    "rank": 1
+  },
+  {
+    "modelId": "genbio_ai_genbio_pathfm",
+    "taskId": "hest_paad",
+    "value": 0.4959,
+    "source": "hest",
+    "sourceUrl": "https://raw.githubusercontent.com/mahmoodlab/HEST/main/README.md",
+    "retrievedAt": "2026-12-02",
+    "protocol": "Official HEST repository leaderboard; PCA-256 ridge regression, nine tasks, Pearson correlation.",
+    "rank": 4
+  },
+  {
+    "modelId": "genbio_ai_genbio_pathfm",
+    "taskId": "hest_skcm",
+    "value": 0.6715,
+    "source": "hest",
+    "sourceUrl": "https://raw.githubusercontent.com/mahmoodlab/HEST/main/README.md",
+    "retrievedAt": "2026-12-02",
+    "protocol": "Official HEST repository leaderboard; PCA-256 ridge regression, nine tasks, Pearson correlation.",
+    "rank": 1
+  },
+  {
+    "modelId": "genbio_ai_genbio_pathfm",
+    "taskId": "hest_coad",
+    "value": 0.3284,
+    "source": "hest",
+    "sourceUrl": "https://raw.githubusercontent.com/mahmoodlab/HEST/main/README.md",
+    "retrievedAt": "2026-12-02",
+    "protocol": "Official HEST repository leaderboard; PCA-256 ridge regression, nine tasks, Pearson correlation.",
+    "rank": 1
+  },
+  {
+    "modelId": "genbio_ai_genbio_pathfm",
+    "taskId": "hest_read",
+    "value": 0.1785,
+    "source": "hest",
+    "sourceUrl": "https://raw.githubusercontent.com/mahmoodlab/HEST/main/README.md",
+    "retrievedAt": "2026-12-02",
+    "protocol": "Official HEST repository leaderboard; PCA-256 ridge regression, nine tasks, Pearson correlation.",
+    "rank": 11
+  },
+  {
+    "modelId": "genbio_ai_genbio_pathfm",
+    "taskId": "hest_ccrcc",
+    "value": 0.2615,
+    "source": "hest",
+    "sourceUrl": "https://raw.githubusercontent.com/mahmoodlab/HEST/main/README.md",
+    "retrievedAt": "2026-12-02",
+    "protocol": "Official HEST repository leaderboard; PCA-256 ridge regression, nine tasks, Pearson correlation.",
+    "rank": 7
+  },
+  {
+    "modelId": "genbio_ai_genbio_pathfm",
+    "taskId": "hest_luad",
+    "value": 0.5787,
+    "source": "hest",
+    "sourceUrl": "https://raw.githubusercontent.com/mahmoodlab/HEST/main/README.md",
+    "retrievedAt": "2026-12-02",
+    "protocol": "Official HEST repository leaderboard; PCA-256 ridge regression, nine tasks, Pearson correlation.",
+    "rank": 1
+  },
+  {
+    "modelId": "genbio_ai_genbio_pathfm",
+    "taskId": "hest_lymph_idc",
+    "value": 0.2842,
+    "source": "hest",
+    "sourceUrl": "https://raw.githubusercontent.com/mahmoodlab/HEST/main/README.md",
+    "retrievedAt": "2026-12-02",
+    "protocol": "Official HEST repository leaderboard; PCA-256 ridge regression, nine tasks, Pearson correlation.",
+    "rank": 1
+  },
+  {
+    "modelId": "slideflow_mettle_1_5",
+    "taskId": "pathorob_tcga_2x2",
+    "value": 0.878,
+    "source": "pathorob",
+    "sourceUrl": "https://raw.githubusercontent.com/bifold-pathomics/PathoROB/main/README.md",
+    "retrievedAt": "2026-12-02",
+    "protocol": "Official PathoROB repository robustness-index leaderboard. Repository-listed external-result footnotes are retained.",
+    "rank": 2
+  },
+  {
+    "modelId": "slideflow_mettle_1_5",
+    "taskId": "pathorob_camelyon",
+    "value": 0.946,
+    "source": "pathorob",
+    "sourceUrl": "https://raw.githubusercontent.com/bifold-pathomics/PathoROB/main/README.md",
+    "retrievedAt": "2026-12-02",
+    "protocol": "Official PathoROB repository robustness-index leaderboard. Repository-listed external-result footnotes are retained.",
+    "rank": 1
+  },
+  {
+    "modelId": "slideflow_mettle_1_5",
+    "taskId": "pathorob_tolkach_esca",
+    "value": 0.968,
+    "source": "pathorob",
+    "sourceUrl": "https://raw.githubusercontent.com/bifold-pathomics/PathoROB/main/README.md",
+    "retrievedAt": "2026-12-02",
+    "protocol": "Official PathoROB repository robustness-index leaderboard. Repository-listed external-result footnotes are retained.",
+    "rank": 1
+  },
+  {
     "modelId": "ai4pathology_pathorchestra",
     "taskId": "pfm_densebench_bcss",
     "value": 0.298126,
@@ -73335,321 +73770,6 @@
     "meanF1Upper": 0.840804
   },
   {
-    "modelId": "medarc_spectra_midnight_12k",
-    "taskId": "thunder_knn",
-    "value": 0.8190000000000001,
-    "source": "thunder",
-    "sourceUrl": "https://raw.githubusercontent.com/MICS-Lab/thunder/main/docs/leaderboards.md",
-    "retrievedAt": "2026-12-02",
-    "protocol": "Official repository 16-dataset panel, six task families; percentage scores divided by 100. Rank sum retains the complete upstream field including natural-image controls."
-  },
-  {
-    "modelId": "medarc_spectra_midnight_12k",
-    "taskId": "thunder_linear_prob",
-    "value": 0.857,
-    "source": "thunder",
-    "sourceUrl": "https://raw.githubusercontent.com/MICS-Lab/thunder/main/docs/leaderboards.md",
-    "retrievedAt": "2026-12-02",
-    "protocol": "Official repository 16-dataset panel, six task families; percentage scores divided by 100. Rank sum retains the complete upstream field including natural-image controls."
-  },
-  {
-    "modelId": "medarc_spectra_midnight_12k",
-    "taskId": "thunder_few_shot",
-    "value": 0.77,
-    "source": "thunder",
-    "sourceUrl": "https://raw.githubusercontent.com/MICS-Lab/thunder/main/docs/leaderboards.md",
-    "retrievedAt": "2026-12-02",
-    "protocol": "Official repository 16-dataset panel, six task families; percentage scores divided by 100. Rank sum retains the complete upstream field including natural-image controls."
-  },
-  {
-    "modelId": "medarc_spectra_midnight_12k",
-    "taskId": "thunder_segmentation",
-    "value": 0.6829999999999999,
-    "source": "thunder",
-    "sourceUrl": "https://raw.githubusercontent.com/MICS-Lab/thunder/main/docs/leaderboards.md",
-    "retrievedAt": "2026-12-02",
-    "protocol": "Official repository 16-dataset panel, six task families; percentage scores divided by 100. Rank sum retains the complete upstream field including natural-image controls."
-  },
-  {
-    "modelId": "medarc_spectra_midnight_12k",
-    "taskId": "thunder_calibration",
-    "value": 0.04,
-    "source": "thunder",
-    "sourceUrl": "https://raw.githubusercontent.com/MICS-Lab/thunder/main/docs/leaderboards.md",
-    "retrievedAt": "2026-12-02",
-    "protocol": "Official repository 16-dataset panel, six task families; percentage scores divided by 100. Rank sum retains the complete upstream field including natural-image controls."
-  },
-  {
-    "modelId": "medarc_spectra_midnight_12k",
-    "taskId": "thunder_adversarial",
-    "value": 0.307,
-    "source": "thunder",
-    "sourceUrl": "https://raw.githubusercontent.com/MICS-Lab/thunder/main/docs/leaderboards.md",
-    "retrievedAt": "2026-12-02",
-    "protocol": "Official repository 16-dataset panel, six task families; percentage scores divided by 100. Rank sum retains the complete upstream field including natural-image controls."
-  },
-  {
-    "modelId": "medarc_spectra_midnight_12k",
-    "taskId": "thunder_ranksum",
-    "value": 31.0,
-    "source": "thunder",
-    "sourceUrl": "https://raw.githubusercontent.com/MICS-Lab/thunder/main/docs/leaderboards.md",
-    "retrievedAt": "2026-12-02",
-    "protocol": "Official repository 16-dataset panel, six task families; percentage scores divided by 100. Rank sum retains the complete upstream field including natural-image controls."
-  },
-  {
-    "modelId": "medarc_spectra_virchow",
-    "taskId": "thunder_knn",
-    "value": 0.79,
-    "source": "thunder",
-    "sourceUrl": "https://raw.githubusercontent.com/MICS-Lab/thunder/main/docs/leaderboards.md",
-    "retrievedAt": "2026-12-02",
-    "protocol": "Official repository 16-dataset panel, six task families; percentage scores divided by 100. Rank sum retains the complete upstream field including natural-image controls."
-  },
-  {
-    "modelId": "medarc_spectra_virchow",
-    "taskId": "thunder_linear_prob",
-    "value": 0.8340000000000001,
-    "source": "thunder",
-    "sourceUrl": "https://raw.githubusercontent.com/MICS-Lab/thunder/main/docs/leaderboards.md",
-    "retrievedAt": "2026-12-02",
-    "protocol": "Official repository 16-dataset panel, six task families; percentage scores divided by 100. Rank sum retains the complete upstream field including natural-image controls."
-  },
-  {
-    "modelId": "medarc_spectra_virchow",
-    "taskId": "thunder_few_shot",
-    "value": 0.7390000000000001,
-    "source": "thunder",
-    "sourceUrl": "https://raw.githubusercontent.com/MICS-Lab/thunder/main/docs/leaderboards.md",
-    "retrievedAt": "2026-12-02",
-    "protocol": "Official repository 16-dataset panel, six task families; percentage scores divided by 100. Rank sum retains the complete upstream field including natural-image controls."
-  },
-  {
-    "modelId": "medarc_spectra_virchow",
-    "taskId": "thunder_segmentation",
-    "value": 0.6809999999999999,
-    "source": "thunder",
-    "sourceUrl": "https://raw.githubusercontent.com/MICS-Lab/thunder/main/docs/leaderboards.md",
-    "retrievedAt": "2026-12-02",
-    "protocol": "Official repository 16-dataset panel, six task families; percentage scores divided by 100. Rank sum retains the complete upstream field including natural-image controls."
-  },
-  {
-    "modelId": "medarc_spectra_virchow",
-    "taskId": "thunder_calibration",
-    "value": 0.038,
-    "source": "thunder",
-    "sourceUrl": "https://raw.githubusercontent.com/MICS-Lab/thunder/main/docs/leaderboards.md",
-    "retrievedAt": "2026-12-02",
-    "protocol": "Official repository 16-dataset panel, six task families; percentage scores divided by 100. Rank sum retains the complete upstream field including natural-image controls."
-  },
-  {
-    "modelId": "medarc_spectra_virchow",
-    "taskId": "thunder_adversarial",
-    "value": 0.309,
-    "source": "thunder",
-    "sourceUrl": "https://raw.githubusercontent.com/MICS-Lab/thunder/main/docs/leaderboards.md",
-    "retrievedAt": "2026-12-02",
-    "protocol": "Official repository 16-dataset panel, six task families; percentage scores divided by 100. Rank sum retains the complete upstream field including natural-image controls."
-  },
-  {
-    "modelId": "medarc_spectra_virchow",
-    "taskId": "thunder_ranksum",
-    "value": 60.0,
-    "source": "thunder",
-    "sourceUrl": "https://raw.githubusercontent.com/MICS-Lab/thunder/main/docs/leaderboards.md",
-    "retrievedAt": "2026-12-02",
-    "protocol": "Official repository 16-dataset panel, six task families; percentage scores divided by 100. Rank sum retains the complete upstream field including natural-image controls."
-  },
-  {
-    "modelId": "medarc_spectra_h_optimus_0",
-    "taskId": "thunder_knn",
-    "value": 0.813,
-    "source": "thunder",
-    "sourceUrl": "https://raw.githubusercontent.com/MICS-Lab/thunder/main/docs/leaderboards.md",
-    "retrievedAt": "2026-12-02",
-    "protocol": "Official repository 16-dataset panel, six task families; percentage scores divided by 100. Rank sum retains the complete upstream field including natural-image controls."
-  },
-  {
-    "modelId": "medarc_spectra_h_optimus_0",
-    "taskId": "thunder_linear_prob",
-    "value": 0.8440000000000001,
-    "source": "thunder",
-    "sourceUrl": "https://raw.githubusercontent.com/MICS-Lab/thunder/main/docs/leaderboards.md",
-    "retrievedAt": "2026-12-02",
-    "protocol": "Official repository 16-dataset panel, six task families; percentage scores divided by 100. Rank sum retains the complete upstream field including natural-image controls."
-  },
-  {
-    "modelId": "medarc_spectra_h_optimus_0",
-    "taskId": "thunder_few_shot",
-    "value": 0.769,
-    "source": "thunder",
-    "sourceUrl": "https://raw.githubusercontent.com/MICS-Lab/thunder/main/docs/leaderboards.md",
-    "retrievedAt": "2026-12-02",
-    "protocol": "Official repository 16-dataset panel, six task families; percentage scores divided by 100. Rank sum retains the complete upstream field including natural-image controls."
-  },
-  {
-    "modelId": "medarc_spectra_h_optimus_0",
-    "taskId": "thunder_segmentation",
-    "value": 0.6920000000000001,
-    "source": "thunder",
-    "sourceUrl": "https://raw.githubusercontent.com/MICS-Lab/thunder/main/docs/leaderboards.md",
-    "retrievedAt": "2026-12-02",
-    "protocol": "Official repository 16-dataset panel, six task families; percentage scores divided by 100. Rank sum retains the complete upstream field including natural-image controls."
-  },
-  {
-    "modelId": "medarc_spectra_h_optimus_0",
-    "taskId": "thunder_calibration",
-    "value": 0.037000000000000005,
-    "source": "thunder",
-    "sourceUrl": "https://raw.githubusercontent.com/MICS-Lab/thunder/main/docs/leaderboards.md",
-    "retrievedAt": "2026-12-02",
-    "protocol": "Official repository 16-dataset panel, six task families; percentage scores divided by 100. Rank sum retains the complete upstream field including natural-image controls."
-  },
-  {
-    "modelId": "medarc_spectra_h_optimus_0",
-    "taskId": "thunder_adversarial",
-    "value": 0.348,
-    "source": "thunder",
-    "sourceUrl": "https://raw.githubusercontent.com/MICS-Lab/thunder/main/docs/leaderboards.md",
-    "retrievedAt": "2026-12-02",
-    "protocol": "Official repository 16-dataset panel, six task families; percentage scores divided by 100. Rank sum retains the complete upstream field including natural-image controls."
-  },
-  {
-    "modelId": "medarc_spectra_h_optimus_0",
-    "taskId": "thunder_ranksum",
-    "value": 40.0,
-    "source": "thunder",
-    "sourceUrl": "https://raw.githubusercontent.com/MICS-Lab/thunder/main/docs/leaderboards.md",
-    "retrievedAt": "2026-12-02",
-    "protocol": "Official repository 16-dataset panel, six task families; percentage scores divided by 100. Rank sum retains the complete upstream field including natural-image controls."
-  },
-  {
-    "modelId": "medarc_openmidnight_1_1",
-    "taskId": "thunder_knn",
-    "value": 0.8140000000000001,
-    "source": "thunder",
-    "sourceUrl": "https://raw.githubusercontent.com/MICS-Lab/thunder/main/docs/leaderboards.md",
-    "retrievedAt": "2026-12-02",
-    "protocol": "Official repository 16-dataset panel, six task families; percentage scores divided by 100. Rank sum retains the complete upstream field including natural-image controls."
-  },
-  {
-    "modelId": "medarc_openmidnight_1_1",
-    "taskId": "thunder_linear_prob",
-    "value": 0.8540000000000001,
-    "source": "thunder",
-    "sourceUrl": "https://raw.githubusercontent.com/MICS-Lab/thunder/main/docs/leaderboards.md",
-    "retrievedAt": "2026-12-02",
-    "protocol": "Official repository 16-dataset panel, six task families; percentage scores divided by 100. Rank sum retains the complete upstream field including natural-image controls."
-  },
-  {
-    "modelId": "medarc_openmidnight_1_1",
-    "taskId": "thunder_few_shot",
-    "value": 0.738,
-    "source": "thunder",
-    "sourceUrl": "https://raw.githubusercontent.com/MICS-Lab/thunder/main/docs/leaderboards.md",
-    "retrievedAt": "2026-12-02",
-    "protocol": "Official repository 16-dataset panel, six task families; percentage scores divided by 100. Rank sum retains the complete upstream field including natural-image controls."
-  },
-  {
-    "modelId": "medarc_openmidnight_1_1",
-    "taskId": "thunder_segmentation",
-    "value": 0.69,
-    "source": "thunder",
-    "sourceUrl": "https://raw.githubusercontent.com/MICS-Lab/thunder/main/docs/leaderboards.md",
-    "retrievedAt": "2026-12-02",
-    "protocol": "Official repository 16-dataset panel, six task families; percentage scores divided by 100. Rank sum retains the complete upstream field including natural-image controls."
-  },
-  {
-    "modelId": "medarc_openmidnight_1_1",
-    "taskId": "thunder_calibration",
-    "value": 0.049,
-    "source": "thunder",
-    "sourceUrl": "https://raw.githubusercontent.com/MICS-Lab/thunder/main/docs/leaderboards.md",
-    "retrievedAt": "2026-12-02",
-    "protocol": "Official repository 16-dataset panel, six task families; percentage scores divided by 100. Rank sum retains the complete upstream field including natural-image controls."
-  },
-  {
-    "modelId": "medarc_openmidnight_1_1",
-    "taskId": "thunder_adversarial",
-    "value": 0.35100000000000003,
-    "source": "thunder",
-    "sourceUrl": "https://raw.githubusercontent.com/MICS-Lab/thunder/main/docs/leaderboards.md",
-    "retrievedAt": "2026-12-02",
-    "protocol": "Official repository 16-dataset panel, six task families; percentage scores divided by 100. Rank sum retains the complete upstream field including natural-image controls."
-  },
-  {
-    "modelId": "medarc_openmidnight_1_1",
-    "taskId": "thunder_ranksum",
-    "value": 55.0,
-    "source": "thunder",
-    "sourceUrl": "https://raw.githubusercontent.com/MICS-Lab/thunder/main/docs/leaderboards.md",
-    "retrievedAt": "2026-12-02",
-    "protocol": "Official repository 16-dataset panel, six task families; percentage scores divided by 100. Rank sum retains the complete upstream field including natural-image controls."
-  },
-  {
-    "modelId": "medarc_spectra_openmidnight_1_1",
-    "taskId": "thunder_knn",
-    "value": 0.815,
-    "source": "thunder",
-    "sourceUrl": "https://raw.githubusercontent.com/MICS-Lab/thunder/main/docs/leaderboards.md",
-    "retrievedAt": "2026-12-02",
-    "protocol": "Official repository 16-dataset panel, six task families; percentage scores divided by 100. Rank sum retains the complete upstream field including natural-image controls."
-  },
-  {
-    "modelId": "medarc_spectra_openmidnight_1_1",
-    "taskId": "thunder_linear_prob",
-    "value": 0.846,
-    "source": "thunder",
-    "sourceUrl": "https://raw.githubusercontent.com/MICS-Lab/thunder/main/docs/leaderboards.md",
-    "retrievedAt": "2026-12-02",
-    "protocol": "Official repository 16-dataset panel, six task families; percentage scores divided by 100. Rank sum retains the complete upstream field including natural-image controls."
-  },
-  {
-    "modelId": "medarc_spectra_openmidnight_1_1",
-    "taskId": "thunder_few_shot",
-    "value": 0.764,
-    "source": "thunder",
-    "sourceUrl": "https://raw.githubusercontent.com/MICS-Lab/thunder/main/docs/leaderboards.md",
-    "retrievedAt": "2026-12-02",
-    "protocol": "Official repository 16-dataset panel, six task families; percentage scores divided by 100. Rank sum retains the complete upstream field including natural-image controls."
-  },
-  {
-    "modelId": "medarc_spectra_openmidnight_1_1",
-    "taskId": "thunder_segmentation",
-    "value": 0.688,
-    "source": "thunder",
-    "sourceUrl": "https://raw.githubusercontent.com/MICS-Lab/thunder/main/docs/leaderboards.md",
-    "retrievedAt": "2026-12-02",
-    "protocol": "Official repository 16-dataset panel, six task families; percentage scores divided by 100. Rank sum retains the complete upstream field including natural-image controls."
-  },
-  {
-    "modelId": "medarc_spectra_openmidnight_1_1",
-    "taskId": "thunder_calibration",
-    "value": 0.052000000000000005,
-    "source": "thunder",
-    "sourceUrl": "https://raw.githubusercontent.com/MICS-Lab/thunder/main/docs/leaderboards.md",
-    "retrievedAt": "2026-12-02",
-    "protocol": "Official repository 16-dataset panel, six task families; percentage scores divided by 100. Rank sum retains the complete upstream field including natural-image controls."
-  },
-  {
-    "modelId": "medarc_spectra_openmidnight_1_1",
-    "taskId": "thunder_adversarial",
-    "value": 0.26,
-    "source": "thunder",
-    "sourceUrl": "https://raw.githubusercontent.com/MICS-Lab/thunder/main/docs/leaderboards.md",
-    "retrievedAt": "2026-12-02",
-    "protocol": "Official repository 16-dataset panel, six task families; percentage scores divided by 100. Rank sum retains the complete upstream field including natural-image controls."
-  },
-  {
-    "modelId": "medarc_spectra_openmidnight_1_1",
-    "taskId": "thunder_ranksum",
-    "value": 46.0,
-    "source": "thunder",
-    "sourceUrl": "https://raw.githubusercontent.com/MICS-Lab/thunder/main/docs/leaderboards.md",
-    "retrievedAt": "2026-12-02",
-    "protocol": "Official repository 16-dataset panel, six task families; percentage scores divided by 100. Rank sum retains the complete upstream field including natural-image controls."
-  },
-  {
     "modelId": "waiv_mascaret",
     "taskId": "croma_camelyon",
     "value": 0.285297,
@@ -75322,125 +75442,5 @@
     "onFrontier": false,
     "tcgaExposed": false,
     "benchmarkSelected": false
-  },
-  {
-    "modelId": "genbio_ai_genbio_pathfm",
-    "taskId": "hest_idc",
-    "value": 0.5872,
-    "source": "hest",
-    "sourceUrl": "https://raw.githubusercontent.com/mahmoodlab/HEST/main/README.md",
-    "retrievedAt": "2026-12-02",
-    "protocol": "Official HEST repository leaderboard; PCA-256 ridge regression, nine tasks, Pearson correlation.",
-    "rank": 6
-  },
-  {
-    "modelId": "genbio_ai_genbio_pathfm",
-    "taskId": "hest_prad",
-    "value": 0.3913,
-    "source": "hest",
-    "sourceUrl": "https://raw.githubusercontent.com/mahmoodlab/HEST/main/README.md",
-    "retrievedAt": "2026-12-02",
-    "protocol": "Official HEST repository leaderboard; PCA-256 ridge regression, nine tasks, Pearson correlation.",
-    "rank": 1
-  },
-  {
-    "modelId": "genbio_ai_genbio_pathfm",
-    "taskId": "hest_paad",
-    "value": 0.4959,
-    "source": "hest",
-    "sourceUrl": "https://raw.githubusercontent.com/mahmoodlab/HEST/main/README.md",
-    "retrievedAt": "2026-12-02",
-    "protocol": "Official HEST repository leaderboard; PCA-256 ridge regression, nine tasks, Pearson correlation.",
-    "rank": 4
-  },
-  {
-    "modelId": "genbio_ai_genbio_pathfm",
-    "taskId": "hest_skcm",
-    "value": 0.6715,
-    "source": "hest",
-    "sourceUrl": "https://raw.githubusercontent.com/mahmoodlab/HEST/main/README.md",
-    "retrievedAt": "2026-12-02",
-    "protocol": "Official HEST repository leaderboard; PCA-256 ridge regression, nine tasks, Pearson correlation.",
-    "rank": 1
-  },
-  {
-    "modelId": "genbio_ai_genbio_pathfm",
-    "taskId": "hest_coad",
-    "value": 0.3284,
-    "source": "hest",
-    "sourceUrl": "https://raw.githubusercontent.com/mahmoodlab/HEST/main/README.md",
-    "retrievedAt": "2026-12-02",
-    "protocol": "Official HEST repository leaderboard; PCA-256 ridge regression, nine tasks, Pearson correlation.",
-    "rank": 1
-  },
-  {
-    "modelId": "genbio_ai_genbio_pathfm",
-    "taskId": "hest_read",
-    "value": 0.1785,
-    "source": "hest",
-    "sourceUrl": "https://raw.githubusercontent.com/mahmoodlab/HEST/main/README.md",
-    "retrievedAt": "2026-12-02",
-    "protocol": "Official HEST repository leaderboard; PCA-256 ridge regression, nine tasks, Pearson correlation.",
-    "rank": 11
-  },
-  {
-    "modelId": "genbio_ai_genbio_pathfm",
-    "taskId": "hest_ccrcc",
-    "value": 0.2615,
-    "source": "hest",
-    "sourceUrl": "https://raw.githubusercontent.com/mahmoodlab/HEST/main/README.md",
-    "retrievedAt": "2026-12-02",
-    "protocol": "Official HEST repository leaderboard; PCA-256 ridge regression, nine tasks, Pearson correlation.",
-    "rank": 7
-  },
-  {
-    "modelId": "genbio_ai_genbio_pathfm",
-    "taskId": "hest_luad",
-    "value": 0.5787,
-    "source": "hest",
-    "sourceUrl": "https://raw.githubusercontent.com/mahmoodlab/HEST/main/README.md",
-    "retrievedAt": "2026-12-02",
-    "protocol": "Official HEST repository leaderboard; PCA-256 ridge regression, nine tasks, Pearson correlation.",
-    "rank": 1
-  },
-  {
-    "modelId": "genbio_ai_genbio_pathfm",
-    "taskId": "hest_lymph_idc",
-    "value": 0.2842,
-    "source": "hest",
-    "sourceUrl": "https://raw.githubusercontent.com/mahmoodlab/HEST/main/README.md",
-    "retrievedAt": "2026-12-02",
-    "protocol": "Official HEST repository leaderboard; PCA-256 ridge regression, nine tasks, Pearson correlation.",
-    "rank": 1
-  },
-  {
-    "modelId": "slideflow_mettle_1_5",
-    "taskId": "pathorob_tcga_2x2",
-    "value": 0.878,
-    "source": "pathorob",
-    "sourceUrl": "https://raw.githubusercontent.com/bifold-pathomics/PathoROB/main/README.md",
-    "retrievedAt": "2026-12-02",
-    "protocol": "Official PathoROB repository robustness-index leaderboard. Repository-listed external-result footnotes are retained.",
-    "rank": 2
-  },
-  {
-    "modelId": "slideflow_mettle_1_5",
-    "taskId": "pathorob_camelyon",
-    "value": 0.946,
-    "source": "pathorob",
-    "sourceUrl": "https://raw.githubusercontent.com/bifold-pathomics/PathoROB/main/README.md",
-    "retrievedAt": "2026-12-02",
-    "protocol": "Official PathoROB repository robustness-index leaderboard. Repository-listed external-result footnotes are retained.",
-    "rank": 1
-  },
-  {
-    "modelId": "slideflow_mettle_1_5",
-    "taskId": "pathorob_tolkach_esca",
-    "value": 0.968,
-    "source": "pathorob",
-    "sourceUrl": "https://raw.githubusercontent.com/bifold-pathomics/PathoROB/main/README.md",
-    "retrievedAt": "2026-12-02",
-    "protocol": "Official PathoROB repository robustness-index leaderboard. Repository-listed external-result footnotes are retained.",
-    "rank": 1
   }
 ]
