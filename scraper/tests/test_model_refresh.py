@@ -121,10 +121,66 @@ class RefreshTests(unittest.TestCase):
         self.assertEqual(external, {'sepia_deepliif_bc': 'sepia_deepliif', 'sepia_her2match': 'sepia_adel',
                                     'sepia_tum_her2_gt450': 'sepia_adel', 'sepia_tum_her2_at2': 'sepia_adel'})
 
+    def test_sepia_her2_robustness_reproduces_the_official_board(self):
+        bench = 'sepia_her2_robustness'
+        tasks = [t for t in refresh.read(DATA / 'tasks.json') if t['benchmarkId'] == bench]
+        self.assertEqual([t['id'].removeprefix(bench + '_') for t in tasks], ['gt450', 'at2', 'agreement', 'retrieval'])
+        rows = [r for r in self.results if r['source'] == bench and r['taskId'] != bench + '_aggregate']
+        board = sorted((r for r in self.results if r['taskId'] == bench + '_aggregate'), key=lambda r: r['displayRank'])
+        self.assertEqual((len(rows), len(board)), (22 * 4, 22))
+        self.assertEqual([r['displayRank'] for r in board], list(range(1, 23)))
+        by_model = defaultdict(dict)
+        for row in rows:
+            by_model[row['modelId']][row['taskId']] = row
+            # Retrieval is published without an interval; the three QWK metrics with one.
+            self.assertEqual('ciLower' in row, not row['taskId'].endswith('_retrieval'))
+            if 'ciLower' in row:
+                self.assertTrue(row['ciLower'] <= row['value'] <= row['ciUpper'])
+        # Mean of the four stored ranks is the published mean rank; ties keep the published order.
+        for entry in board:
+            self.assertEqual(mean(r['rank'] for r in by_model[entry['modelId']].values()), entry['value'])
+        self.assertEqual([r['value'] for r in board], sorted(r['value'] for r in board))
+        self.assertEqual([(r['modelId'], r['value']) for r in board[:5]],
+                         [('genbio_ai_genbio_pathfm', 3.5), ('aignostics_rudolfv_2', 4.5), ('paige_ai_virchow2', 5.5),
+                          ('waiv_squall', 6.5), ('octopath_nemo_open', 6.5)])
+        self.assertEqual(by_model['waiv_squall'][bench + '_retrieval']['rank'], 1)
+        rankings = refresh.read(DATA / 'rankings.json')[bench]
+        self.assertEqual(list(rankings), [r['modelId'] for r in board])
+        self.assertEqual([r['avgScore'] for r in rankings.values()], [r['value'] for r in board])
+        # The two grading columns are the main board's TUM-HER2 columns.
+        main = {(r['modelId'], r['taskId']): r for r in self.results if r['source'] == 'sepia'}
+        for mid, cells in by_model.items():
+            for scanner in ('gt450', 'at2'):
+                shared, original = cells[f'{bench}_{scanner}'], main[(mid, f'sepia_tum_her2_{scanner}')]
+                self.assertEqual([shared[k] for k in ('value', 'ciLower', 'ciUpper')], [original[k] for k in ('value', 'ciLower', 'ciUpper')])
+
     def test_sepia_importer_refuses_data_it_cannot_reproduce(self):
         module_spec = importlib.util.spec_from_file_location('sepia', ROOT / 'scraper/update_sepia_data.py')
         sepia = importlib.util.module_from_spec(module_spec)
         module_spec.loader.exec_module(sepia)
+        # HER2 robustness board: two models tied on mean rank, ordered by mean raw value.
+        def robustness(model, values, ranks, mean_rank, position):
+            row = {'model_id': model, 'mean_rank': mean_rank, 'display_rank': position, 'mean_raw_score': 0}
+            for column, value, rank in zip(sepia.ROBUSTNESS_TASK_DEFS, values, ranks):
+                row.update({column: value, f'{column}_rank': rank, f'{column}_low': value - .01, f'{column}_high': value + .01})
+            return {k: str(v) for k, v in row.items()}
+        board = [robustness('uni', (.9, .9, .5, .5), (1, 1, 2, 2), 1.5, 1),
+                 robustness('virchow', (.8, .8, .6, .6), (2, 2, 1, 1), 1.5, 2)]
+        tasks, entries, aggregate, _ = sepia.build_robustness(board, 'now')
+        self.assertEqual((len(tasks), len(entries)), (4, 8))
+        self.assertEqual([(e['modelId'], e['value'], e['displayRank']) for e in aggregate],
+                         [('mahmood_lab_uni', 1.5, 1), ('paige_ai_virchow', 1.5, 2)])
+        self.assertEqual(sum('ciLower' in e for e in entries), 6)
+        broken = {
+            'board order': [{**board[0], 'display_rank': '2'}, {**board[1], 'display_rank': '1'}],
+            'gt450_qwk rank': [{**board[0], 'gt450_qwk_rank': '2'}, board[1]],
+            'mean rank': [{**board[0], 'mean_rank': '1.0'}, board[1]],
+            'metrics changed': [{**row, 'flip_rate': '0.1', 'flip_rate_rank': '1'} for row in board],
+        }
+        for message, rows in broken.items():
+            with self.subTest(message=message), self.assertRaisesRegex(sepia.SourceError, message):
+                sepia.build_robustness(rows, 'now')
+        self.assertEqual(sepia.grading_mismatches([{'modelId': 'uni', 'datasetId': 'her2_scanner_gt450', 'value': .8}], board), ['uni'])
         self.assertEqual(sepia.average_ranks({'a': .9, 'b': .7, 'c': .7, 'd': .1}), {'a': 1, 'b': 2.5, 'c': 2.5, 'd': 4})
         datasets = [{'id': key, 'taskType': 'Tile classification', 'isExternal': False, 'sourceDataset': None,
                      'primaryMetricMode': 'max', 'groupOrder': index} for index, key in enumerate(sepia.TASK_DEFS)]
@@ -160,9 +216,9 @@ class RefreshTests(unittest.TestCase):
         self.assertTrue(all(r['modelId'] in self.models for r in self.results))
         # Nemo-Open and the OMNI family have no scores of their own to import:
         # only the Sepia repository evaluates two of them.
-        unlisted = {r['modelId'] for r in self.results if r['source'] != 'sepia'}
+        unlisted = {r['modelId'] for r in self.results if not r['source'].startswith('sepia')}
         self.assertFalse(any(mid == 'octopath_nemo_open' or mid.startswith('prism_omni_') for mid in unlisted))
-        sepia_models = {r['modelId'] for r in self.results if r['source'] == 'sepia'}
+        sepia_models = {r['modelId'] for r in self.results if r['source'].startswith('sepia')}
         self.assertEqual({mid for mid in sepia_models if mid.startswith('prism_omni_')}, {'prism_omni_large'})
         self.assertFalse(any(r['source'] == 'pathobench' for r in self.results))
         self.assertEqual(refresh.read(DATA / 'rankings.json')['pathobench'], {})

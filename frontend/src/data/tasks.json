@@ -3779,5 +3779,41 @@
     "organ": "lung",
     "metric": "spearman",
     "marker": "PD-L1"
+  },
+  {
+    "id": "sepia_her2_robustness_gt450",
+    "benchmarkId": "sepia_her2_robustness",
+    "name": "TUM-HER2 GT450",
+    "category": "HER2 grading",
+    "organ": "breast",
+    "metric": "qwk",
+    "marker": "HER2"
+  },
+  {
+    "id": "sepia_her2_robustness_at2",
+    "benchmarkId": "sepia_her2_robustness",
+    "name": "TUM-HER2 AT2",
+    "category": "HER2 grading",
+    "organ": "breast",
+    "metric": "qwk",
+    "marker": "HER2"
+  },
+  {
+    "id": "sepia_her2_robustness_agreement",
+    "benchmarkId": "sepia_her2_robustness",
+    "name": "Cross-scanner agreement",
+    "category": "Prediction agreement",
+    "organ": "breast",
+    "metric": "qwk",
+    "marker": "HER2"
+  },
+  {
+    "id": "sepia_her2_robustness_retrieval",
+    "benchmarkId": "sepia_her2_robustness",
+    "name": "Own-slide retrieval",
+    "category": "Tile retrieval",
+    "organ": "breast",
+    "metric": "recall@1",
+    "marker": "HER2"
   }
 ]

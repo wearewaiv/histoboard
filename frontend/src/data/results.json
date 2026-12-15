@@ -80477,5 +80477,995 @@
     "taskId": "sepia_aggregate",
     "value": 17.55,
     "source": "sepia"
+  },
+  {
+    "modelId": "genbio_ai_genbio_pathfm",
+    "taskId": "sepia_her2_robustness_gt450",
+    "value": 0.77012,
+    "rank": 2,
+    "source": "sepia_her2_robustness",
+    "retrievedAt": "2026-12-15T17:34:46Z",
+    "ciLower": 0.717759,
+    "ciUpper": 0.813833
+  },
+  {
+    "modelId": "genbio_ai_genbio_pathfm",
+    "taskId": "sepia_her2_robustness_at2",
+    "value": 0.751523,
+    "rank": 4,
+    "source": "sepia_her2_robustness",
+    "retrievedAt": "2026-12-15T17:34:46Z",
+    "ciLower": 0.699129,
+    "ciUpper": 0.796922
+  },
+  {
+    "modelId": "genbio_ai_genbio_pathfm",
+    "taskId": "sepia_her2_robustness_agreement",
+    "value": 0.929641,
+    "rank": 2,
+    "source": "sepia_her2_robustness",
+    "retrievedAt": "2026-12-15T17:34:46Z",
+    "ciLower": 0.9137,
+    "ciUpper": 0.942412
+  },
+  {
+    "modelId": "genbio_ai_genbio_pathfm",
+    "taskId": "sepia_her2_robustness_retrieval",
+    "value": 0.536412,
+    "rank": 6,
+    "source": "sepia_her2_robustness",
+    "retrievedAt": "2026-12-15T17:34:46Z"
+  },
+  {
+    "modelId": "aignostics_rudolfv_2",
+    "taskId": "sepia_her2_robustness_gt450",
+    "value": 0.742808,
+    "rank": 7,
+    "source": "sepia_her2_robustness",
+    "retrievedAt": "2026-12-15T17:34:46Z",
+    "ciLower": 0.684322,
+    "ciUpper": 0.795063
+  },
+  {
+    "modelId": "aignostics_rudolfv_2",
+    "taskId": "sepia_her2_robustness_at2",
+    "value": 0.739471,
+    "rank": 7,
+    "source": "sepia_her2_robustness",
+    "retrievedAt": "2026-12-15T17:34:46Z",
+    "ciLower": 0.677664,
+    "ciUpper": 0.794068
+  },
+  {
+    "modelId": "aignostics_rudolfv_2",
+    "taskId": "sepia_her2_robustness_agreement",
+    "value": 0.958068,
+    "rank": 1,
+    "source": "sepia_her2_robustness",
+    "retrievedAt": "2026-12-15T17:34:46Z",
+    "ciLower": 0.9481,
+    "ciUpper": 0.966692
+  },
+  {
+    "modelId": "aignostics_rudolfv_2",
+    "taskId": "sepia_her2_robustness_retrieval",
+    "value": 0.843389,
+    "rank": 3,
+    "source": "sepia_her2_robustness",
+    "retrievedAt": "2026-12-15T17:34:46Z"
+  },
+  {
+    "modelId": "paige_ai_virchow2",
+    "taskId": "sepia_her2_robustness_gt450",
+    "value": 0.805382,
+    "rank": 1,
+    "source": "sepia_her2_robustness",
+    "retrievedAt": "2026-12-15T17:34:46Z",
+    "ciLower": 0.753163,
+    "ciUpper": 0.847906
+  },
+  {
+    "modelId": "paige_ai_virchow2",
+    "taskId": "sepia_her2_robustness_at2",
+    "value": 0.769036,
+    "rank": 2,
+    "source": "sepia_her2_robustness",
+    "retrievedAt": "2026-12-15T17:34:46Z",
+    "ciLower": 0.713043,
+    "ciUpper": 0.814607
+  },
+  {
+    "modelId": "paige_ai_virchow2",
+    "taskId": "sepia_her2_robustness_agreement",
+    "value": 0.914967,
+    "rank": 3,
+    "source": "sepia_her2_robustness",
+    "retrievedAt": "2026-12-15T17:34:46Z",
+    "ciLower": 0.897729,
+    "ciUpper": 0.928289
+  },
+  {
+    "modelId": "paige_ai_virchow2",
+    "taskId": "sepia_her2_robustness_retrieval",
+    "value": 0.24912,
+    "rank": 16,
+    "source": "sepia_her2_robustness",
+    "retrievedAt": "2026-12-15T17:34:46Z"
+  },
+  {
+    "modelId": "waiv_squall",
+    "taskId": "sepia_her2_robustness_gt450",
+    "value": 0.737644,
+    "rank": 8,
+    "source": "sepia_her2_robustness",
+    "retrievedAt": "2026-12-15T17:34:46Z",
+    "ciLower": 0.681384,
+    "ciUpper": 0.788317
+  },
+  {
+    "modelId": "waiv_squall",
+    "taskId": "sepia_her2_robustness_at2",
+    "value": 0.697806,
+    "rank": 9,
+    "source": "sepia_her2_robustness",
+    "retrievedAt": "2026-12-15T17:34:46Z",
+    "ciLower": 0.638874,
+    "ciUpper": 0.753792
+  },
+  {
+    "modelId": "waiv_squall",
+    "taskId": "sepia_her2_robustness_agreement",
+    "value": 0.896413,
+    "rank": 8,
+    "source": "sepia_her2_robustness",
+    "retrievedAt": "2026-12-15T17:34:46Z",
+    "ciLower": 0.875763,
+    "ciUpper": 0.913372
+  },
+  {
+    "modelId": "waiv_squall",
+    "taskId": "sepia_her2_robustness_retrieval",
+    "value": 0.867265,
+    "rank": 1,
+    "source": "sepia_her2_robustness",
+    "retrievedAt": "2026-12-15T17:34:46Z"
+  },
+  {
+    "modelId": "octopath_nemo_open",
+    "taskId": "sepia_her2_robustness_gt450",
+    "value": 0.75358,
+    "rank": 5,
+    "source": "sepia_her2_robustness",
+    "retrievedAt": "2026-12-15T17:34:46Z",
+    "ciLower": 0.696603,
+    "ciUpper": 0.803239
+  },
+  {
+    "modelId": "octopath_nemo_open",
+    "taskId": "sepia_her2_robustness_at2",
+    "value": 0.756034,
+    "rank": 3,
+    "source": "sepia_her2_robustness",
+    "retrievedAt": "2026-12-15T17:34:46Z",
+    "ciLower": 0.697729,
+    "ciUpper": 0.807826
+  },
+  {
+    "modelId": "octopath_nemo_open",
+    "taskId": "sepia_her2_robustness_agreement",
+    "value": 0.900075,
+    "rank": 6,
+    "source": "sepia_her2_robustness",
+    "retrievedAt": "2026-12-15T17:34:46Z",
+    "ciLower": 0.878736,
+    "ciUpper": 0.916638
+  },
+  {
+    "modelId": "octopath_nemo_open",
+    "taskId": "sepia_her2_robustness_retrieval",
+    "value": 0.404205,
+    "rank": 12,
+    "source": "sepia_her2_robustness",
+    "retrievedAt": "2026-12-15T17:34:46Z"
+  },
+  {
+    "modelId": "tum_pathryoshka_b",
+    "taskId": "sepia_her2_robustness_gt450",
+    "value": 0.76475,
+    "rank": 4,
+    "source": "sepia_her2_robustness",
+    "retrievedAt": "2026-12-15T17:34:46Z",
+    "ciLower": 0.709467,
+    "ciUpper": 0.811606
+  },
+  {
+    "modelId": "tum_pathryoshka_b",
+    "taskId": "sepia_her2_robustness_at2",
+    "value": 0.746194,
+    "rank": 5,
+    "source": "sepia_her2_robustness",
+    "retrievedAt": "2026-12-15T17:34:46Z",
+    "ciLower": 0.690126,
+    "ciUpper": 0.793701
+  },
+  {
+    "modelId": "tum_pathryoshka_b",
+    "taskId": "sepia_her2_robustness_agreement",
+    "value": 0.914521,
+    "rank": 4,
+    "source": "sepia_her2_robustness",
+    "retrievedAt": "2026-12-15T17:34:46Z",
+    "ciLower": 0.899418,
+    "ciUpper": 0.927309
+  },
+  {
+    "modelId": "tum_pathryoshka_b",
+    "taskId": "sepia_her2_robustness_retrieval",
+    "value": 0.250059,
+    "rank": 15,
+    "source": "sepia_her2_robustness",
+    "retrievedAt": "2026-12-15T17:34:46Z"
+  },
+  {
+    "modelId": "mahmood_lab_conch_1_5",
+    "taskId": "sepia_her2_robustness_gt450",
+    "value": 0.769613,
+    "rank": 3,
+    "source": "sepia_her2_robustness",
+    "retrievedAt": "2026-12-15T17:34:46Z",
+    "ciLower": 0.713166,
+    "ciUpper": 0.815295
+  },
+  {
+    "modelId": "mahmood_lab_conch_1_5",
+    "taskId": "sepia_her2_robustness_at2",
+    "value": 0.742864,
+    "rank": 6,
+    "source": "sepia_her2_robustness",
+    "retrievedAt": "2026-12-15T17:34:46Z",
+    "ciLower": 0.686882,
+    "ciUpper": 0.790788
+  },
+  {
+    "modelId": "mahmood_lab_conch_1_5",
+    "taskId": "sepia_her2_robustness_agreement",
+    "value": 0.819048,
+    "rank": 11,
+    "source": "sepia_her2_robustness",
+    "retrievedAt": "2026-12-15T17:34:46Z",
+    "ciLower": 0.787228,
+    "ciUpper": 0.845146
+  },
+  {
+    "modelId": "mahmood_lab_conch_1_5",
+    "taskId": "sepia_her2_robustness_retrieval",
+    "value": 0.408576,
+    "rank": 11,
+    "source": "sepia_her2_robustness",
+    "retrievedAt": "2026-12-15T17:34:46Z"
+  },
+  {
+    "modelId": "microsoft_prov_gigapath",
+    "taskId": "sepia_her2_robustness_gt450",
+    "value": 0.702267,
+    "rank": 12,
+    "source": "sepia_her2_robustness",
+    "retrievedAt": "2026-12-15T17:34:46Z",
+    "ciLower": 0.64132,
+    "ciUpper": 0.756007
+  },
+  {
+    "modelId": "microsoft_prov_gigapath",
+    "taskId": "sepia_her2_robustness_at2",
+    "value": 0.676234,
+    "rank": 11,
+    "source": "sepia_her2_robustness",
+    "retrievedAt": "2026-12-15T17:34:46Z",
+    "ciLower": 0.61311,
+    "ciUpper": 0.733119
+  },
+  {
+    "modelId": "microsoft_prov_gigapath",
+    "taskId": "sepia_her2_robustness_agreement",
+    "value": 0.89656,
+    "rank": 7,
+    "source": "sepia_her2_robustness",
+    "retrievedAt": "2026-12-15T17:34:46Z",
+    "ciLower": 0.878181,
+    "ciUpper": 0.912362
+  },
+  {
+    "modelId": "microsoft_prov_gigapath",
+    "taskId": "sepia_her2_robustness_retrieval",
+    "value": 0.535333,
+    "rank": 7,
+    "source": "sepia_her2_robustness",
+    "retrievedAt": "2026-12-15T17:34:46Z"
+  },
+  {
+    "modelId": "mahmood_lab_uni2",
+    "taskId": "sepia_her2_robustness_gt450",
+    "value": 0.727899,
+    "rank": 10,
+    "source": "sepia_her2_robustness",
+    "retrievedAt": "2026-12-15T17:34:46Z",
+    "ciLower": 0.673693,
+    "ciUpper": 0.780669
+  },
+  {
+    "modelId": "mahmood_lab_uni2",
+    "taskId": "sepia_her2_robustness_at2",
+    "value": 0.779912,
+    "rank": 1,
+    "source": "sepia_her2_robustness",
+    "retrievedAt": "2026-12-15T17:34:46Z",
+    "ciLower": 0.729912,
+    "ciUpper": 0.821859
+  },
+  {
+    "modelId": "mahmood_lab_uni2",
+    "taskId": "sepia_her2_robustness_agreement",
+    "value": 0.779751,
+    "rank": 18,
+    "source": "sepia_her2_robustness",
+    "retrievedAt": "2026-12-15T17:34:46Z",
+    "ciLower": 0.730946,
+    "ciUpper": 0.820291
+  },
+  {
+    "modelId": "mahmood_lab_uni2",
+    "taskId": "sepia_her2_robustness_retrieval",
+    "value": 0.414321,
+    "rank": 10,
+    "source": "sepia_her2_robustness",
+    "retrievedAt": "2026-12-15T17:34:46Z"
+  },
+  {
+    "modelId": "slideflow_mettle_1",
+    "taskId": "sepia_her2_robustness_gt450",
+    "value": 0.539833,
+    "rank": 19,
+    "source": "sepia_her2_robustness",
+    "retrievedAt": "2026-12-15T17:34:46Z",
+    "ciLower": 0.479383,
+    "ciUpper": 0.599744
+  },
+  {
+    "modelId": "slideflow_mettle_1",
+    "taskId": "sepia_her2_robustness_at2",
+    "value": 0.535442,
+    "rank": 17,
+    "source": "sepia_her2_robustness",
+    "retrievedAt": "2026-12-15T17:34:46Z",
+    "ciLower": 0.474641,
+    "ciUpper": 0.595926
+  },
+  {
+    "modelId": "slideflow_mettle_1",
+    "taskId": "sepia_her2_robustness_agreement",
+    "value": 0.910821,
+    "rank": 5,
+    "source": "sepia_her2_robustness",
+    "retrievedAt": "2026-12-15T17:34:46Z",
+    "ciLower": 0.895818,
+    "ciUpper": 0.922606
+  },
+  {
+    "modelId": "slideflow_mettle_1",
+    "taskId": "sepia_her2_robustness_retrieval",
+    "value": 0.856926,
+    "rank": 2,
+    "source": "sepia_her2_robustness",
+    "retrievedAt": "2026-12-15T17:34:46Z"
+  },
+  {
+    "modelId": "hist_ai_hibou_l",
+    "taskId": "sepia_her2_robustness_gt450",
+    "value": 0.748397,
+    "rank": 6,
+    "source": "sepia_her2_robustness",
+    "retrievedAt": "2026-12-15T17:34:46Z",
+    "ciLower": 0.693157,
+    "ciUpper": 0.795475
+  },
+  {
+    "modelId": "hist_ai_hibou_l",
+    "taskId": "sepia_her2_robustness_at2",
+    "value": 0.723825,
+    "rank": 8,
+    "source": "sepia_her2_robustness",
+    "retrievedAt": "2026-12-15T17:34:46Z",
+    "ciLower": 0.668266,
+    "ciUpper": 0.773436
+  },
+  {
+    "modelId": "hist_ai_hibou_l",
+    "taskId": "sepia_her2_robustness_agreement",
+    "value": 0.853596,
+    "rank": 9,
+    "source": "sepia_her2_robustness",
+    "retrievedAt": "2026-12-15T17:34:46Z",
+    "ciLower": 0.822616,
+    "ciUpper": 0.877347
+  },
+  {
+    "modelId": "hist_ai_hibou_l",
+    "taskId": "sepia_her2_robustness_retrieval",
+    "value": 0.050181,
+    "rank": 22,
+    "source": "sepia_her2_robustness",
+    "retrievedAt": "2026-12-15T17:34:46Z"
+  },
+  {
+    "modelId": "owkin_phikon_v2",
+    "taskId": "sepia_her2_robustness_gt450",
+    "value": 0.736827,
+    "rank": 9,
+    "source": "sepia_her2_robustness",
+    "retrievedAt": "2026-12-15T17:34:46Z",
+    "ciLower": 0.675092,
+    "ciUpper": 0.788928
+  },
+  {
+    "modelId": "owkin_phikon_v2",
+    "taskId": "sepia_her2_robustness_at2",
+    "value": 0.690808,
+    "rank": 10,
+    "source": "sepia_her2_robustness",
+    "retrievedAt": "2026-12-15T17:34:46Z",
+    "ciLower": 0.629626,
+    "ciUpper": 0.74471
+  },
+  {
+    "modelId": "owkin_phikon_v2",
+    "taskId": "sepia_her2_robustness_agreement",
+    "value": 0.798893,
+    "rank": 14,
+    "source": "sepia_her2_robustness",
+    "retrievedAt": "2026-12-15T17:34:46Z",
+    "ciLower": 0.761773,
+    "ciUpper": 0.831404
+  },
+  {
+    "modelId": "owkin_phikon_v2",
+    "taskId": "sepia_her2_robustness_retrieval",
+    "value": 0.168475,
+    "rank": 18,
+    "source": "sepia_her2_robustness",
+    "retrievedAt": "2026-12-15T17:34:46Z"
+  },
+  {
+    "modelId": "bioptimus_h_optimus_1",
+    "taskId": "sepia_her2_robustness_gt450",
+    "value": 0.547089,
+    "rank": 17,
+    "source": "sepia_her2_robustness",
+    "retrievedAt": "2026-12-15T17:34:46Z",
+    "ciLower": 0.468416,
+    "ciUpper": 0.624538
+  },
+  {
+    "modelId": "bioptimus_h_optimus_1",
+    "taskId": "sepia_her2_robustness_at2",
+    "value": 0.54173,
+    "rank": 16,
+    "source": "sepia_her2_robustness",
+    "retrievedAt": "2026-12-15T17:34:46Z",
+    "ciLower": 0.465157,
+    "ciUpper": 0.617018
+  },
+  {
+    "modelId": "bioptimus_h_optimus_1",
+    "taskId": "sepia_her2_robustness_agreement",
+    "value": 0.814481,
+    "rank": 12,
+    "source": "sepia_her2_robustness",
+    "retrievedAt": "2026-12-15T17:34:46Z",
+    "ciLower": 0.786859,
+    "ciUpper": 0.838429
+  },
+  {
+    "modelId": "bioptimus_h_optimus_1",
+    "taskId": "sepia_her2_robustness_retrieval",
+    "value": 0.505297,
+    "rank": 8,
+    "source": "sepia_her2_robustness",
+    "retrievedAt": "2026-12-15T17:34:46Z"
+  },
+  {
+    "modelId": "prism_omni_large",
+    "taskId": "sepia_her2_robustness_gt450",
+    "value": 0.630599,
+    "rank": 13,
+    "source": "sepia_her2_robustness",
+    "retrievedAt": "2026-12-15T17:34:46Z",
+    "ciLower": 0.566643,
+    "ciUpper": 0.69113
+  },
+  {
+    "modelId": "prism_omni_large",
+    "taskId": "sepia_her2_robustness_at2",
+    "value": 0.481968,
+    "rank": 20,
+    "source": "sepia_her2_robustness",
+    "retrievedAt": "2026-12-15T17:34:46Z",
+    "ciLower": 0.40696,
+    "ciUpper": 0.553807
+  },
+  {
+    "modelId": "prism_omni_large",
+    "taskId": "sepia_her2_robustness_agreement",
+    "value": 0.737591,
+    "rank": 20,
+    "source": "sepia_her2_robustness",
+    "retrievedAt": "2026-12-15T17:34:46Z",
+    "ciLower": 0.695541,
+    "ciUpper": 0.776448
+  },
+  {
+    "modelId": "prism_omni_large",
+    "taskId": "sepia_her2_robustness_retrieval",
+    "value": 0.603089,
+    "rank": 4,
+    "source": "sepia_her2_robustness",
+    "retrievedAt": "2026-12-15T17:34:46Z"
+  },
+  {
+    "modelId": "bioptimus_h0_mini",
+    "taskId": "sepia_her2_robustness_gt450",
+    "value": 0.252061,
+    "rank": 22,
+    "source": "sepia_her2_robustness",
+    "retrievedAt": "2026-12-15T17:34:46Z",
+    "ciLower": 0.154879,
+    "ciUpper": 0.350146
+  },
+  {
+    "modelId": "bioptimus_h0_mini",
+    "taskId": "sepia_her2_robustness_at2",
+    "value": 0.232288,
+    "rank": 22,
+    "source": "sepia_her2_robustness",
+    "retrievedAt": "2026-12-15T17:34:46Z",
+    "ciLower": 0.137645,
+    "ciUpper": 0.328653
+  },
+  {
+    "modelId": "bioptimus_h0_mini",
+    "taskId": "sepia_her2_robustness_agreement",
+    "value": 0.844003,
+    "rank": 10,
+    "source": "sepia_her2_robustness",
+    "retrievedAt": "2026-12-15T17:34:46Z",
+    "ciLower": 0.812488,
+    "ciUpper": 0.872008
+  },
+  {
+    "modelId": "bioptimus_h0_mini",
+    "taskId": "sepia_her2_robustness_retrieval",
+    "value": 0.55949,
+    "rank": 5,
+    "source": "sepia_her2_robustness",
+    "retrievedAt": "2026-12-15T17:34:46Z"
+  },
+  {
+    "modelId": "kaiko_ai_midnight_12k",
+    "taskId": "sepia_her2_robustness_gt450",
+    "value": 0.703509,
+    "rank": 11,
+    "source": "sepia_her2_robustness",
+    "retrievedAt": "2026-12-15T17:34:46Z",
+    "ciLower": 0.642343,
+    "ciUpper": 0.756957
+  },
+  {
+    "modelId": "kaiko_ai_midnight_12k",
+    "taskId": "sepia_her2_robustness_at2",
+    "value": 0.597327,
+    "rank": 15,
+    "source": "sepia_her2_robustness",
+    "retrievedAt": "2026-12-15T17:34:46Z",
+    "ciLower": 0.53624,
+    "ciUpper": 0.653477
+  },
+  {
+    "modelId": "kaiko_ai_midnight_12k",
+    "taskId": "sepia_her2_robustness_agreement",
+    "value": 0.794463,
+    "rank": 15,
+    "source": "sepia_her2_robustness",
+    "retrievedAt": "2026-12-15T17:34:46Z",
+    "ciLower": 0.761226,
+    "ciUpper": 0.822449
+  },
+  {
+    "modelId": "kaiko_ai_midnight_12k",
+    "taskId": "sepia_her2_robustness_retrieval",
+    "value": 0.115853,
+    "rank": 19,
+    "source": "sepia_her2_robustness",
+    "retrievedAt": "2026-12-15T17:34:46Z"
+  },
+  {
+    "modelId": "mahmood_lab_uni",
+    "taskId": "sepia_her2_robustness_gt450",
+    "value": 0.597306,
+    "rank": 15,
+    "source": "sepia_her2_robustness",
+    "retrievedAt": "2026-12-15T17:34:46Z",
+    "ciLower": 0.530543,
+    "ciUpper": 0.660055
+  },
+  {
+    "modelId": "mahmood_lab_uni",
+    "taskId": "sepia_her2_robustness_at2",
+    "value": 0.529108,
+    "rank": 18,
+    "source": "sepia_her2_robustness",
+    "retrievedAt": "2026-12-15T17:34:46Z",
+    "ciLower": 0.455167,
+    "ciUpper": 0.602709
+  },
+  {
+    "modelId": "mahmood_lab_uni",
+    "taskId": "sepia_her2_robustness_agreement",
+    "value": 0.794267,
+    "rank": 16,
+    "source": "sepia_her2_robustness",
+    "retrievedAt": "2026-12-15T17:34:46Z",
+    "ciLower": 0.76004,
+    "ciUpper": 0.826761
+  },
+  {
+    "modelId": "mahmood_lab_uni",
+    "taskId": "sepia_her2_robustness_retrieval",
+    "value": 0.280279,
+    "rank": 14,
+    "source": "sepia_her2_robustness",
+    "retrievedAt": "2026-12-15T17:34:46Z"
+  },
+  {
+    "modelId": "bioptimus_h_optimus_0",
+    "taskId": "sepia_her2_robustness_gt450",
+    "value": 0.300533,
+    "rank": 21,
+    "source": "sepia_her2_robustness",
+    "retrievedAt": "2026-12-15T17:34:46Z",
+    "ciLower": 0.210846,
+    "ciUpper": 0.388581
+  },
+  {
+    "modelId": "bioptimus_h_optimus_0",
+    "taskId": "sepia_her2_robustness_at2",
+    "value": 0.250244,
+    "rank": 21,
+    "source": "sepia_her2_robustness",
+    "retrievedAt": "2026-12-15T17:34:46Z",
+    "ciLower": 0.165799,
+    "ciUpper": 0.332997
+  },
+  {
+    "modelId": "bioptimus_h_optimus_0",
+    "taskId": "sepia_her2_robustness_agreement",
+    "value": 0.800761,
+    "rank": 13,
+    "source": "sepia_her2_robustness",
+    "retrievedAt": "2026-12-15T17:34:46Z",
+    "ciLower": 0.770874,
+    "ciUpper": 0.827327
+  },
+  {
+    "modelId": "bioptimus_h_optimus_0",
+    "taskId": "sepia_her2_robustness_retrieval",
+    "value": 0.420986,
+    "rank": 9,
+    "source": "sepia_her2_robustness",
+    "retrievedAt": "2026-12-15T17:34:46Z"
+  },
+  {
+    "modelId": "paige_ai_virchow",
+    "taskId": "sepia_her2_robustness_gt450",
+    "value": 0.59185,
+    "rank": 16,
+    "source": "sepia_her2_robustness",
+    "retrievedAt": "2026-12-15T17:34:46Z",
+    "ciLower": 0.525649,
+    "ciUpper": 0.653627
+  },
+  {
+    "modelId": "paige_ai_virchow",
+    "taskId": "sepia_her2_robustness_at2",
+    "value": 0.611353,
+    "rank": 12,
+    "source": "sepia_her2_robustness",
+    "retrievedAt": "2026-12-15T17:34:46Z",
+    "ciLower": 0.548078,
+    "ciUpper": 0.671659
+  },
+  {
+    "modelId": "paige_ai_virchow",
+    "taskId": "sepia_her2_robustness_agreement",
+    "value": 0.793819,
+    "rank": 17,
+    "source": "sepia_her2_robustness",
+    "retrievedAt": "2026-12-15T17:34:46Z",
+    "ciLower": 0.759681,
+    "ciUpper": 0.823513
+  },
+  {
+    "modelId": "paige_ai_virchow",
+    "taskId": "sepia_her2_robustness_retrieval",
+    "value": 0.095727,
+    "rank": 20,
+    "source": "sepia_her2_robustness",
+    "retrievedAt": "2026-12-15T17:34:46Z"
+  },
+  {
+    "modelId": "hust_stainnet_base",
+    "taskId": "sepia_her2_robustness_gt450",
+    "value": 0.513253,
+    "rank": 20,
+    "source": "sepia_her2_robustness",
+    "retrievedAt": "2026-12-15T17:34:46Z",
+    "ciLower": 0.456923,
+    "ciUpper": 0.568656
+  },
+  {
+    "modelId": "hust_stainnet_base",
+    "taskId": "sepia_her2_robustness_at2",
+    "value": 0.605632,
+    "rank": 13,
+    "source": "sepia_her2_robustness",
+    "retrievedAt": "2026-12-15T17:34:46Z",
+    "ciLower": 0.547878,
+    "ciUpper": 0.657126
+  },
+  {
+    "modelId": "hust_stainnet_base",
+    "taskId": "sepia_her2_robustness_agreement",
+    "value": 0.698518,
+    "rank": 21,
+    "source": "sepia_her2_robustness",
+    "retrievedAt": "2026-12-15T17:34:46Z",
+    "ciLower": 0.658925,
+    "ciUpper": 0.733672
+  },
+  {
+    "modelId": "hust_stainnet_base",
+    "taskId": "sepia_her2_robustness_retrieval",
+    "value": 0.296653,
+    "rank": 13,
+    "source": "sepia_her2_robustness",
+    "retrievedAt": "2026-12-15T17:34:46Z"
+  },
+  {
+    "modelId": "hkust_gpfm",
+    "taskId": "sepia_her2_robustness_gt450",
+    "value": 0.606264,
+    "rank": 14,
+    "source": "sepia_her2_robustness",
+    "retrievedAt": "2026-12-15T17:34:46Z",
+    "ciLower": 0.532448,
+    "ciUpper": 0.674503
+  },
+  {
+    "modelId": "hkust_gpfm",
+    "taskId": "sepia_her2_robustness_at2",
+    "value": 0.501791,
+    "rank": 19,
+    "source": "sepia_her2_robustness",
+    "retrievedAt": "2026-12-15T17:34:46Z",
+    "ciLower": 0.416585,
+    "ciUpper": 0.583908
+  },
+  {
+    "modelId": "hkust_gpfm",
+    "taskId": "sepia_her2_robustness_agreement",
+    "value": 0.747899,
+    "rank": 19,
+    "source": "sepia_her2_robustness",
+    "retrievedAt": "2026-12-15T17:34:46Z",
+    "ciLower": 0.709257,
+    "ciUpper": 0.783971
+  },
+  {
+    "modelId": "hkust_gpfm",
+    "taskId": "sepia_her2_robustness_retrieval",
+    "value": 0.205139,
+    "rank": 17,
+    "source": "sepia_her2_robustness",
+    "retrievedAt": "2026-12-15T17:34:46Z"
+  },
+  {
+    "modelId": "kaiko_ai_vit_b_8",
+    "taskId": "sepia_her2_robustness_gt450",
+    "value": 0.544257,
+    "rank": 18,
+    "source": "sepia_her2_robustness",
+    "retrievedAt": "2026-12-15T17:34:46Z",
+    "ciLower": 0.486674,
+    "ciUpper": 0.599125
+  },
+  {
+    "modelId": "kaiko_ai_vit_b_8",
+    "taskId": "sepia_her2_robustness_at2",
+    "value": 0.605478,
+    "rank": 14,
+    "source": "sepia_her2_robustness",
+    "retrievedAt": "2026-12-15T17:34:46Z",
+    "ciLower": 0.550939,
+    "ciUpper": 0.656374
+  },
+  {
+    "modelId": "kaiko_ai_vit_b_8",
+    "taskId": "sepia_her2_robustness_agreement",
+    "value": 0.690169,
+    "rank": 22,
+    "source": "sepia_her2_robustness",
+    "retrievedAt": "2026-12-15T17:34:46Z",
+    "ciLower": 0.648812,
+    "ciUpper": 0.72753
+  },
+  {
+    "modelId": "kaiko_ai_vit_b_8",
+    "taskId": "sepia_her2_robustness_retrieval",
+    "value": 0.074672,
+    "rank": 21,
+    "source": "sepia_her2_robustness",
+    "retrievedAt": "2026-12-15T17:34:46Z"
+  },
+  {
+    "modelId": "genbio_ai_genbio_pathfm",
+    "taskId": "sepia_her2_robustness_aggregate",
+    "value": 3.5,
+    "source": "sepia_her2_robustness",
+    "displayRank": 1
+  },
+  {
+    "modelId": "aignostics_rudolfv_2",
+    "taskId": "sepia_her2_robustness_aggregate",
+    "value": 4.5,
+    "source": "sepia_her2_robustness",
+    "displayRank": 2
+  },
+  {
+    "modelId": "paige_ai_virchow2",
+    "taskId": "sepia_her2_robustness_aggregate",
+    "value": 5.5,
+    "source": "sepia_her2_robustness",
+    "displayRank": 3
+  },
+  {
+    "modelId": "waiv_squall",
+    "taskId": "sepia_her2_robustness_aggregate",
+    "value": 6.5,
+    "source": "sepia_her2_robustness",
+    "displayRank": 4
+  },
+  {
+    "modelId": "octopath_nemo_open",
+    "taskId": "sepia_her2_robustness_aggregate",
+    "value": 6.5,
+    "source": "sepia_her2_robustness",
+    "displayRank": 5
+  },
+  {
+    "modelId": "tum_pathryoshka_b",
+    "taskId": "sepia_her2_robustness_aggregate",
+    "value": 7.0,
+    "source": "sepia_her2_robustness",
+    "displayRank": 6
+  },
+  {
+    "modelId": "mahmood_lab_conch_1_5",
+    "taskId": "sepia_her2_robustness_aggregate",
+    "value": 7.75,
+    "source": "sepia_her2_robustness",
+    "displayRank": 7
+  },
+  {
+    "modelId": "microsoft_prov_gigapath",
+    "taskId": "sepia_her2_robustness_aggregate",
+    "value": 9.25,
+    "source": "sepia_her2_robustness",
+    "displayRank": 8
+  },
+  {
+    "modelId": "mahmood_lab_uni2",
+    "taskId": "sepia_her2_robustness_aggregate",
+    "value": 9.75,
+    "source": "sepia_her2_robustness",
+    "displayRank": 9
+  },
+  {
+    "modelId": "slideflow_mettle_1",
+    "taskId": "sepia_her2_robustness_aggregate",
+    "value": 10.75,
+    "source": "sepia_her2_robustness",
+    "displayRank": 10
+  },
+  {
+    "modelId": "hist_ai_hibou_l",
+    "taskId": "sepia_her2_robustness_aggregate",
+    "value": 11.25,
+    "source": "sepia_her2_robustness",
+    "displayRank": 11
+  },
+  {
+    "modelId": "owkin_phikon_v2",
+    "taskId": "sepia_her2_robustness_aggregate",
+    "value": 12.75,
+    "source": "sepia_her2_robustness",
+    "displayRank": 12
+  },
+  {
+    "modelId": "bioptimus_h_optimus_1",
+    "taskId": "sepia_her2_robustness_aggregate",
+    "value": 13.25,
+    "source": "sepia_her2_robustness",
+    "displayRank": 13
+  },
+  {
+    "modelId": "prism_omni_large",
+    "taskId": "sepia_her2_robustness_aggregate",
+    "value": 14.25,
+    "source": "sepia_her2_robustness",
+    "displayRank": 14
+  },
+  {
+    "modelId": "bioptimus_h0_mini",
+    "taskId": "sepia_her2_robustness_aggregate",
+    "value": 14.75,
+    "source": "sepia_her2_robustness",
+    "displayRank": 15
+  },
+  {
+    "modelId": "kaiko_ai_midnight_12k",
+    "taskId": "sepia_her2_robustness_aggregate",
+    "value": 15.0,
+    "source": "sepia_her2_robustness",
+    "displayRank": 16
+  },
+  {
+    "modelId": "mahmood_lab_uni",
+    "taskId": "sepia_her2_robustness_aggregate",
+    "value": 15.75,
+    "source": "sepia_her2_robustness",
+    "displayRank": 17
+  },
+  {
+    "modelId": "bioptimus_h_optimus_0",
+    "taskId": "sepia_her2_robustness_aggregate",
+    "value": 16.0,
+    "source": "sepia_her2_robustness",
+    "displayRank": 18
+  },
+  {
+    "modelId": "paige_ai_virchow",
+    "taskId": "sepia_her2_robustness_aggregate",
+    "value": 16.25,
+    "source": "sepia_her2_robustness",
+    "displayRank": 19
+  },
+  {
+    "modelId": "hust_stainnet_base",
+    "taskId": "sepia_her2_robustness_aggregate",
+    "value": 16.75,
+    "source": "sepia_her2_robustness",
+    "displayRank": 20
+  },
+  {
+    "modelId": "hkust_gpfm",
+    "taskId": "sepia_her2_robustness_aggregate",
+    "value": 17.25,
+    "source": "sepia_her2_robustness",
+    "displayRank": 21
+  },
+  {
+    "modelId": "kaiko_ai_vit_b_8",
+    "taskId": "sepia_her2_robustness_aggregate",
+    "value": 18.75,
+    "source": "sepia_her2_robustness",
+    "displayRank": 22
   }
 ]

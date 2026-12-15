@@ -142,7 +142,18 @@
       "checkedAt": "2026-12-15",
       "models": 22,
       "resultRows": 506,
-      "note": "Added after this audit, on 2026-12-15, from the official leaderboard data files at commit b947fde: 22 models on 22 IHC evaluation columns (484 scores with 95% bootstrap intervals) plus 22 official mean-rank rows. Per-column ranks recomputed from the scores reproduce every published mean rank. The HER2 cross-scanner robustness sub-panel is not ingested."
+      "note": "Added after this audit, on 2026-12-15, from the official leaderboard data files at commit b947fde: 22 models on 22 IHC evaluation columns (484 scores with 95% bootstrap intervals) plus 22 official mean-rank rows. Per-column ranks recomputed from the scores reproduce every published mean rank. The HER2 cross-scanner robustness board is audited separately as sepia_her2_robustness."
+    },
+    {
+      "id": "sepia_her2_robustness",
+      "sourceUrl": "https://github.com/wearewaiv/sepia/blob/main/docs/leaderboard/data/her2_robustness.csv",
+      "sourceKind": "repository",
+      "linkStatus": 200,
+      "status": "verified",
+      "checkedAt": "2026-12-15",
+      "models": 22,
+      "resultRows": 110,
+      "note": "Added after this audit, on 2026-12-15, from her2_robustness.csv at commit b947fde: 22 models on four equally weighted metrics (88 scores, 66 with 95% bootstrap intervals) plus 22 official mean-rank rows. Component ranks, mean ranks and board order recomputed from the values match the published ones. The GT450 and AT2 grading columns equal the main Sepia board's, values and intervals."
     }
   ],
   "artifacts": [
@@ -289,6 +300,12 @@
       "url": "https://raw.githubusercontent.com/wearewaiv/sepia/main/docs/leaderboard/data/test_intervals.csv",
       "sha256": "0aa0395a25a19868e16bb0fcc256a69679bdc864667f8775379cdb2de712e93e",
       "bytes": 66322
+    },
+    {
+      "id": "sepia_her2_robustness",
+      "url": "https://raw.githubusercontent.com/wearewaiv/sepia/main/docs/leaderboard/data/her2_robustness.csv",
+      "sha256": "aff6d0f07694a21889e3299e7d91d5e576865c8f8890ae22e099bff91af11b35",
+      "bytes": 5704
     },
     {
       "id": "stamp",

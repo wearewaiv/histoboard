@@ -1106,7 +1106,7 @@
       "https://huggingface.co/slideflow-labs/mettle-1",
       "https://huggingface.co/api/models/slideflow-labs/mettle-1"
     ],
-    "notes": "Public results use the 3,072-dimensional refined CLS + mean-patch representation, except Sepia, which scores the 1,536-dimensional refined CLS alone. This checkpoint is distinct from Mettle 1.5. PathoROB informed development/checkpoint selection; the CRoMa source flags benchmark selection. CC BY-NC-ND 4.0. Catalog date uses the Hub creation month (2026-07-30); benchmark evidence was checked in December 2026.",
+    "notes": "Public results use the 3,072-dimensional refined CLS + mean-patch representation. This checkpoint is distinct from Mettle 1.5. PathoROB informed development/checkpoint selection; the CRoMa source flags benchmark selection. CC BY-NC-ND 4.0. Catalog date uses the Hub creation month (2026-07-30); benchmark evidence was checked in December 2026.",
     "domain": "pathology"
   },
   {

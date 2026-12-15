@@ -157,6 +157,7 @@ const METRIC_DISPLAY_NAMES: Record<string, string> = {
   dice: "Dice",
   pearson: "Pearson",
   spearman: "Spearman",
+  "recall@1": "Recall@1",
   accuracy: "Accuracy",
   ece: "ECE",
   success_rate: "Success Rate",

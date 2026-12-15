@@ -78,7 +78,8 @@ export default function HomePage() {
             <Link href={`/benchmarks/${benchmark.id}`} className="hover:text-primary">{benchmark.shortName} ↗</Link>
             {(benchmark.id === "pathorob" ||
               benchmark.id === "plism" ||
-              benchmark.id === "croma") && (
+              benchmark.id === "croma" ||
+              benchmark.id === "sepia_her2_robustness") && (
               <span className="ml-1 text-[10px]">(robustness)</span>
             )}
             {benchmark.id === "sepia" && (

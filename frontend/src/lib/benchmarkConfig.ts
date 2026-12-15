@@ -44,6 +44,7 @@ export const BENCHMARK_REFS: BenchmarkRef[] = [
   { id: "pfm_densebench", name: "PFM-DenseBench", scoreHigherIsBetter: false },
   { id: "bc_survival_gustafsson", name: "BC Survival" },
   { id: "sepia", name: "Sepia", scoreHigherIsBetter: false },
+  { id: "sepia_her2_robustness", name: "Sepia HER2 Robustness", scoreHigherIsBetter: false },
 ];
 
 // =============================================================================

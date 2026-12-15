@@ -4,8 +4,11 @@ Update Sepia data from the official GitHub repository.
 
 Sepia (https://github.com/wearewaiv/sepia) evaluates frozen pathology
 foundation models on immunohistochemistry (IHC). Its leaderboard page
-(https://wearewaiv.github.io/sepia/leaderboard/) is rendered from four files
-that `docs/leaderboard/build_data.py` writes from the per-run result files:
+(https://wearewaiv.github.io/sepia/leaderboard/) holds two independent boards,
+imported here as two Histoboard benchmarks.
+
+1. The main board ("sepia") is rendered from four files that
+`docs/leaderboard/build_data.py` writes from the per-run result files:
 
   docs/leaderboard/data/
   - models.json         → the roster and each model's official mean rank
@@ -29,9 +32,21 @@ ordered by the unweighted mean of those ranks. The ranks are recomputed here
 and must reproduce the published `averageRank` of every model, otherwise
 nothing is written.
 
+2. The HER2 cross-scanner robustness board ("sepia_her2_robustness") is one
+file, written by `docs/leaderboard/build_her2_robustness.py`:
+
+  - her2_robustness.csv → four metrics per model on TUM-HER2-TwoScans (200
+                          HER2 slides scanned on a Leica Aperio GT450 and an
+                          AT2), their ranks, the mean rank and the board order
+
+Its four metrics are equally weighted: HER2 grading QWK against the reference
+grade on each scanner, QWK agreement between the predictions on the two scans,
+and own-slide tile retrieval Recall@1. The grading columns are the main board's
+TUM-HER2 GT450 and AT2 columns; upstream counts them in both rankings. The
+component ranks, the mean rank and the board order (rank sum, then mean raw
+value, then id) are recomputed and must match the published ones.
+
 Not ingested:
-  - the HER2 cross-scanner robustness sub-panel (`her2_robustness.csv`), which
-    is a separate analysis and not part of the ranking;
   - the composite score and the per-task-family ranks (`rankings.json`), which
     Histoboard derives from the per-column ranks when the table is filtered;
   - the ~100 secondary metrics stored with each run.
@@ -76,6 +91,10 @@ SOURCES = {
         f"{RAW_BASE}/test_intervals.csv",
         f"{PAGES_BASE}/test_intervals.csv",
     ],
+    "her2_robustness.csv": [
+        f"{RAW_BASE}/her2_robustness.csv",
+        f"{PAGES_BASE}/her2_robustness.csv",
+    ],
 }
 
 BENCHMARK_ID = "sepia"
@@ -83,6 +102,10 @@ BENCHMARK_ID = "sepia"
 # Virtual task holding the official mean rank. Deliberately absent from
 # tasks.json so it never shows up as a column or inflates taskCount.
 AGGREGATE_TASK_ID = "sepia_aggregate"
+
+# The HER2 cross-scanner robustness board is a benchmark of its own.
+ROBUSTNESS_BENCHMARK_ID = "sepia_her2_robustness"
+ROBUSTNESS_AGGREGATE_TASK_ID = "sepia_her2_robustness_aggregate"
 
 # ---------------------------------------------------------------------------
 # Task families: upstream `taskType` → the name used in the Sepia paper
@@ -326,6 +349,43 @@ MODEL_KEY_MAP = {
 
 # Encoders present upstream that are intentionally not ingested.
 SKIPPED_MODELS: dict[str, str] = {}
+
+# ---------------------------------------------------------------------------
+# HER2 cross-scanner robustness: the four equally weighted metrics, keyed by
+# their column in her2_robustness.csv and listed in the board's column order.
+# All are higher-is-better. `interval` tells whether upstream publishes a
+# confidence interval (`<column>_low` / `<column>_high`).
+# ---------------------------------------------------------------------------
+ROBUSTNESS_TASK_DEFS = {
+    "gt450_qwk": {
+        "id": "sepia_her2_robustness_gt450",
+        "name": "TUM-HER2 GT450",
+        "category": "HER2 grading",
+        "metric": "qwk",
+        "interval": True,
+    },
+    "at2_qwk": {
+        "id": "sepia_her2_robustness_at2",
+        "name": "TUM-HER2 AT2",
+        "category": "HER2 grading",
+        "metric": "qwk",
+        "interval": True,
+    },
+    "agreement_qwk": {
+        "id": "sepia_her2_robustness_agreement",
+        "name": "Cross-scanner agreement",
+        "category": "Prediction agreement",
+        "metric": "qwk",
+        "interval": True,
+    },
+    "global_r1": {
+        "id": "sepia_her2_robustness_retrieval",
+        "name": "Own-slide retrieval",
+        "category": "Tile retrieval",
+        "metric": "recall@1",
+        "interval": False,
+    },
+}
 
 
 class SourceError(Exception):
@@ -578,6 +638,181 @@ def build(
     return tasks, entries, aggregate_entries, notes
 
 
+def build_robustness(
+    rows: list[dict], retrieved_at: str
+) -> tuple[list[dict], list[dict], list[dict], list[str]]:
+    """Turn her2_robustness.csv into (tasks, entries, aggregate rows, notes).
+
+    The aggregate rows come back in the board's order. Raises SourceError when
+    the published ranks or order cannot be reproduced from the values.
+    """
+    notes: list[str] = []
+    if not rows:
+        raise SourceError("her2_robustness.csv has no rows")
+
+    components = list(ROBUSTNESS_TASK_DEFS)
+    published = {
+        column[: -len("_rank")]
+        for column in rows[0]
+        if column.endswith("_rank") and column not in ("mean_rank", "display_rank")
+    }
+    if published != set(components):
+        raise SourceError(
+            f"robustness metrics changed upstream: {sorted(published)} instead of "
+            f"{sorted(components)}: review ROBUSTNESS_TASK_DEFS"
+        )
+
+    by_model = {row["model_id"]: row for row in rows}
+    if len(by_model) != len(rows):
+        raise SourceError("duplicate model in her2_robustness.csv")
+    values = {
+        model_id: {c: float(row[c]) for c in components}
+        for model_id, row in by_model.items()
+    }
+
+    # -- Ranks, mean rank and order, as upstream computes them --------------
+    ranks = {
+        c: average_ranks({model_id: values[model_id][c] for model_id in values})
+        for c in components
+    }
+    rank_sum = {m: sum(ranks[c][m] for c in components) for m in values}
+    mean_raw = {
+        m: round(sum(values[m].values()) / len(components), 4) for m in values
+    }
+    for model_id, row in by_model.items():
+        for c in components:
+            if float(row[f"{c}_rank"]) != ranks[c][model_id]:
+                raise SourceError(
+                    f"recomputed {c} rank of {model_id} ({ranks[c][model_id]}) "
+                    f"differs from the published one ({row[f'{c}_rank']})"
+                )
+        if abs(float(row["mean_rank"]) - rank_sum[model_id] / len(components)) > 1e-9:
+            raise SourceError(
+                f"recomputed robustness mean rank of {model_id} "
+                f"({rank_sum[model_id] / len(components)}) differs from the "
+                f"published one ({row['mean_rank']})"
+            )
+    order = sorted(values, key=lambda m: (rank_sum[m], -mean_raw[m], m))
+    published_order = sorted(by_model, key=lambda m: int(by_model[m]["display_rank"]))
+    if order != published_order:
+        raise SourceError("recomputed robustness board order differs from display_rank")
+
+    # -- Tasks ---------------------------------------------------------------
+    tasks = [
+        {
+            "id": definition["id"],
+            "benchmarkId": ROBUSTNESS_BENCHMARK_ID,
+            "name": definition["name"],
+            "category": definition["category"],
+            "organ": "breast",
+            "metric": definition["metric"],
+            "marker": "HER2",
+        }
+        for definition in ROBUSTNESS_TASK_DEFS.values()
+    ]
+
+    # -- Entries, in board order --------------------------------------------
+    entries: list[dict] = []
+    aggregate_entries: list[dict] = []
+    for model_id in order:
+        hid = MODEL_KEY_MAP.get(model_id)
+        if hid is None:
+            reason = SKIPPED_MODELS.get(model_id, "not mapped: add it to MODEL_KEY_MAP")
+            notes.append(f"skipping {model_id} on the robustness board ({reason})")
+            continue
+        row = by_model[model_id]
+        for c, definition in ROBUSTNESS_TASK_DEFS.items():
+            entry = {
+                "modelId": hid,
+                "taskId": definition["id"],
+                "value": rounded(values[model_id][c]),
+                "rank": as_rank(ranks[c][model_id]),
+                "source": ROBUSTNESS_BENCHMARK_ID,
+                "retrievedAt": retrieved_at,
+            }
+            if definition["interval"]:
+                entry["ciLower"] = rounded(float(row[f"{c}_low"]))
+                entry["ciUpper"] = rounded(float(row[f"{c}_high"]))
+            entries.append(entry)
+        aggregate_entries.append(
+            {
+                "modelId": hid,
+                "taskId": ROBUSTNESS_AGGREGATE_TASK_ID,
+                "value": float(row["mean_rank"]),
+                "source": ROBUSTNESS_BENCHMARK_ID,
+                # Position on the official board: ties in mean rank are broken
+                # by the mean of the four raw values.
+                "displayRank": int(row["display_rank"]),
+            }
+        )
+
+    return tasks, entries, aggregate_entries, notes
+
+
+def grading_mismatches(results: list[dict], robustness_rows: list[dict]) -> list[str]:
+    """Models whose GT450 / AT2 QWK differs between the two upstream files.
+
+    The robustness board reuses the main board's two TUM-HER2 columns, so the
+    files should agree. A difference is reported, not fatal: each board is
+    imported from its own file.
+    """
+    shared = {"gt450_qwk": "her2_scanner_gt450", "at2_qwk": "her2_scanner_at2"}
+    main = {(r["modelId"], r["datasetId"]): r["value"] for r in results}
+    return sorted(
+        {
+            row["model_id"]
+            for row in robustness_rows
+            for column, dataset_id in shared.items()
+            if (row["model_id"], dataset_id) in main
+            and abs(float(row[column]) - float(main[(row["model_id"], dataset_id)])) > 1e-9
+        }
+    )
+
+
+def merge_benchmark(
+    benchmark_id: str,
+    stored: dict[str, list | dict],
+    tasks: list[dict],
+    entries: list[dict],
+    aggregate_entries: list[dict],
+    ranking_order: list[dict] | None = None,
+) -> None:
+    """Replace one benchmark's tasks, results and rankings in the loaded data.
+
+    `ranking_order` lists the mean-rank rows in the order rankings.json should
+    keep them (default: as given).
+    """
+    stored["tasks"] = splice_in_place(
+        stored["tasks"], lambda t: t.get("benchmarkId") == benchmark_id, tasks
+    )
+    keep_unchanged_timestamps(
+        entries, [r for r in stored["results"] if r.get("source") == benchmark_id]
+    )
+    stored["results"] = splice_in_place(
+        stored["results"],
+        lambda r: r.get("source") == benchmark_id,
+        entries + aggregate_entries,
+    )
+    # `avgScore` carries the official mean rank so the shared ranking helper
+    # (scoreHigherIsBetter: false for both boards) reproduces the published
+    # order. The helper keeps insertion order among equal mean ranks.
+    task_count: dict[str, int] = {}
+    for entry in entries:
+        task_count[entry["modelId"]] = task_count.get(entry["modelId"], 0) + 1
+    stored["rankings"][benchmark_id] = {
+        e["modelId"]: {
+            "avgRank": round(e["value"], 2),
+            "taskCount": task_count[e["modelId"]],
+            "avgScore": round(e["value"], 2),
+        }
+        for e in (ranking_order or aggregate_entries)
+    }
+    print(
+        f"  {benchmark_id}: {len(tasks)} tasks, {len(entries)} scores, "
+        f"{len(aggregate_entries)} mean-rank rows"
+    )
+
+
 # ---------------------------------------------------------------------------
 # Main
 # ---------------------------------------------------------------------------
@@ -589,6 +824,9 @@ def main() -> int:
         datasets = json.loads(fetch_text("datasets.json"))
         results = json.loads(fetch_text("results.json"))
         intervals = list(csv.DictReader(io.StringIO(fetch_text("test_intervals.csv"))))
+        robustness_rows = list(
+            csv.DictReader(io.StringIO(fetch_text("her2_robustness.csv")))
+        )
 
         retrieved_at = (
             datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
@@ -596,6 +834,16 @@ def main() -> int:
         tasks, entries, aggregate_entries, notes = build(
             models, datasets, results, intervals, retrieved_at
         )
+        rob_tasks, rob_entries, rob_aggregate, rob_notes = build_robustness(
+            robustness_rows, retrieved_at
+        )
+        notes += rob_notes
+        mismatched = grading_mismatches(results, robustness_rows)
+        if mismatched:
+            notes.append(
+                "GT450 / AT2 QWK differs between results.json and "
+                f"her2_robustness.csv for {mismatched}"
+            )
     except (SourceError, KeyError, ValueError) as error:
         # Never write a partial panel: the stored data stays as it is and the
         # failing step surfaces the change.
@@ -605,55 +853,30 @@ def main() -> int:
 
     for note in notes:
         print(f"  Note: {note}")
-    print(
-        f"  Built {len(entries)} per-column entries and "
-        f"{len(aggregate_entries)} mean-rank rows across {len(tasks)} columns"
+
+    paths = {"tasks": TASKS_PATH, "results": RESULTS_PATH, "rankings": RANKINGS_PATH}
+    stored: dict[str, list | dict] = {}
+    for name, path in paths.items():
+        with open(path) as f:
+            stored[name] = json.load(f)
+
+    merge_benchmark(
+        BENCHMARK_ID,
+        stored,
+        tasks,
+        entries,
+        aggregate_entries,
+        ranking_order=sorted(aggregate_entries, key=lambda e: e["modelId"]),
+    )
+    # The robustness rows are already in board order, which rankings.json keeps
+    # so that models tied on mean rank stay in the official order.
+    merge_benchmark(
+        ROBUSTNESS_BENCHMARK_ID, stored, rob_tasks, rob_entries, rob_aggregate
     )
 
-    # -- tasks.json ----------------------------------------------------------
-    with open(TASKS_PATH) as f:
-        stored_tasks: list[dict] = json.load(f)
-    tasks_out = splice_in_place(
-        stored_tasks, lambda t: t.get("benchmarkId") == BENCHMARK_ID, tasks
-    )
-    with open(TASKS_PATH, "w") as f:
-        json.dump(tasks_out, f, indent=2, ensure_ascii=False)
-    print(f"  Wrote {len(tasks)} tasks to tasks.json")
-
-    # -- results.json --------------------------------------------------------
-    with open(RESULTS_PATH) as f:
-        stored_results: list[dict] = json.load(f)
-    keep_unchanged_timestamps(
-        entries, [r for r in stored_results if r.get("source") == BENCHMARK_ID]
-    )
-    results_out = splice_in_place(
-        stored_results,
-        lambda r: r.get("source") == BENCHMARK_ID,
-        entries + aggregate_entries,
-    )
-    with open(RESULTS_PATH, "w") as f:
-        json.dump(results_out, f, indent=2, ensure_ascii=False)
-    print(f"  Wrote {len(entries) + len(aggregate_entries)} entries to results.json")
-
-    # -- rankings.json -------------------------------------------------------
-    # `avgScore` carries the official mean rank so the shared ranking helper
-    # (scoreHigherIsBetter: false for "sepia") reproduces the published order.
-    with open(RANKINGS_PATH) as f:
-        rankings: dict = json.load(f)
-    column_count: dict[str, int] = {}
-    for entry in entries:
-        column_count[entry["modelId"]] = column_count.get(entry["modelId"], 0) + 1
-    rankings[BENCHMARK_ID] = {
-        e["modelId"]: {
-            "avgRank": round(e["value"], 2),
-            "taskCount": column_count[e["modelId"]],
-            "avgScore": round(e["value"], 2),
-        }
-        for e in sorted(aggregate_entries, key=lambda e: e["modelId"])
-    }
-    with open(RANKINGS_PATH, "w") as f:
-        json.dump(rankings, f, indent=2, ensure_ascii=False)
-    print(f"  Wrote {len(rankings[BENCHMARK_ID])} rankings to rankings.json")
+    for name, path in paths.items():
+        with open(path, "w") as f:
+            json.dump(stored[name], f, indent=2, ensure_ascii=False)
 
     print("Done.")
     return 0

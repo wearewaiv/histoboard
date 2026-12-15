@@ -354,7 +354,7 @@
     "url": "https://wearewaiv.github.io/sepia/leaderboard/",
     "githubUrl": "https://github.com/wearewaiv/sepia",
     "paperUrl": "https://arxiv.org/abs/2612.16520",
-    "datasetUrl": "https://wearewaiv.github.io/sepia/datasets/",
+    "datasetUrl": "https://huggingface.co/collections/wearewaiv/sepia-datasets",
     "resultsUrl": "https://github.com/wearewaiv/sepia/tree/main/docs/leaderboard/data",
     "organs": [
       "multi-organ",
@@ -368,7 +368,30 @@
     ],
     "taskCount": 22,
     "sourceCheckedAt": "2026-12-15",
-    "sourceNote": "Official Sepia repository: the leaderboard data files models.json, datasets.json, results.json and test_intervals.csv. All 22 models across 22 columns verified; per-column ranks recomputed from the scores reproduce the published mean rank of every model. Scores carry the published 95% bootstrap intervals. The HER2 cross-scanner robustness sub-panel is not ingested.",
+    "sourceNote": "Official Sepia repository: the leaderboard data files models.json, datasets.json, results.json and test_intervals.csv. All 22 models across 22 columns verified; per-column ranks recomputed from the scores reproduce the published mean rank of every model. Scores carry the published 95% bootstrap intervals. The HER2 cross-scanner robustness board is listed as a separate benchmark.",
+    "sourceKind": "repository"
+  },
+  {
+    "id": "sepia_her2_robustness",
+    "name": "Sepia HER2 Robustness",
+    "shortName": "Sepia HER2",
+    "category": [
+      "pathology",
+      "robustness",
+      "IHC"
+    ],
+    "description": "Cross-scanner robustness on immunohistochemistry, from the Sepia framework: 200 breast cancer HER2 slides scanned on a Leica Aperio GT450 and rescanned on an Aperio AT2 (TUM-HER2-TwoScans). 22 frozen pathology foundation models are ranked on four equally weighted metrics: HER2 grading against the reference grade on each scanner, agreement between a model's predictions on the two scans, and retrieval of the same tile across scanners. Models are ordered by the mean of the four ranks (lower is better).",
+    "url": "https://wearewaiv.github.io/sepia/leaderboard/",
+    "githubUrl": "https://github.com/wearewaiv/sepia",
+    "paperUrl": "https://arxiv.org/abs/2612.16520",
+    "datasetUrl": "https://wearewaiv.github.io/sepia/datasets/#her2_scanner_gt450",
+    "resultsUrl": "https://github.com/wearewaiv/sepia/blob/main/docs/leaderboard/data/her2_robustness.csv",
+    "organs": [
+      "breast"
+    ],
+    "taskCount": 4,
+    "sourceCheckedAt": "2026-12-15",
+    "sourceNote": "Official Sepia repository: her2_robustness.csv, the file behind the HER2 cross-scanner robustness board of the Sepia leaderboard. All 22 models on four metrics verified; component ranks, mean ranks and board order recomputed from the values match the published ones. The two grading columns are the TUM-HER2 GT450 and AT2 columns of the main Sepia board, which upstream counts in both rankings.",
     "sourceKind": "repository"
   }
 ]

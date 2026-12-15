@@ -27,6 +27,7 @@ import { PFMDenseBenchDetailedTable } from "@/components/tables/PFMDenseBenchDet
 import { BCGustaffssonDetailedTable } from "@/components/tables/BCGustaffssonDetailedTable";
 import { CromaDetailedTable } from "@/components/tables/CromaDetailedTable";
 import { SepiaDetailedTable } from "@/components/tables/SepiaDetailedTable";
+import { SepiaHer2RobustnessTable } from "@/components/tables/SepiaHer2RobustnessTable";
 import { ResultSources } from "@/components/tables/ResultSources";
 
 import modelsData from "@/data/models.json";
@@ -78,6 +79,7 @@ const benchmarkTableMap: Record<string, React.ComponentType<{
   bc_survival_gustafsson: BCGustaffssonDetailedTable,
   croma: CromaDetailedTable,
   sepia: SepiaDetailedTable,
+  sepia_her2_robustness: SepiaHer2RobustnessTable,
 };
 
 export function generateStaticParams() {

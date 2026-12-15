@@ -259,7 +259,15 @@ export function SepiaDetailedTable({
         >
           official leaderboard
         </a>{" "}
-        for per-dataset details and the HER2 cross-scanner robustness panel.
+        for per-dataset details. The HER2 cross-scanner robustness board is a
+        separate benchmark:{" "}
+        <Link
+          href="/benchmarks/sepia_her2_robustness"
+          className="text-primary hover:underline"
+        >
+          Sepia HER2 Robustness
+        </Link>
+        .
       </p>
 
       <div className="overflow-x-auto overflow-y-auto max-h-[65vh] border rounded-lg">

@@ -27,6 +27,12 @@ const NEWS: NewsItem[] = [
         ],
       },
       {
+        text: "Added Sepia HER2 Robustness, Sepia's cross-scanner robustness board, as a separate robustness benchmark: 22 models on 200 HER2 slides scanned on two Leica scanners (GT450 and AT2), ranked on HER2 grading on each scanner, agreement between the two predictions, and tile retrieval across scanners. Check the leaderboard on",
+        links: [
+          { label: "Sepia HER2 Robustness", href: "/benchmarks/sepia_her2_robustness" },
+        ],
+      },
+      {
         text: "Added Squall (Waiv) and Pathryoshka-B (Technical University of Munich), both evaluated on Sepia. Nemo-Open, StainNet-Base and OMNI-L receive their first benchmark results. Check the models on",
         links: [
           { label: "Squall", href: "/models/waiv_squall", suffix: " and" },

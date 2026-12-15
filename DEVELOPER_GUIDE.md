@@ -531,7 +531,7 @@ Key model distinctions:
   appears in PathoROB (official mean 0.931) and THUNDER (official rank sum 49,
   added upstream on 2026-12-02). Neither appears in HEST or EVA. Sepia’s
   `mettle` is Mettle 1 (it loads `slideflow-labs/Mettle`, which redirects to
-  `mettle-1`) and scores the 1,536-dimensional refined CLS alone.
+  `mettle-1`).
 - Nemo-Open is the specialized, fine-tuned UNI2-h encoder extracted from its
   RF-DETR checkpoint, excluding detector heads. No benchmark scores are inferred:
   its only rows come from the official Sepia repository.
@@ -547,9 +547,19 @@ average rank) and their unweighted mean must reproduce the published
 `averageRank` of every model, which is stored in a virtual `sepia_aggregate` row.
 The importer writes nothing if a column, a primary metric or a mean rank no
 longer matches; an unmapped upstream model is reported and skipped. External
-test sets carry `externalOf`. The HER2 cross-scanner robustness sub-panel is not
-ingested. Sepia is maintained by Waiv, which also develops Squall, the model
-ranked first on it.
+test sets carry `externalOf`. Sepia is maintained by Waiv, which also develops
+Squall, the model ranked first on it.
+
+The same importer writes a second, independent benchmark, `sepia_her2_robustness`,
+from `her2_robustness.csv`: the HER2 cross-scanner robustness board (four equally
+weighted metrics on TUM-HER2-TwoScans). Its two grading columns are the main
+board’s TUM-HER2 GT450 and AT2 columns, which upstream counts in both rankings;
+Histoboard stores them under both benchmarks. Component ranks, the mean rank and
+the board order (rank sum, then the mean of the four values, then id) are
+recomputed and must match the published ones. `rankings.json` keeps that board
+order, so models tied on mean rank share a rank and stay in the official order;
+the table sorts on the `displayRank` stored in the `sepia_her2_robustness_aggregate`
+row. If either board fails its checks, neither is written.
 
 Display metrics to at most four decimal places when sources expose more precision;
 retain shorter published rounding (e.g. EVA, Sinai and BC Survival: three decimals).
@@ -573,7 +583,8 @@ CSV export uses the displayed data.
 
 `scalingLaws.ts` requires complete task coverage for each selected benchmark, or
 its official aggregate, and a known parameter count. THUNDER, CRoMa,
-PFM-DenseBench and Sepia use their official lower-is-better rank aggregates. Each benchmark
+PFM-DenseBench and both Sepia boards use their official lower-is-better rank
+aggregates. Each benchmark
 is independently min–max normalized over its complete-coverage field, oriented
 higher-is-better, then equally weighted. Constant benchmarks map to 0.5. Model
 visibility filters do not alter the normalization field. Only verified benchmark results enter the plots.
