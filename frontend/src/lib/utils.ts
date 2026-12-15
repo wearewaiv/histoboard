@@ -156,6 +156,7 @@ const METRIC_DISPLAY_NAMES: Record<string, string> = {
   kappa: "Kappa",
   dice: "Dice",
   pearson: "Pearson",
+  spearman: "Spearman",
   accuracy: "Accuracy",
   ece: "ECE",
   success_rate: "Success Rate",

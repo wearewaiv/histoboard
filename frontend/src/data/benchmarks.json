@@ -341,5 +341,34 @@
     "sourceCheckedAt": "2026-12-02",
     "sourceNote": "Official cross_benchmark.csv and three cohort CSVs; 27 pathology encoders, including Mettle 1 and 1.5. Benchmark-selection flags are retained.",
     "sourceKind": "repository"
+  },
+  {
+    "id": "sepia",
+    "name": "Sepia",
+    "shortName": "Sepia",
+    "category": [
+      "pathology",
+      "IHC"
+    ],
+    "description": "Immunohistochemistry (IHC) benchmark evaluating 22 frozen pathology foundation models on 17 public datasets and 4 external test sets, organised into 22 evaluation columns across seven task families, from cell detection and segmentation to slide-level clinical endpoints. Models are ordered by their unweighted mean rank across columns (lower is better).",
+    "url": "https://wearewaiv.github.io/sepia/leaderboard/",
+    "githubUrl": "https://github.com/wearewaiv/sepia",
+    "paperUrl": "https://arxiv.org/abs/2612.16520",
+    "datasetUrl": "https://wearewaiv.github.io/sepia/datasets/",
+    "resultsUrl": "https://github.com/wearewaiv/sepia/tree/main/docs/leaderboard/data",
+    "organs": [
+      "multi-organ",
+      "breast",
+      "lung",
+      "colorectal",
+      "prostate",
+      "head-neck",
+      "lymph",
+      "endometrium"
+    ],
+    "taskCount": 22,
+    "sourceCheckedAt": "2026-12-15",
+    "sourceNote": "Official Sepia repository: the leaderboard data files models.json, datasets.json, results.json and test_intervals.csv. All 22 models across 22 columns verified; per-column ranks recomputed from the scores reproduce the published mean rank of every model. Scores carry the published 95% bootstrap intervals. The HER2 cross-scanner robustness sub-panel is not ingested.",
+    "sourceKind": "repository"
   }
 ]

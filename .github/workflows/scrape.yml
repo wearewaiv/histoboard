@@ -39,6 +39,9 @@ jobs:
       - name: Update CRoMa data
         run: python scraper/update_croma_data.py
 
+      - name: Update Sepia data
+        run: python scraper/update_sepia_data.py
+
       - name: Run benchmark monitor
         id: monitor
         working-directory: scraper
@@ -144,7 +147,7 @@ jobs:
             # silently, so a pushed branch never sits unnoticed.
             gh pr create \
               --title "chore: update benchmark source hashes" \
-              --body "Automated update of benchmark source hashes and PFM-DenseBench / CRoMa results data from the monitor workflow." \
+              --body "Automated update of benchmark source hashes and PFM-DenseBench / CRoMa / Sepia results data from the monitor workflow." \
               --base main \
               --head "$BRANCH" \
               --label "automated" \

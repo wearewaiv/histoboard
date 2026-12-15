@@ -484,7 +484,8 @@ In production, the app is served at `/histoboard`. The `basePath` config handles
 in `scraper/data/model_refresh_2026_12.json`. It preserves unrelated benchmark
 results and recomputes affected task ranks. The manifest contains source URLs,
 protocol decisions and SHA-256 fingerprints of the reviewed source snapshots.
-CRoMa has its own live importer: `python3 scraper/update_croma_data.py`.
+CRoMa and Sepia have their own live importers: `python3 scraper/update_croma_data.py`
+and `python3 scraper/update_sepia_data.py`.
 
 Partial panels stay in the detailed task tables but are marked `complete: false`
 in regenerated rankings and excluded from full-benchmark ranking badges.
@@ -506,7 +507,7 @@ benchmark. The retired `evaluations.json` store and UI have been removed.
 The refresh manifest includes SHA-256-checked official snapshots for EVA, HEST,
 PathoROB and THUNDER. `update_model_refresh.py` replaces whole panels and rankings,
 so rows absent upstream are removed. It rejects arbitrary supplied scores and
-non-allowlisted sources. CRoMa and PFM-DenseBench have dedicated repository
+non-allowlisted sources. CRoMa, PFM-DenseBench and Sepia have dedicated repository
 importers. See `scraper/data/source_audit_2026_12_02.json` for the all-benchmark
 audit, source fingerprints, counts and limitations.
 
@@ -522,15 +523,33 @@ Key model distinctions:
 - OpenMidnight 1.0 and 1.1 remain separate checkpoints. Only the THUNDER models
   actually listed in the official 16-dataset panel receive those scores.
 - OMNI’s released nine-teacher checkpoints differ from the paper variants.
-  Neither the paper nor model cards supply benchmark table rows.
+  Neither the paper nor model cards supply benchmark table rows. The only OMNI
+  rows are OMNI-L’s, from the official Sepia repository.
 - RudolfV-2 appears in the official PathoROB and CRoMa repositories, but is absent
   from the current official EVA and HEST panels.
 - Mettle 1 and 1.5 are separate releases. Both appear in CRoMa; only Mettle 1.5
   appears in PathoROB (official mean 0.931) and THUNDER (official rank sum 49,
-  added upstream on 2026-12-02). Neither appears in HEST or EVA.
+  added upstream on 2026-12-02). Neither appears in HEST or EVA. Sepia’s
+  `mettle` is Mettle 1 (it loads `slideflow-labs/Mettle`, which redirects to
+  `mettle-1`) and scores the 1,536-dimensional refined CLS alone.
 - Nemo-Open is the specialized, fine-tuned UNI2-h encoder extracted from its
-  RF-DETR checkpoint, excluding detector heads. No benchmark scores are inferred.
+  RF-DETR checkpoint, excluding detector heads. No benchmark scores are inferred:
+  its only rows come from the official Sepia repository.
 - New additions are tile encoders. Existing slide-model entries are preserved.
+
+Sepia (`scraper/update_sepia_data.py`) reads the four files its leaderboard is
+rendered from, in `docs/leaderboard/data/` of the official repository:
+`models.json`, `datasets.json`, `results.json` (all three in Git LFS, hence the
+`media.githubusercontent.com` URLs) and `test_intervals.csv`. Each of its 22
+evaluation columns has its own primary metric, so Histoboard shows no average
+score: per-column ranks are recomputed among the upstream roster (ties share the
+average rank) and their unweighted mean must reproduce the published
+`averageRank` of every model, which is stored in a virtual `sepia_aggregate` row.
+The importer writes nothing if a column, a primary metric or a mean rank no
+longer matches; an unmapped upstream model is reported and skipped. External
+test sets carry `externalOf`. The HER2 cross-scanner robustness sub-panel is not
+ingested. Sepia is maintained by Waiv, which also develops Squall, the model
+ranked first on it.
 
 Display metrics to at most four decimal places when sources expose more precision;
 retain shorter published rounding (e.g. EVA, Sinai and BC Survival: three decimals).
@@ -553,8 +572,8 @@ the labeled chart scrolls horizontally; hiding names restores the compact view.
 CSV export uses the displayed data.
 
 `scalingLaws.ts` requires complete task coverage for each selected benchmark, or
-its official aggregate, and a known parameter count. THUNDER, CRoMa and
-PFM-DenseBench use their official lower-is-better rank aggregates. Each benchmark
+its official aggregate, and a known parameter count. THUNDER, CRoMa,
+PFM-DenseBench and Sepia use their official lower-is-better rank aggregates. Each benchmark
 is independently min–max normalized over its complete-coverage field, oriented
 higher-is-better, then equally weighted. Constant benchmarks map to 0.5. Model
 visibility filters do not alter the normalization field. Only verified benchmark results enter the plots.

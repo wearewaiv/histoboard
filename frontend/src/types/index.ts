@@ -116,7 +116,8 @@ export type BenchmarkCategory =
   | "retrieval"
   | "robustness"
   | "calibration"
-  | "H&E";
+  | "H&E"
+  | "IHC";
 
 /**
  * Metric types used in benchmark evaluations.
@@ -251,6 +252,10 @@ export interface Task {
   category: BenchmarkCategory | string;
   /** Associated dataset name if applicable */
   dataset?: string;
+  /** Stain marker(s) the task is evaluated on (IHC benchmarks). */
+  marker?: string;
+  /** ID of the task whose trained heads are scored on this external test set. */
+  externalOf?: string;
 }
 
 /**

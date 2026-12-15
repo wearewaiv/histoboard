@@ -81,6 +81,9 @@ export default function HomePage() {
               benchmark.id === "croma") && (
               <span className="ml-1 text-[10px]">(robustness)</span>
             )}
+            {benchmark.id === "sepia" && (
+              <span className="ml-1 text-[10px]">(IHC)</span>
+            )}
           </CardTitle>
         </CardHeader>
         <CardContent className="space-y-1.5">

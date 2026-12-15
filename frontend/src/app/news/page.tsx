@@ -21,6 +21,19 @@ const NEWS: NewsItem[] = [
     date: "2026-12-15",
     entries: [
       {
+        text: "Added Sepia (Waiv), an immunohistochemistry benchmark: 22 foundation models on 22 evaluation columns across seven task families, from cell detection and segmentation to slide-level clinical endpoints, each score with its 95% bootstrap confidence interval. Results are imported from the official Sepia repository and ordered by its mean rank. Check the leaderboard on",
+        links: [
+          { label: "Sepia", href: "/benchmarks/sepia" },
+        ],
+      },
+      {
+        text: "Added Squall (Waiv) and Pathryoshka-B (Technical University of Munich), both evaluated on Sepia. Nemo-Open, StainNet-Base and OMNI-L receive their first benchmark results. Check the models on",
+        links: [
+          { label: "Squall", href: "/models/waiv_squall", suffix: " and" },
+          { label: "Pathryoshka-B", href: "/models/tum_pathryoshka_b" },
+        ],
+      },
+      {
         text: "Updated THUNDER with Mettle 1.5 (Slideflow Labs), newly listed on the official leaderboard with a rank sum of 49 (7th). Check the leaderboard on",
         links: [
           { label: "THUNDER", href: "/benchmarks/thunder" },

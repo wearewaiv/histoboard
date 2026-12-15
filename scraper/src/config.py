@@ -155,6 +155,24 @@ DATA_SOURCES: list[DataSource] = [
         )
         for method in ("cnn", "dora", "frozen", "lora", "transformer")
     ],
+    # Sepia renders its leaderboard from these files. The JSON ones are stored
+    # in Git LFS, so they are read through the media host (the raw host would
+    # serve the LFS pointer). `update_sepia_data.py` imports all four.
+    *[
+        DataSource(
+            id=f"sepia_{name}",
+            name=f"Sepia ({name}.json)",
+            url=f"https://media.githubusercontent.com/media/wearewaiv/sepia/main/docs/leaderboard/data/{name}.json",
+            type="json",
+        )
+        for name in ("models", "datasets", "results")
+    ],
+    DataSource(
+        id="sepia_test_intervals",
+        name="Sepia (test_intervals.csv)",
+        url="https://raw.githubusercontent.com/wearewaiv/sepia/main/docs/leaderboard/data/test_intervals.csv",
+        type="csv",
+    ),
     # Binary file benchmarks
     DataSource(
         id="stamp",

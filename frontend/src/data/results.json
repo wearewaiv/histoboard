@@ -75505,5 +75505,4977 @@
     "sourceUrl": "https://raw.githubusercontent.com/MICS-Lab/thunder/main/docs/leaderboards.md",
     "retrievedAt": "2026-12-15",
     "protocol": "Official repository 16-dataset panel, six task families; percentage scores divided by 100. Rank sum retains the complete upstream field including natural-image controls."
+  },
+  {
+    "modelId": "waiv_squall",
+    "taskId": "sepia_deepliif",
+    "value": 0.377336,
+    "rank": 3,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.350475,
+    "ciUpper": 0.404822
+  },
+  {
+    "modelId": "waiv_squall",
+    "taskId": "sepia_deepliif_bc",
+    "value": 0.38105,
+    "rank": 8,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:22:46Z",
+    "ciLower": 0.355803,
+    "ciUpper": 0.404381
+  },
+  {
+    "modelId": "waiv_squall",
+    "taskId": "sepia_lynsec",
+    "value": 0.714869,
+    "rank": 2,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.699889,
+    "ciUpper": 0.732628
+  },
+  {
+    "modelId": "waiv_squall",
+    "taskId": "sepia_endonuke",
+    "value": 0.861563,
+    "rank": 2,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.8536,
+    "ciUpper": 0.868605
+  },
+  {
+    "modelId": "waiv_squall",
+    "taskId": "sepia_pan_tumor_tlymph",
+    "value": 0.749992,
+    "rank": 1,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.736183,
+    "ciUpper": 0.763638
+  },
+  {
+    "modelId": "waiv_squall",
+    "taskId": "sepia_patherea",
+    "value": 0.766077,
+    "rank": 1,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.727344,
+    "ciUpper": 0.79458
+  },
+  {
+    "modelId": "waiv_squall",
+    "taskId": "sepia_rumc_nuclei",
+    "value": 0.63373,
+    "rank": 1,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.395699,
+    "ciUpper": 0.843929
+  },
+  {
+    "modelId": "waiv_squall",
+    "taskId": "sepia_rumc_pdl1",
+    "value": 0.725758,
+    "rank": 2,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.678163,
+    "ciUpper": 0.764259
+  },
+  {
+    "modelId": "waiv_squall",
+    "taskId": "sepia_cish",
+    "value": 0.953708,
+    "rank": 2,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.938863,
+    "ciUpper": 0.963443
+  },
+  {
+    "modelId": "waiv_squall",
+    "taskId": "sepia_ftu_hpa",
+    "value": 0.861946,
+    "rank": 5,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.840242,
+    "ciUpper": 0.879796
+  },
+  {
+    "modelId": "waiv_squall",
+    "taskId": "sepia_precise",
+    "value": 0.891916,
+    "rank": 6,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.741941,
+    "ciUpper": 0.928269
+  },
+  {
+    "modelId": "waiv_squall",
+    "taskId": "sepia_her2_ihc_40x",
+    "value": 0.983604,
+    "rank": 1,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.979851,
+    "ciUpper": 0.987414
+  },
+  {
+    "modelId": "waiv_squall",
+    "taskId": "sepia_mihic",
+    "value": 0.856643,
+    "rank": 3,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.840949,
+    "ciUpper": 0.870368
+  },
+  {
+    "modelId": "waiv_squall",
+    "taskId": "sepia_lysto",
+    "value": 0.851903,
+    "rank": 1,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.791696,
+    "ciUpper": 0.893537
+  },
+  {
+    "modelId": "waiv_squall",
+    "taskId": "sepia_adel",
+    "value": 0.900176,
+    "rank": 2,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.865011,
+    "ciUpper": 0.924911
+  },
+  {
+    "modelId": "waiv_squall",
+    "taskId": "sepia_her2match",
+    "value": 0.849741,
+    "rank": 2,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.605531,
+    "ciUpper": 0.960898
+  },
+  {
+    "modelId": "waiv_squall",
+    "taskId": "sepia_tum_her2_gt450",
+    "value": 0.737644,
+    "rank": 8,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.681384,
+    "ciUpper": 0.788317
+  },
+  {
+    "modelId": "waiv_squall",
+    "taskId": "sepia_tum_her2_at2",
+    "value": 0.697806,
+    "rank": 9,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.638874,
+    "ciUpper": 0.753792
+  },
+  {
+    "modelId": "waiv_squall",
+    "taskId": "sepia_hancock",
+    "value": 0.635706,
+    "rank": 1,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.518538,
+    "ciUpper": 0.741548
+  },
+  {
+    "modelId": "waiv_squall",
+    "taskId": "sepia_impress_pcr",
+    "value": 0.719494,
+    "rank": 4,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.611025,
+    "ciUpper": 0.805633
+  },
+  {
+    "modelId": "waiv_squall",
+    "taskId": "sepia_dlbcl_bcl2",
+    "value": 0.791487,
+    "rank": 21,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.700975,
+    "ciUpper": 0.848488
+  },
+  {
+    "modelId": "waiv_squall",
+    "taskId": "sepia_msk_lung_pdl1",
+    "value": 0.783885,
+    "rank": 13,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.707516,
+    "ciUpper": 0.82274
+  },
+  {
+    "modelId": "aignostics_rudolfv_2",
+    "taskId": "sepia_deepliif",
+    "value": 0.385739,
+    "rank": 1,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.360106,
+    "ciUpper": 0.413622
+  },
+  {
+    "modelId": "aignostics_rudolfv_2",
+    "taskId": "sepia_deepliif_bc",
+    "value": 0.403141,
+    "rank": 3,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:22:46Z",
+    "ciLower": 0.377464,
+    "ciUpper": 0.42735
+  },
+  {
+    "modelId": "aignostics_rudolfv_2",
+    "taskId": "sepia_lynsec",
+    "value": 0.719952,
+    "rank": 1,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.703686,
+    "ciUpper": 0.73986
+  },
+  {
+    "modelId": "aignostics_rudolfv_2",
+    "taskId": "sepia_endonuke",
+    "value": 0.863902,
+    "rank": 1,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.855076,
+    "ciUpper": 0.872207
+  },
+  {
+    "modelId": "aignostics_rudolfv_2",
+    "taskId": "sepia_pan_tumor_tlymph",
+    "value": 0.74114,
+    "rank": 2,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.727801,
+    "ciUpper": 0.754827
+  },
+  {
+    "modelId": "aignostics_rudolfv_2",
+    "taskId": "sepia_patherea",
+    "value": 0.750874,
+    "rank": 2,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.707778,
+    "ciUpper": 0.781588
+  },
+  {
+    "modelId": "aignostics_rudolfv_2",
+    "taskId": "sepia_rumc_nuclei",
+    "value": 0.624203,
+    "rank": 2,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.395327,
+    "ciUpper": 0.829507
+  },
+  {
+    "modelId": "aignostics_rudolfv_2",
+    "taskId": "sepia_rumc_pdl1",
+    "value": 0.730657,
+    "rank": 1,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.694122,
+    "ciUpper": 0.759609
+  },
+  {
+    "modelId": "aignostics_rudolfv_2",
+    "taskId": "sepia_cish",
+    "value": 0.953181,
+    "rank": 3,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.937862,
+    "ciUpper": 0.963052
+  },
+  {
+    "modelId": "aignostics_rudolfv_2",
+    "taskId": "sepia_ftu_hpa",
+    "value": 0.867243,
+    "rank": 3,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.846749,
+    "ciUpper": 0.884452
+  },
+  {
+    "modelId": "aignostics_rudolfv_2",
+    "taskId": "sepia_precise",
+    "value": 0.896378,
+    "rank": 1,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.774708,
+    "ciUpper": 0.930639
+  },
+  {
+    "modelId": "aignostics_rudolfv_2",
+    "taskId": "sepia_her2_ihc_40x",
+    "value": 0.973849,
+    "rank": 16,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.969483,
+    "ciUpper": 0.97794
+  },
+  {
+    "modelId": "aignostics_rudolfv_2",
+    "taskId": "sepia_mihic",
+    "value": 0.859931,
+    "rank": 1,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.843166,
+    "ciUpper": 0.87502
+  },
+  {
+    "modelId": "aignostics_rudolfv_2",
+    "taskId": "sepia_lysto",
+    "value": 0.849215,
+    "rank": 2,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.795753,
+    "ciUpper": 0.887608
+  },
+  {
+    "modelId": "aignostics_rudolfv_2",
+    "taskId": "sepia_adel",
+    "value": 0.894436,
+    "rank": 5,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.86062,
+    "ciUpper": 0.920838
+  },
+  {
+    "modelId": "aignostics_rudolfv_2",
+    "taskId": "sepia_her2match",
+    "value": 0.85948,
+    "rank": 1,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.598205,
+    "ciUpper": 0.976954
+  },
+  {
+    "modelId": "aignostics_rudolfv_2",
+    "taskId": "sepia_tum_her2_gt450",
+    "value": 0.742808,
+    "rank": 7,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.684322,
+    "ciUpper": 0.795063
+  },
+  {
+    "modelId": "aignostics_rudolfv_2",
+    "taskId": "sepia_tum_her2_at2",
+    "value": 0.739471,
+    "rank": 7,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.677664,
+    "ciUpper": 0.794068
+  },
+  {
+    "modelId": "aignostics_rudolfv_2",
+    "taskId": "sepia_hancock",
+    "value": 0.624768,
+    "rank": 2,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.497396,
+    "ciUpper": 0.738716
+  },
+  {
+    "modelId": "aignostics_rudolfv_2",
+    "taskId": "sepia_impress_pcr",
+    "value": 0.745893,
+    "rank": 2,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.628449,
+    "ciUpper": 0.849251
+  },
+  {
+    "modelId": "aignostics_rudolfv_2",
+    "taskId": "sepia_dlbcl_bcl2",
+    "value": 0.794947,
+    "rank": 20,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.707361,
+    "ciUpper": 0.851601
+  },
+  {
+    "modelId": "aignostics_rudolfv_2",
+    "taskId": "sepia_msk_lung_pdl1",
+    "value": 0.767484,
+    "rank": 20,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.686048,
+    "ciUpper": 0.806121
+  },
+  {
+    "modelId": "mahmood_lab_uni2",
+    "taskId": "sepia_deepliif",
+    "value": 0.372776,
+    "rank": 5,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.347216,
+    "ciUpper": 0.399174
+  },
+  {
+    "modelId": "mahmood_lab_uni2",
+    "taskId": "sepia_deepliif_bc",
+    "value": 0.420726,
+    "rank": 1,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:22:46Z",
+    "ciLower": 0.395212,
+    "ciUpper": 0.445264
+  },
+  {
+    "modelId": "mahmood_lab_uni2",
+    "taskId": "sepia_lynsec",
+    "value": 0.665499,
+    "rank": 4,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.645005,
+    "ciUpper": 0.689663
+  },
+  {
+    "modelId": "mahmood_lab_uni2",
+    "taskId": "sepia_endonuke",
+    "value": 0.799459,
+    "rank": 13,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.789982,
+    "ciUpper": 0.808096
+  },
+  {
+    "modelId": "mahmood_lab_uni2",
+    "taskId": "sepia_pan_tumor_tlymph",
+    "value": 0.734447,
+    "rank": 5,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.722442,
+    "ciUpper": 0.747486
+  },
+  {
+    "modelId": "mahmood_lab_uni2",
+    "taskId": "sepia_patherea",
+    "value": 0.731101,
+    "rank": 9,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.691279,
+    "ciUpper": 0.757057
+  },
+  {
+    "modelId": "mahmood_lab_uni2",
+    "taskId": "sepia_rumc_nuclei",
+    "value": 0.615994,
+    "rank": 4,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.387743,
+    "ciUpper": 0.816443
+  },
+  {
+    "modelId": "mahmood_lab_uni2",
+    "taskId": "sepia_rumc_pdl1",
+    "value": 0.714207,
+    "rank": 3,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.67757,
+    "ciUpper": 0.743219
+  },
+  {
+    "modelId": "mahmood_lab_uni2",
+    "taskId": "sepia_cish",
+    "value": 0.951096,
+    "rank": 9,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.935566,
+    "ciUpper": 0.961321
+  },
+  {
+    "modelId": "mahmood_lab_uni2",
+    "taskId": "sepia_ftu_hpa",
+    "value": 0.867741,
+    "rank": 2,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.847348,
+    "ciUpper": 0.883762
+  },
+  {
+    "modelId": "mahmood_lab_uni2",
+    "taskId": "sepia_precise",
+    "value": 0.895772,
+    "rank": 2,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.767603,
+    "ciUpper": 0.929762
+  },
+  {
+    "modelId": "mahmood_lab_uni2",
+    "taskId": "sepia_her2_ihc_40x",
+    "value": 0.981726,
+    "rank": 3,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.978172,
+    "ciUpper": 0.985125
+  },
+  {
+    "modelId": "mahmood_lab_uni2",
+    "taskId": "sepia_mihic",
+    "value": 0.854894,
+    "rank": 4,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.838288,
+    "ciUpper": 0.869561
+  },
+  {
+    "modelId": "mahmood_lab_uni2",
+    "taskId": "sepia_lysto",
+    "value": 0.837946,
+    "rank": 4,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.7858,
+    "ciUpper": 0.875066
+  },
+  {
+    "modelId": "mahmood_lab_uni2",
+    "taskId": "sepia_adel",
+    "value": 0.898964,
+    "rank": 3,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.864613,
+    "ciUpper": 0.923393
+  },
+  {
+    "modelId": "mahmood_lab_uni2",
+    "taskId": "sepia_her2match",
+    "value": 0.76693,
+    "rank": 12,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.446315,
+    "ciUpper": 0.939162
+  },
+  {
+    "modelId": "mahmood_lab_uni2",
+    "taskId": "sepia_tum_her2_gt450",
+    "value": 0.727899,
+    "rank": 10,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.673693,
+    "ciUpper": 0.780669
+  },
+  {
+    "modelId": "mahmood_lab_uni2",
+    "taskId": "sepia_tum_her2_at2",
+    "value": 0.779912,
+    "rank": 1,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.729912,
+    "ciUpper": 0.821859
+  },
+  {
+    "modelId": "mahmood_lab_uni2",
+    "taskId": "sepia_hancock",
+    "value": 0.58287,
+    "rank": 11,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.465415,
+    "ciUpper": 0.692258
+  },
+  {
+    "modelId": "mahmood_lab_uni2",
+    "taskId": "sepia_impress_pcr",
+    "value": 0.702515,
+    "rank": 7,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.594899,
+    "ciUpper": 0.798545
+  },
+  {
+    "modelId": "mahmood_lab_uni2",
+    "taskId": "sepia_dlbcl_bcl2",
+    "value": 0.80151,
+    "rank": 18,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.71701,
+    "ciUpper": 0.854085
+  },
+  {
+    "modelId": "mahmood_lab_uni2",
+    "taskId": "sepia_msk_lung_pdl1",
+    "value": 0.773229,
+    "rank": 19,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.701616,
+    "ciUpper": 0.80915
+  },
+  {
+    "modelId": "paige_ai_virchow2",
+    "taskId": "sepia_deepliif",
+    "value": 0.362859,
+    "rank": 13,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.337788,
+    "ciUpper": 0.389382
+  },
+  {
+    "modelId": "paige_ai_virchow2",
+    "taskId": "sepia_deepliif_bc",
+    "value": 0.350848,
+    "rank": 15,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:22:46Z",
+    "ciLower": 0.325023,
+    "ciUpper": 0.374598
+  },
+  {
+    "modelId": "paige_ai_virchow2",
+    "taskId": "sepia_lynsec",
+    "value": 0.654895,
+    "rank": 12,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.633625,
+    "ciUpper": 0.68086
+  },
+  {
+    "modelId": "paige_ai_virchow2",
+    "taskId": "sepia_endonuke",
+    "value": 0.803664,
+    "rank": 10,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.794662,
+    "ciUpper": 0.811967
+  },
+  {
+    "modelId": "paige_ai_virchow2",
+    "taskId": "sepia_pan_tumor_tlymph",
+    "value": 0.726268,
+    "rank": 11,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.712991,
+    "ciUpper": 0.740031
+  },
+  {
+    "modelId": "paige_ai_virchow2",
+    "taskId": "sepia_patherea",
+    "value": 0.736984,
+    "rank": 7,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.702636,
+    "ciUpper": 0.758142
+  },
+  {
+    "modelId": "paige_ai_virchow2",
+    "taskId": "sepia_rumc_nuclei",
+    "value": 0.599652,
+    "rank": 10,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.37953,
+    "ciUpper": 0.800602
+  },
+  {
+    "modelId": "paige_ai_virchow2",
+    "taskId": "sepia_rumc_pdl1",
+    "value": 0.690196,
+    "rank": 14,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.651118,
+    "ciUpper": 0.722933
+  },
+  {
+    "modelId": "paige_ai_virchow2",
+    "taskId": "sepia_cish",
+    "value": 0.949457,
+    "rank": 14,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.932482,
+    "ciUpper": 0.960572
+  },
+  {
+    "modelId": "paige_ai_virchow2",
+    "taskId": "sepia_ftu_hpa",
+    "value": 0.868151,
+    "rank": 1,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.848575,
+    "ciUpper": 0.884582
+  },
+  {
+    "modelId": "paige_ai_virchow2",
+    "taskId": "sepia_precise",
+    "value": 0.893406,
+    "rank": 3,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.744277,
+    "ciUpper": 0.93049
+  },
+  {
+    "modelId": "paige_ai_virchow2",
+    "taskId": "sepia_her2_ihc_40x",
+    "value": 0.972259,
+    "rank": 19,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.96765,
+    "ciUpper": 0.976737
+  },
+  {
+    "modelId": "paige_ai_virchow2",
+    "taskId": "sepia_mihic",
+    "value": 0.859117,
+    "rank": 2,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.844285,
+    "ciUpper": 0.872816
+  },
+  {
+    "modelId": "paige_ai_virchow2",
+    "taskId": "sepia_lysto",
+    "value": 0.848159,
+    "rank": 3,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.805232,
+    "ciUpper": 0.881019
+  },
+  {
+    "modelId": "paige_ai_virchow2",
+    "taskId": "sepia_adel",
+    "value": 0.894117,
+    "rank": 6,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.860514,
+    "ciUpper": 0.918511
+  },
+  {
+    "modelId": "paige_ai_virchow2",
+    "taskId": "sepia_her2match",
+    "value": 0.849354,
+    "rank": 3,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.577502,
+    "ciUpper": 0.972792
+  },
+  {
+    "modelId": "paige_ai_virchow2",
+    "taskId": "sepia_tum_her2_gt450",
+    "value": 0.805382,
+    "rank": 1,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.753163,
+    "ciUpper": 0.847906
+  },
+  {
+    "modelId": "paige_ai_virchow2",
+    "taskId": "sepia_tum_her2_at2",
+    "value": 0.769036,
+    "rank": 2,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.713043,
+    "ciUpper": 0.814607
+  },
+  {
+    "modelId": "paige_ai_virchow2",
+    "taskId": "sepia_hancock",
+    "value": 0.589359,
+    "rank": 8,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.47911,
+    "ciUpper": 0.694023
+  },
+  {
+    "modelId": "paige_ai_virchow2",
+    "taskId": "sepia_impress_pcr",
+    "value": 0.667515,
+    "rank": 11,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.560585,
+    "ciUpper": 0.755301
+  },
+  {
+    "modelId": "paige_ai_virchow2",
+    "taskId": "sepia_dlbcl_bcl2",
+    "value": 0.827146,
+    "rank": 2,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.749401,
+    "ciUpper": 0.872382
+  },
+  {
+    "modelId": "paige_ai_virchow2",
+    "taskId": "sepia_msk_lung_pdl1",
+    "value": 0.81092,
+    "rank": 9,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.747146,
+    "ciUpper": 0.836938
+  },
+  {
+    "modelId": "genbio_ai_genbio_pathfm",
+    "taskId": "sepia_deepliif",
+    "value": 0.368157,
+    "rank": 9,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.342892,
+    "ciUpper": 0.3946
+  },
+  {
+    "modelId": "genbio_ai_genbio_pathfm",
+    "taskId": "sepia_deepliif_bc",
+    "value": 0.407997,
+    "rank": 2,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:22:46Z",
+    "ciLower": 0.378889,
+    "ciUpper": 0.434996
+  },
+  {
+    "modelId": "genbio_ai_genbio_pathfm",
+    "taskId": "sepia_lynsec",
+    "value": 0.653129,
+    "rank": 13,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.634409,
+    "ciUpper": 0.675021
+  },
+  {
+    "modelId": "genbio_ai_genbio_pathfm",
+    "taskId": "sepia_endonuke",
+    "value": 0.804805,
+    "rank": 7,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.795866,
+    "ciUpper": 0.813109
+  },
+  {
+    "modelId": "genbio_ai_genbio_pathfm",
+    "taskId": "sepia_pan_tumor_tlymph",
+    "value": 0.728707,
+    "rank": 8,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.716831,
+    "ciUpper": 0.740747
+  },
+  {
+    "modelId": "genbio_ai_genbio_pathfm",
+    "taskId": "sepia_patherea",
+    "value": 0.728739,
+    "rank": 10,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.687821,
+    "ciUpper": 0.755529
+  },
+  {
+    "modelId": "genbio_ai_genbio_pathfm",
+    "taskId": "sepia_rumc_nuclei",
+    "value": 0.591585,
+    "rank": 12,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.373776,
+    "ciUpper": 0.786981
+  },
+  {
+    "modelId": "genbio_ai_genbio_pathfm",
+    "taskId": "sepia_rumc_pdl1",
+    "value": 0.703696,
+    "rank": 8,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.676816,
+    "ciUpper": 0.724526
+  },
+  {
+    "modelId": "genbio_ai_genbio_pathfm",
+    "taskId": "sepia_cish",
+    "value": 0.952094,
+    "rank": 7,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.937338,
+    "ciUpper": 0.962129
+  },
+  {
+    "modelId": "genbio_ai_genbio_pathfm",
+    "taskId": "sepia_ftu_hpa",
+    "value": 0.857733,
+    "rank": 10,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.834792,
+    "ciUpper": 0.876026
+  },
+  {
+    "modelId": "genbio_ai_genbio_pathfm",
+    "taskId": "sepia_precise",
+    "value": 0.892956,
+    "rank": 4,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.752014,
+    "ciUpper": 0.928378
+  },
+  {
+    "modelId": "genbio_ai_genbio_pathfm",
+    "taskId": "sepia_her2_ihc_40x",
+    "value": 0.977443,
+    "rank": 8,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.97357,
+    "ciUpper": 0.981019
+  },
+  {
+    "modelId": "genbio_ai_genbio_pathfm",
+    "taskId": "sepia_mihic",
+    "value": 0.836019,
+    "rank": 14,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.818254,
+    "ciUpper": 0.851712
+  },
+  {
+    "modelId": "genbio_ai_genbio_pathfm",
+    "taskId": "sepia_lysto",
+    "value": 0.815035,
+    "rank": 14,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.771768,
+    "ciUpper": 0.850528
+  },
+  {
+    "modelId": "genbio_ai_genbio_pathfm",
+    "taskId": "sepia_adel",
+    "value": 0.887328,
+    "rank": 12,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.853396,
+    "ciUpper": 0.913888
+  },
+  {
+    "modelId": "genbio_ai_genbio_pathfm",
+    "taskId": "sepia_her2match",
+    "value": 0.823156,
+    "rank": 7,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.547696,
+    "ciUpper": 0.94842
+  },
+  {
+    "modelId": "genbio_ai_genbio_pathfm",
+    "taskId": "sepia_tum_her2_gt450",
+    "value": 0.77012,
+    "rank": 2,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.717759,
+    "ciUpper": 0.813833
+  },
+  {
+    "modelId": "genbio_ai_genbio_pathfm",
+    "taskId": "sepia_tum_her2_at2",
+    "value": 0.751523,
+    "rank": 4,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.699129,
+    "ciUpper": 0.796922
+  },
+  {
+    "modelId": "genbio_ai_genbio_pathfm",
+    "taskId": "sepia_hancock",
+    "value": 0.623285,
+    "rank": 3,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.503095,
+    "ciUpper": 0.731002
+  },
+  {
+    "modelId": "genbio_ai_genbio_pathfm",
+    "taskId": "sepia_impress_pcr",
+    "value": 0.603051,
+    "rank": 19,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.496034,
+    "ciUpper": 0.70101
+  },
+  {
+    "modelId": "genbio_ai_genbio_pathfm",
+    "taskId": "sepia_dlbcl_bcl2",
+    "value": 0.817349,
+    "rank": 11,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.73632,
+    "ciUpper": 0.864629
+  },
+  {
+    "modelId": "genbio_ai_genbio_pathfm",
+    "taskId": "sepia_msk_lung_pdl1",
+    "value": 0.822455,
+    "rank": 4,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.762181,
+    "ciUpper": 0.846864
+  },
+  {
+    "modelId": "octopath_nemo_open",
+    "taskId": "sepia_deepliif",
+    "value": 0.377335,
+    "rank": 4,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.351109,
+    "ciUpper": 0.404177
+  },
+  {
+    "modelId": "octopath_nemo_open",
+    "taskId": "sepia_deepliif_bc",
+    "value": 0.401364,
+    "rank": 5,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:22:46Z",
+    "ciLower": 0.373071,
+    "ciUpper": 0.427331
+  },
+  {
+    "modelId": "octopath_nemo_open",
+    "taskId": "sepia_lynsec",
+    "value": 0.663398,
+    "rank": 5,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.642138,
+    "ciUpper": 0.688932
+  },
+  {
+    "modelId": "octopath_nemo_open",
+    "taskId": "sepia_endonuke",
+    "value": 0.798859,
+    "rank": 14,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.789514,
+    "ciUpper": 0.807243
+  },
+  {
+    "modelId": "octopath_nemo_open",
+    "taskId": "sepia_pan_tumor_tlymph",
+    "value": 0.7364,
+    "rank": 3,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.724514,
+    "ciUpper": 0.74874
+  },
+  {
+    "modelId": "octopath_nemo_open",
+    "taskId": "sepia_patherea",
+    "value": 0.738057,
+    "rank": 5,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.701866,
+    "ciUpper": 0.761671
+  },
+  {
+    "modelId": "octopath_nemo_open",
+    "taskId": "sepia_rumc_nuclei",
+    "value": 0.614427,
+    "rank": 5,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.38717,
+    "ciUpper": 0.816139
+  },
+  {
+    "modelId": "octopath_nemo_open",
+    "taskId": "sepia_rumc_pdl1",
+    "value": 0.709838,
+    "rank": 5,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.676379,
+    "ciUpper": 0.737648
+  },
+  {
+    "modelId": "octopath_nemo_open",
+    "taskId": "sepia_cish",
+    "value": 0.950455,
+    "rank": 13,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.934824,
+    "ciUpper": 0.960715
+  },
+  {
+    "modelId": "octopath_nemo_open",
+    "taskId": "sepia_ftu_hpa",
+    "value": 0.857852,
+    "rank": 9,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.834201,
+    "ciUpper": 0.876432
+  },
+  {
+    "modelId": "octopath_nemo_open",
+    "taskId": "sepia_precise",
+    "value": 0.887572,
+    "rank": 15,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.719185,
+    "ciUpper": 0.925034
+  },
+  {
+    "modelId": "octopath_nemo_open",
+    "taskId": "sepia_her2_ihc_40x",
+    "value": 0.982303,
+    "rank": 2,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.978269,
+    "ciUpper": 0.985905
+  },
+  {
+    "modelId": "octopath_nemo_open",
+    "taskId": "sepia_mihic",
+    "value": 0.832567,
+    "rank": 17,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.815234,
+    "ciUpper": 0.847346
+  },
+  {
+    "modelId": "octopath_nemo_open",
+    "taskId": "sepia_lysto",
+    "value": 0.817757,
+    "rank": 11,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.763217,
+    "ciUpper": 0.858865
+  },
+  {
+    "modelId": "octopath_nemo_open",
+    "taskId": "sepia_adel",
+    "value": 0.890161,
+    "rank": 10,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.853474,
+    "ciUpper": 0.916556
+  },
+  {
+    "modelId": "octopath_nemo_open",
+    "taskId": "sepia_her2match",
+    "value": 0.846444,
+    "rank": 4,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.585378,
+    "ciUpper": 0.966641
+  },
+  {
+    "modelId": "octopath_nemo_open",
+    "taskId": "sepia_tum_her2_gt450",
+    "value": 0.75358,
+    "rank": 5,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.696603,
+    "ciUpper": 0.803239
+  },
+  {
+    "modelId": "octopath_nemo_open",
+    "taskId": "sepia_tum_her2_at2",
+    "value": 0.756034,
+    "rank": 3,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.697729,
+    "ciUpper": 0.807826
+  },
+  {
+    "modelId": "octopath_nemo_open",
+    "taskId": "sepia_hancock",
+    "value": 0.565628,
+    "rank": 14,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.453455,
+    "ciUpper": 0.671949
+  },
+  {
+    "modelId": "octopath_nemo_open",
+    "taskId": "sepia_impress_pcr",
+    "value": 0.669494,
+    "rank": 10,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.565469,
+    "ciUpper": 0.762126
+  },
+  {
+    "modelId": "octopath_nemo_open",
+    "taskId": "sepia_dlbcl_bcl2",
+    "value": 0.804531,
+    "rank": 16,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.71539,
+    "ciUpper": 0.856214
+  },
+  {
+    "modelId": "octopath_nemo_open",
+    "taskId": "sepia_msk_lung_pdl1",
+    "value": 0.773835,
+    "rank": 17,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.700812,
+    "ciUpper": 0.807908
+  },
+  {
+    "modelId": "hist_ai_hibou_l",
+    "taskId": "sepia_deepliif",
+    "value": 0.360404,
+    "rank": 15,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.334684,
+    "ciUpper": 0.387002
+  },
+  {
+    "modelId": "hist_ai_hibou_l",
+    "taskId": "sepia_deepliif_bc",
+    "value": 0.384796,
+    "rank": 7,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:22:46Z",
+    "ciLower": 0.357236,
+    "ciUpper": 0.409054
+  },
+  {
+    "modelId": "hist_ai_hibou_l",
+    "taskId": "sepia_lynsec",
+    "value": 0.657684,
+    "rank": 9,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.63561,
+    "ciUpper": 0.68392
+  },
+  {
+    "modelId": "hist_ai_hibou_l",
+    "taskId": "sepia_endonuke",
+    "value": 0.801685,
+    "rank": 11,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.792614,
+    "ciUpper": 0.810085
+  },
+  {
+    "modelId": "hist_ai_hibou_l",
+    "taskId": "sepia_pan_tumor_tlymph",
+    "value": 0.730589,
+    "rank": 6,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.719251,
+    "ciUpper": 0.742783
+  },
+  {
+    "modelId": "hist_ai_hibou_l",
+    "taskId": "sepia_patherea",
+    "value": 0.72728,
+    "rank": 11,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.688465,
+    "ciUpper": 0.752944
+  },
+  {
+    "modelId": "hist_ai_hibou_l",
+    "taskId": "sepia_rumc_nuclei",
+    "value": 0.601653,
+    "rank": 9,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.381798,
+    "ciUpper": 0.801688
+  },
+  {
+    "modelId": "hist_ai_hibou_l",
+    "taskId": "sepia_rumc_pdl1",
+    "value": 0.708292,
+    "rank": 6,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.674987,
+    "ciUpper": 0.735165
+  },
+  {
+    "modelId": "hist_ai_hibou_l",
+    "taskId": "sepia_cish",
+    "value": 0.952808,
+    "rank": 4,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.938474,
+    "ciUpper": 0.962215
+  },
+  {
+    "modelId": "hist_ai_hibou_l",
+    "taskId": "sepia_ftu_hpa",
+    "value": 0.860798,
+    "rank": 6,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.837481,
+    "ciUpper": 0.878762
+  },
+  {
+    "modelId": "hist_ai_hibou_l",
+    "taskId": "sepia_precise",
+    "value": 0.888386,
+    "rank": 13,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.725272,
+    "ciUpper": 0.925484
+  },
+  {
+    "modelId": "hist_ai_hibou_l",
+    "taskId": "sepia_her2_ihc_40x",
+    "value": 0.978961,
+    "rank": 6,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.974732,
+    "ciUpper": 0.982846
+  },
+  {
+    "modelId": "hist_ai_hibou_l",
+    "taskId": "sepia_mihic",
+    "value": 0.845494,
+    "rank": 6,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.828037,
+    "ciUpper": 0.860615
+  },
+  {
+    "modelId": "hist_ai_hibou_l",
+    "taskId": "sepia_lysto",
+    "value": 0.802939,
+    "rank": 19,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.73354,
+    "ciUpper": 0.852176
+  },
+  {
+    "modelId": "hist_ai_hibou_l",
+    "taskId": "sepia_adel",
+    "value": 0.904891,
+    "rank": 1,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.86909,
+    "ciUpper": 0.930867
+  },
+  {
+    "modelId": "hist_ai_hibou_l",
+    "taskId": "sepia_her2match",
+    "value": 0.772398,
+    "rank": 11,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.490036,
+    "ciUpper": 0.914139
+  },
+  {
+    "modelId": "hist_ai_hibou_l",
+    "taskId": "sepia_tum_her2_gt450",
+    "value": 0.748397,
+    "rank": 6,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.693157,
+    "ciUpper": 0.795475
+  },
+  {
+    "modelId": "hist_ai_hibou_l",
+    "taskId": "sepia_tum_her2_at2",
+    "value": 0.723825,
+    "rank": 8,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.668266,
+    "ciUpper": 0.773436
+  },
+  {
+    "modelId": "hist_ai_hibou_l",
+    "taskId": "sepia_hancock",
+    "value": 0.588802,
+    "rank": 9,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.491983,
+    "ciUpper": 0.685787
+  },
+  {
+    "modelId": "hist_ai_hibou_l",
+    "taskId": "sepia_impress_pcr",
+    "value": 0.629226,
+    "rank": 15,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.523739,
+    "ciUpper": 0.722631
+  },
+  {
+    "modelId": "hist_ai_hibou_l",
+    "taskId": "sepia_dlbcl_bcl2",
+    "value": 0.842366,
+    "rank": 1,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.771076,
+    "ciUpper": 0.880714
+  },
+  {
+    "modelId": "hist_ai_hibou_l",
+    "taskId": "sepia_msk_lung_pdl1",
+    "value": 0.777263,
+    "rank": 14,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.710237,
+    "ciUpper": 0.806261
+  },
+  {
+    "modelId": "tum_pathryoshka_b",
+    "taskId": "sepia_deepliif",
+    "value": 0.37264,
+    "rank": 6,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.348359,
+    "ciUpper": 0.397985
+  },
+  {
+    "modelId": "tum_pathryoshka_b",
+    "taskId": "sepia_deepliif_bc",
+    "value": 0.370172,
+    "rank": 11,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:22:46Z",
+    "ciLower": 0.338377,
+    "ciUpper": 0.3981
+  },
+  {
+    "modelId": "tum_pathryoshka_b",
+    "taskId": "sepia_lynsec",
+    "value": 0.642791,
+    "rank": 16,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.619173,
+    "ciUpper": 0.670763
+  },
+  {
+    "modelId": "tum_pathryoshka_b",
+    "taskId": "sepia_endonuke",
+    "value": 0.7845,
+    "rank": 19,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.774847,
+    "ciUpper": 0.793081
+  },
+  {
+    "modelId": "tum_pathryoshka_b",
+    "taskId": "sepia_pan_tumor_tlymph",
+    "value": 0.728816,
+    "rank": 7,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.714784,
+    "ciUpper": 0.742392
+  },
+  {
+    "modelId": "tum_pathryoshka_b",
+    "taskId": "sepia_patherea",
+    "value": 0.724672,
+    "rank": 17,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.684546,
+    "ciUpper": 0.751869
+  },
+  {
+    "modelId": "tum_pathryoshka_b",
+    "taskId": "sepia_rumc_nuclei",
+    "value": 0.577345,
+    "rank": 18,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.365387,
+    "ciUpper": 0.770045
+  },
+  {
+    "modelId": "tum_pathryoshka_b",
+    "taskId": "sepia_rumc_pdl1",
+    "value": 0.697732,
+    "rank": 12,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.658614,
+    "ciUpper": 0.728433
+  },
+  {
+    "modelId": "tum_pathryoshka_b",
+    "taskId": "sepia_cish",
+    "value": 0.952288,
+    "rank": 6,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.937144,
+    "ciUpper": 0.962276
+  },
+  {
+    "modelId": "tum_pathryoshka_b",
+    "taskId": "sepia_ftu_hpa",
+    "value": 0.866973,
+    "rank": 4,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.846858,
+    "ciUpper": 0.883118
+  },
+  {
+    "modelId": "tum_pathryoshka_b",
+    "taskId": "sepia_precise",
+    "value": 0.888986,
+    "rank": 10,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.719847,
+    "ciUpper": 0.928643
+  },
+  {
+    "modelId": "tum_pathryoshka_b",
+    "taskId": "sepia_her2_ihc_40x",
+    "value": 0.974727,
+    "rank": 15,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.970633,
+    "ciUpper": 0.978664
+  },
+  {
+    "modelId": "tum_pathryoshka_b",
+    "taskId": "sepia_mihic",
+    "value": 0.844857,
+    "rank": 8,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.82855,
+    "ciUpper": 0.859065
+  },
+  {
+    "modelId": "tum_pathryoshka_b",
+    "taskId": "sepia_lysto",
+    "value": 0.830549,
+    "rank": 7,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.780166,
+    "ciUpper": 0.868752
+  },
+  {
+    "modelId": "tum_pathryoshka_b",
+    "taskId": "sepia_adel",
+    "value": 0.891198,
+    "rank": 8,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.857929,
+    "ciUpper": 0.915479
+  },
+  {
+    "modelId": "tum_pathryoshka_b",
+    "taskId": "sepia_her2match",
+    "value": 0.841119,
+    "rank": 5,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.582911,
+    "ciUpper": 0.958458
+  },
+  {
+    "modelId": "tum_pathryoshka_b",
+    "taskId": "sepia_tum_her2_gt450",
+    "value": 0.76475,
+    "rank": 4,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.709467,
+    "ciUpper": 0.811606
+  },
+  {
+    "modelId": "tum_pathryoshka_b",
+    "taskId": "sepia_tum_her2_at2",
+    "value": 0.746194,
+    "rank": 5,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.690126,
+    "ciUpper": 0.793701
+  },
+  {
+    "modelId": "tum_pathryoshka_b",
+    "taskId": "sepia_hancock",
+    "value": 0.621802,
+    "rank": 4,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.511402,
+    "ciUpper": 0.715568
+  },
+  {
+    "modelId": "tum_pathryoshka_b",
+    "taskId": "sepia_impress_pcr",
+    "value": 0.586339,
+    "rank": 22,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.51564,
+    "ciUpper": 0.652032
+  },
+  {
+    "modelId": "tum_pathryoshka_b",
+    "taskId": "sepia_dlbcl_bcl2",
+    "value": 0.820292,
+    "rank": 7,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.747284,
+    "ciUpper": 0.859017
+  },
+  {
+    "modelId": "tum_pathryoshka_b",
+    "taskId": "sepia_msk_lung_pdl1",
+    "value": 0.824974,
+    "rank": 3,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.763442,
+    "ciUpper": 0.846784
+  },
+  {
+    "modelId": "bioptimus_h_optimus_1",
+    "taskId": "sepia_deepliif",
+    "value": 0.368586,
+    "rank": 8,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.342939,
+    "ciUpper": 0.395935
+  },
+  {
+    "modelId": "bioptimus_h_optimus_1",
+    "taskId": "sepia_deepliif_bc",
+    "value": 0.366457,
+    "rank": 13,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:22:46Z",
+    "ciLower": 0.338092,
+    "ciUpper": 0.39201
+  },
+  {
+    "modelId": "bioptimus_h_optimus_1",
+    "taskId": "sepia_lynsec",
+    "value": 0.661861,
+    "rank": 8,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.642563,
+    "ciUpper": 0.685075
+  },
+  {
+    "modelId": "bioptimus_h_optimus_1",
+    "taskId": "sepia_endonuke",
+    "value": 0.804491,
+    "rank": 8,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.794838,
+    "ciUpper": 0.813422
+  },
+  {
+    "modelId": "bioptimus_h_optimus_1",
+    "taskId": "sepia_pan_tumor_tlymph",
+    "value": 0.724106,
+    "rank": 13,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.709728,
+    "ciUpper": 0.739441
+  },
+  {
+    "modelId": "bioptimus_h_optimus_1",
+    "taskId": "sepia_patherea",
+    "value": 0.726036,
+    "rank": 15,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.68532,
+    "ciUpper": 0.754982
+  },
+  {
+    "modelId": "bioptimus_h_optimus_1",
+    "taskId": "sepia_rumc_nuclei",
+    "value": 0.605514,
+    "rank": 8,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.380951,
+    "ciUpper": 0.801812
+  },
+  {
+    "modelId": "bioptimus_h_optimus_1",
+    "taskId": "sepia_rumc_pdl1",
+    "value": 0.712264,
+    "rank": 4,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.673825,
+    "ciUpper": 0.739337
+  },
+  {
+    "modelId": "bioptimus_h_optimus_1",
+    "taskId": "sepia_cish",
+    "value": 0.952741,
+    "rank": 5,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.938269,
+    "ciUpper": 0.962202
+  },
+  {
+    "modelId": "bioptimus_h_optimus_1",
+    "taskId": "sepia_ftu_hpa",
+    "value": 0.850504,
+    "rank": 13,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.827622,
+    "ciUpper": 0.869219
+  },
+  {
+    "modelId": "bioptimus_h_optimus_1",
+    "taskId": "sepia_precise",
+    "value": 0.892663,
+    "rank": 5,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.75545,
+    "ciUpper": 0.927494
+  },
+  {
+    "modelId": "bioptimus_h_optimus_1",
+    "taskId": "sepia_her2_ihc_40x",
+    "value": 0.981209,
+    "rank": 5,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.977662,
+    "ciUpper": 0.984409
+  },
+  {
+    "modelId": "bioptimus_h_optimus_1",
+    "taskId": "sepia_mihic",
+    "value": 0.846022,
+    "rank": 5,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.828451,
+    "ciUpper": 0.86207
+  },
+  {
+    "modelId": "bioptimus_h_optimus_1",
+    "taskId": "sepia_lysto",
+    "value": 0.811882,
+    "rank": 15,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.749109,
+    "ciUpper": 0.858233
+  },
+  {
+    "modelId": "bioptimus_h_optimus_1",
+    "taskId": "sepia_adel",
+    "value": 0.878095,
+    "rank": 19,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.842305,
+    "ciUpper": 0.904919
+  },
+  {
+    "modelId": "bioptimus_h_optimus_1",
+    "taskId": "sepia_her2match",
+    "value": 0.709193,
+    "rank": 18,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.351908,
+    "ciUpper": 0.915702
+  },
+  {
+    "modelId": "bioptimus_h_optimus_1",
+    "taskId": "sepia_tum_her2_gt450",
+    "value": 0.547089,
+    "rank": 17,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.468416,
+    "ciUpper": 0.624538
+  },
+  {
+    "modelId": "bioptimus_h_optimus_1",
+    "taskId": "sepia_tum_her2_at2",
+    "value": 0.54173,
+    "rank": 16,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.465157,
+    "ciUpper": 0.617018
+  },
+  {
+    "modelId": "bioptimus_h_optimus_1",
+    "taskId": "sepia_hancock",
+    "value": 0.606971,
+    "rank": 5,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.526733,
+    "ciUpper": 0.687352
+  },
+  {
+    "modelId": "bioptimus_h_optimus_1",
+    "taskId": "sepia_impress_pcr",
+    "value": 0.60067,
+    "rank": 20,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.527138,
+    "ciUpper": 0.667875
+  },
+  {
+    "modelId": "bioptimus_h_optimus_1",
+    "taskId": "sepia_dlbcl_bcl2",
+    "value": 0.808164,
+    "rank": 15,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.720948,
+    "ciUpper": 0.864193
+  },
+  {
+    "modelId": "bioptimus_h_optimus_1",
+    "taskId": "sepia_msk_lung_pdl1",
+    "value": 0.851916,
+    "rank": 1,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.792758,
+    "ciUpper": 0.874752
+  },
+  {
+    "modelId": "prism_omni_large",
+    "taskId": "sepia_deepliif",
+    "value": 0.382733,
+    "rank": 2,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.357029,
+    "ciUpper": 0.409799
+  },
+  {
+    "modelId": "prism_omni_large",
+    "taskId": "sepia_deepliif_bc",
+    "value": 0.39893,
+    "rank": 6,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:22:46Z",
+    "ciLower": 0.370633,
+    "ciUpper": 0.425913
+  },
+  {
+    "modelId": "prism_omni_large",
+    "taskId": "sepia_lynsec",
+    "value": 0.657025,
+    "rank": 10,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.636346,
+    "ciUpper": 0.682094
+  },
+  {
+    "modelId": "prism_omni_large",
+    "taskId": "sepia_endonuke",
+    "value": 0.815285,
+    "rank": 4,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.806171,
+    "ciUpper": 0.823498
+  },
+  {
+    "modelId": "prism_omni_large",
+    "taskId": "sepia_pan_tumor_tlymph",
+    "value": 0.721814,
+    "rank": 15,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.708574,
+    "ciUpper": 0.735142
+  },
+  {
+    "modelId": "prism_omni_large",
+    "taskId": "sepia_patherea",
+    "value": 0.73405,
+    "rank": 8,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.696859,
+    "ciUpper": 0.758476
+  },
+  {
+    "modelId": "prism_omni_large",
+    "taskId": "sepia_rumc_nuclei",
+    "value": 0.591045,
+    "rank": 13,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.377227,
+    "ciUpper": 0.786264
+  },
+  {
+    "modelId": "prism_omni_large",
+    "taskId": "sepia_rumc_pdl1",
+    "value": 0.701466,
+    "rank": 10,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.668451,
+    "ciUpper": 0.728782
+  },
+  {
+    "modelId": "prism_omni_large",
+    "taskId": "sepia_cish",
+    "value": 0.95098,
+    "rank": 10,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.935618,
+    "ciUpper": 0.961554
+  },
+  {
+    "modelId": "prism_omni_large",
+    "taskId": "sepia_ftu_hpa",
+    "value": 0.859294,
+    "rank": 8,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.838045,
+    "ciUpper": 0.876008
+  },
+  {
+    "modelId": "prism_omni_large",
+    "taskId": "sepia_precise",
+    "value": 0.888046,
+    "rank": 14,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.721126,
+    "ciUpper": 0.924226
+  },
+  {
+    "modelId": "prism_omni_large",
+    "taskId": "sepia_her2_ihc_40x",
+    "value": 0.976882,
+    "rank": 10,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.972489,
+    "ciUpper": 0.981004
+  },
+  {
+    "modelId": "prism_omni_large",
+    "taskId": "sepia_mihic",
+    "value": 0.843708,
+    "rank": 9,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.825719,
+    "ciUpper": 0.859395
+  },
+  {
+    "modelId": "prism_omni_large",
+    "taskId": "sepia_lysto",
+    "value": 0.837227,
+    "rank": 5,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.784659,
+    "ciUpper": 0.879745
+  },
+  {
+    "modelId": "prism_omni_large",
+    "taskId": "sepia_adel",
+    "value": 0.879533,
+    "rank": 16,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.842351,
+    "ciUpper": 0.908314
+  },
+  {
+    "modelId": "prism_omni_large",
+    "taskId": "sepia_her2match",
+    "value": 0.647443,
+    "rank": 20,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.297481,
+    "ciUpper": 0.8819
+  },
+  {
+    "modelId": "prism_omni_large",
+    "taskId": "sepia_tum_her2_gt450",
+    "value": 0.630599,
+    "rank": 13,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.566643,
+    "ciUpper": 0.69113
+  },
+  {
+    "modelId": "prism_omni_large",
+    "taskId": "sepia_tum_her2_at2",
+    "value": 0.481968,
+    "rank": 20,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.40696,
+    "ciUpper": 0.553807
+  },
+  {
+    "modelId": "prism_omni_large",
+    "taskId": "sepia_hancock",
+    "value": 0.55469,
+    "rank": 16,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.452694,
+    "ciUpper": 0.649173
+  },
+  {
+    "modelId": "prism_omni_large",
+    "taskId": "sepia_impress_pcr",
+    "value": 0.708021,
+    "rank": 6,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.596571,
+    "ciUpper": 0.805781
+  },
+  {
+    "modelId": "prism_omni_large",
+    "taskId": "sepia_dlbcl_bcl2",
+    "value": 0.808973,
+    "rank": 14,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.720848,
+    "ciUpper": 0.862569
+  },
+  {
+    "modelId": "prism_omni_large",
+    "taskId": "sepia_msk_lung_pdl1",
+    "value": 0.300686,
+    "rank": 22,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.218455,
+    "ciUpper": 0.365165
+  },
+  {
+    "modelId": "microsoft_prov_gigapath",
+    "taskId": "sepia_deepliif",
+    "value": 0.364466,
+    "rank": 12,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.338632,
+    "ciUpper": 0.391791
+  },
+  {
+    "modelId": "microsoft_prov_gigapath",
+    "taskId": "sepia_deepliif_bc",
+    "value": 0.350434,
+    "rank": 17,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:22:46Z",
+    "ciLower": 0.323326,
+    "ciUpper": 0.375928
+  },
+  {
+    "modelId": "microsoft_prov_gigapath",
+    "taskId": "sepia_lynsec",
+    "value": 0.639479,
+    "rank": 17,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.619887,
+    "ciUpper": 0.663362
+  },
+  {
+    "modelId": "microsoft_prov_gigapath",
+    "taskId": "sepia_endonuke",
+    "value": 0.793609,
+    "rank": 15,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.784172,
+    "ciUpper": 0.802408
+  },
+  {
+    "modelId": "microsoft_prov_gigapath",
+    "taskId": "sepia_pan_tumor_tlymph",
+    "value": 0.710696,
+    "rank": 19,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.696783,
+    "ciUpper": 0.72523
+  },
+  {
+    "modelId": "microsoft_prov_gigapath",
+    "taskId": "sepia_patherea",
+    "value": 0.723391,
+    "rank": 18,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.68944,
+    "ciUpper": 0.750328
+  },
+  {
+    "modelId": "microsoft_prov_gigapath",
+    "taskId": "sepia_rumc_nuclei",
+    "value": 0.595346,
+    "rank": 11,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.370916,
+    "ciUpper": 0.792374
+  },
+  {
+    "modelId": "microsoft_prov_gigapath",
+    "taskId": "sepia_rumc_pdl1",
+    "value": 0.707986,
+    "rank": 7,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.667959,
+    "ciUpper": 0.739382
+  },
+  {
+    "modelId": "microsoft_prov_gigapath",
+    "taskId": "sepia_cish",
+    "value": 0.953746,
+    "rank": 1,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.938721,
+    "ciUpper": 0.963425
+  },
+  {
+    "modelId": "microsoft_prov_gigapath",
+    "taskId": "sepia_ftu_hpa",
+    "value": 0.850865,
+    "rank": 12,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.827736,
+    "ciUpper": 0.868659
+  },
+  {
+    "modelId": "microsoft_prov_gigapath",
+    "taskId": "sepia_precise",
+    "value": 0.889817,
+    "rank": 8,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.734989,
+    "ciUpper": 0.924801
+  },
+  {
+    "modelId": "microsoft_prov_gigapath",
+    "taskId": "sepia_her2_ihc_40x",
+    "value": 0.976439,
+    "rank": 11,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.972225,
+    "ciUpper": 0.980445
+  },
+  {
+    "modelId": "microsoft_prov_gigapath",
+    "taskId": "sepia_mihic",
+    "value": 0.837547,
+    "rank": 13,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.819676,
+    "ciUpper": 0.853691
+  },
+  {
+    "modelId": "microsoft_prov_gigapath",
+    "taskId": "sepia_lysto",
+    "value": 0.807321,
+    "rank": 17,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.749881,
+    "ciUpper": 0.844136
+  },
+  {
+    "modelId": "microsoft_prov_gigapath",
+    "taskId": "sepia_adel",
+    "value": 0.890863,
+    "rank": 9,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.856084,
+    "ciUpper": 0.915995
+  },
+  {
+    "modelId": "microsoft_prov_gigapath",
+    "taskId": "sepia_her2match",
+    "value": 0.826228,
+    "rank": 6,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.56441,
+    "ciUpper": 0.957479
+  },
+  {
+    "modelId": "microsoft_prov_gigapath",
+    "taskId": "sepia_tum_her2_gt450",
+    "value": 0.702267,
+    "rank": 12,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.64132,
+    "ciUpper": 0.756007
+  },
+  {
+    "modelId": "microsoft_prov_gigapath",
+    "taskId": "sepia_tum_her2_at2",
+    "value": 0.676234,
+    "rank": 11,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.61311,
+    "ciUpper": 0.733119
+  },
+  {
+    "modelId": "microsoft_prov_gigapath",
+    "taskId": "sepia_hancock",
+    "value": 0.586763,
+    "rank": 10,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.499663,
+    "ciUpper": 0.671877
+  },
+  {
+    "modelId": "microsoft_prov_gigapath",
+    "taskId": "sepia_impress_pcr",
+    "value": 0.626369,
+    "rank": 16,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.543125,
+    "ciUpper": 0.706096
+  },
+  {
+    "modelId": "microsoft_prov_gigapath",
+    "taskId": "sepia_dlbcl_bcl2",
+    "value": 0.813989,
+    "rank": 13,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.731324,
+    "ciUpper": 0.863626
+  },
+  {
+    "modelId": "microsoft_prov_gigapath",
+    "taskId": "sepia_msk_lung_pdl1",
+    "value": 0.816197,
+    "rank": 6,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.74939,
+    "ciUpper": 0.842453
+  },
+  {
+    "modelId": "slideflow_mettle_1",
+    "taskId": "sepia_deepliif",
+    "value": 0.366635,
+    "rank": 11,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.340551,
+    "ciUpper": 0.394067
+  },
+  {
+    "modelId": "slideflow_mettle_1",
+    "taskId": "sepia_deepliif_bc",
+    "value": 0.401625,
+    "rank": 4,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:22:46Z",
+    "ciLower": 0.374166,
+    "ciUpper": 0.426848
+  },
+  {
+    "modelId": "slideflow_mettle_1",
+    "taskId": "sepia_lynsec",
+    "value": 0.662785,
+    "rank": 6,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.642482,
+    "ciUpper": 0.687348
+  },
+  {
+    "modelId": "slideflow_mettle_1",
+    "taskId": "sepia_endonuke",
+    "value": 0.809632,
+    "rank": 5,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.800598,
+    "ciUpper": 0.817574
+  },
+  {
+    "modelId": "slideflow_mettle_1",
+    "taskId": "sepia_pan_tumor_tlymph",
+    "value": 0.726534,
+    "rank": 9,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.711692,
+    "ciUpper": 0.740958
+  },
+  {
+    "modelId": "slideflow_mettle_1",
+    "taskId": "sepia_patherea",
+    "value": 0.726526,
+    "rank": 12,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.690752,
+    "ciUpper": 0.751507
+  },
+  {
+    "modelId": "slideflow_mettle_1",
+    "taskId": "sepia_rumc_nuclei",
+    "value": 0.60726,
+    "rank": 7,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.384147,
+    "ciUpper": 0.801999
+  },
+  {
+    "modelId": "slideflow_mettle_1",
+    "taskId": "sepia_rumc_pdl1",
+    "value": 0.702924,
+    "rank": 9,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.672556,
+    "ciUpper": 0.725938
+  },
+  {
+    "modelId": "slideflow_mettle_1",
+    "taskId": "sepia_cish",
+    "value": 0.950946,
+    "rank": 11,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.934676,
+    "ciUpper": 0.961772
+  },
+  {
+    "modelId": "slideflow_mettle_1",
+    "taskId": "sepia_ftu_hpa",
+    "value": 0.859557,
+    "rank": 7,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.836497,
+    "ciUpper": 0.876777
+  },
+  {
+    "modelId": "slideflow_mettle_1",
+    "taskId": "sepia_precise",
+    "value": 0.891863,
+    "rank": 7,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.744422,
+    "ciUpper": 0.928522
+  },
+  {
+    "modelId": "slideflow_mettle_1",
+    "taskId": "sepia_her2_ihc_40x",
+    "value": 0.973734,
+    "rank": 17,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.968544,
+    "ciUpper": 0.978182
+  },
+  {
+    "modelId": "slideflow_mettle_1",
+    "taskId": "sepia_mihic",
+    "value": 0.839916,
+    "rank": 12,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.821377,
+    "ciUpper": 0.856133
+  },
+  {
+    "modelId": "slideflow_mettle_1",
+    "taskId": "sepia_lysto",
+    "value": 0.80756,
+    "rank": 16,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.749783,
+    "ciUpper": 0.848747
+  },
+  {
+    "modelId": "slideflow_mettle_1",
+    "taskId": "sepia_adel",
+    "value": 0.853595,
+    "rank": 22,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.814844,
+    "ciUpper": 0.883018
+  },
+  {
+    "modelId": "slideflow_mettle_1",
+    "taskId": "sepia_her2match",
+    "value": 0.698518,
+    "rank": 19,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.398178,
+    "ciUpper": 0.872148
+  },
+  {
+    "modelId": "slideflow_mettle_1",
+    "taskId": "sepia_tum_her2_gt450",
+    "value": 0.539833,
+    "rank": 19,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.479383,
+    "ciUpper": 0.599744
+  },
+  {
+    "modelId": "slideflow_mettle_1",
+    "taskId": "sepia_tum_her2_at2",
+    "value": 0.535442,
+    "rank": 17,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.474641,
+    "ciUpper": 0.595926
+  },
+  {
+    "modelId": "slideflow_mettle_1",
+    "taskId": "sepia_hancock",
+    "value": 0.598072,
+    "rank": 6,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.479034,
+    "ciUpper": 0.709495
+  },
+  {
+    "modelId": "slideflow_mettle_1",
+    "taskId": "sepia_impress_pcr",
+    "value": 0.597277,
+    "rank": 21,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.503969,
+    "ciUpper": 0.686318
+  },
+  {
+    "modelId": "slideflow_mettle_1",
+    "taskId": "sepia_dlbcl_bcl2",
+    "value": 0.78903,
+    "rank": 22,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.704434,
+    "ciUpper": 0.839406
+  },
+  {
+    "modelId": "slideflow_mettle_1",
+    "taskId": "sepia_msk_lung_pdl1",
+    "value": 0.814547,
+    "rank": 7,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.744511,
+    "ciUpper": 0.841961
+  },
+  {
+    "modelId": "hkust_gpfm",
+    "taskId": "sepia_deepliif",
+    "value": 0.357724,
+    "rank": 18,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.332627,
+    "ciUpper": 0.383334
+  },
+  {
+    "modelId": "hkust_gpfm",
+    "taskId": "sepia_deepliif_bc",
+    "value": 0.371529,
+    "rank": 9,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:22:46Z",
+    "ciLower": 0.344206,
+    "ciUpper": 0.398124
+  },
+  {
+    "modelId": "hkust_gpfm",
+    "taskId": "sepia_lynsec",
+    "value": 0.656138,
+    "rank": 11,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.633066,
+    "ciUpper": 0.682292
+  },
+  {
+    "modelId": "hkust_gpfm",
+    "taskId": "sepia_endonuke",
+    "value": 0.805272,
+    "rank": 6,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.796514,
+    "ciUpper": 0.813526
+  },
+  {
+    "modelId": "hkust_gpfm",
+    "taskId": "sepia_pan_tumor_tlymph",
+    "value": 0.723567,
+    "rank": 14,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.709463,
+    "ciUpper": 0.737287
+  },
+  {
+    "modelId": "hkust_gpfm",
+    "taskId": "sepia_patherea",
+    "value": 0.726515,
+    "rank": 13,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.690179,
+    "ciUpper": 0.751092
+  },
+  {
+    "modelId": "hkust_gpfm",
+    "taskId": "sepia_rumc_nuclei",
+    "value": 0.581838,
+    "rank": 16,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.370625,
+    "ciUpper": 0.776725
+  },
+  {
+    "modelId": "hkust_gpfm",
+    "taskId": "sepia_rumc_pdl1",
+    "value": 0.689987,
+    "rank": 15,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.646789,
+    "ciUpper": 0.725667
+  },
+  {
+    "modelId": "hkust_gpfm",
+    "taskId": "sepia_cish",
+    "value": 0.946959,
+    "rank": 18,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.928168,
+    "ciUpper": 0.959522
+  },
+  {
+    "modelId": "hkust_gpfm",
+    "taskId": "sepia_ftu_hpa",
+    "value": 0.840792,
+    "rank": 18,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.810453,
+    "ciUpper": 0.864988
+  },
+  {
+    "modelId": "hkust_gpfm",
+    "taskId": "sepia_precise",
+    "value": 0.888749,
+    "rank": 11,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.713315,
+    "ciUpper": 0.926708
+  },
+  {
+    "modelId": "hkust_gpfm",
+    "taskId": "sepia_her2_ihc_40x",
+    "value": 0.973724,
+    "rank": 18,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.969339,
+    "ciUpper": 0.977898
+  },
+  {
+    "modelId": "hkust_gpfm",
+    "taskId": "sepia_mihic",
+    "value": 0.842497,
+    "rank": 10,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.825058,
+    "ciUpper": 0.858166
+  },
+  {
+    "modelId": "hkust_gpfm",
+    "taskId": "sepia_lysto",
+    "value": 0.834407,
+    "rank": 6,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.776363,
+    "ciUpper": 0.874104
+  },
+  {
+    "modelId": "hkust_gpfm",
+    "taskId": "sepia_adel",
+    "value": 0.893071,
+    "rank": 7,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.859369,
+    "ciUpper": 0.919714
+  },
+  {
+    "modelId": "hkust_gpfm",
+    "taskId": "sepia_her2match",
+    "value": 0.715493,
+    "rank": 16,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.324449,
+    "ciUpper": 0.940537
+  },
+  {
+    "modelId": "hkust_gpfm",
+    "taskId": "sepia_tum_her2_gt450",
+    "value": 0.606264,
+    "rank": 14,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.532448,
+    "ciUpper": 0.674503
+  },
+  {
+    "modelId": "hkust_gpfm",
+    "taskId": "sepia_tum_her2_at2",
+    "value": 0.501791,
+    "rank": 19,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.416585,
+    "ciUpper": 0.583908
+  },
+  {
+    "modelId": "hkust_gpfm",
+    "taskId": "sepia_hancock",
+    "value": 0.526882,
+    "rank": 19,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.441014,
+    "ciUpper": 0.609381
+  },
+  {
+    "modelId": "hkust_gpfm",
+    "taskId": "sepia_impress_pcr",
+    "value": 0.741101,
+    "rank": 3,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.625693,
+    "ciUpper": 0.83562
+  },
+  {
+    "modelId": "hkust_gpfm",
+    "taskId": "sepia_dlbcl_bcl2",
+    "value": 0.820874,
+    "rank": 6,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.732158,
+    "ciUpper": 0.87455
+  },
+  {
+    "modelId": "hkust_gpfm",
+    "taskId": "sepia_msk_lung_pdl1",
+    "value": 0.775557,
+    "rank": 15,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.689397,
+    "ciUpper": 0.813582
+  },
+  {
+    "modelId": "kaiko_ai_vit_b_8",
+    "taskId": "sepia_deepliif",
+    "value": 0.359851,
+    "rank": 17,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.334536,
+    "ciUpper": 0.385005
+  },
+  {
+    "modelId": "kaiko_ai_vit_b_8",
+    "taskId": "sepia_deepliif_bc",
+    "value": 0.370825,
+    "rank": 10,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:22:46Z",
+    "ciLower": 0.342821,
+    "ciUpper": 0.397299
+  },
+  {
+    "modelId": "kaiko_ai_vit_b_8",
+    "taskId": "sepia_lynsec",
+    "value": 0.687798,
+    "rank": 3,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.666148,
+    "ciUpper": 0.714091
+  },
+  {
+    "modelId": "kaiko_ai_vit_b_8",
+    "taskId": "sepia_endonuke",
+    "value": 0.827911,
+    "rank": 3,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.818423,
+    "ciUpper": 0.836801
+  },
+  {
+    "modelId": "kaiko_ai_vit_b_8",
+    "taskId": "sepia_pan_tumor_tlymph",
+    "value": 0.735604,
+    "rank": 4,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.720937,
+    "ciUpper": 0.749442
+  },
+  {
+    "modelId": "kaiko_ai_vit_b_8",
+    "taskId": "sepia_patherea",
+    "value": 0.742966,
+    "rank": 3,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.706275,
+    "ciUpper": 0.772551
+  },
+  {
+    "modelId": "kaiko_ai_vit_b_8",
+    "taskId": "sepia_rumc_nuclei",
+    "value": 0.624069,
+    "rank": 3,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.391065,
+    "ciUpper": 0.828658
+  },
+  {
+    "modelId": "kaiko_ai_vit_b_8",
+    "taskId": "sepia_rumc_pdl1",
+    "value": 0.68666,
+    "rank": 17,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.655263,
+    "ciUpper": 0.713424
+  },
+  {
+    "modelId": "kaiko_ai_vit_b_8",
+    "taskId": "sepia_cish",
+    "value": 0.944805,
+    "rank": 20,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.927771,
+    "ciUpper": 0.95689
+  },
+  {
+    "modelId": "kaiko_ai_vit_b_8",
+    "taskId": "sepia_ftu_hpa",
+    "value": 0.842525,
+    "rank": 17,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.819084,
+    "ciUpper": 0.861467
+  },
+  {
+    "modelId": "kaiko_ai_vit_b_8",
+    "taskId": "sepia_precise",
+    "value": 0.874375,
+    "rank": 22,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.663649,
+    "ciUpper": 0.919376
+  },
+  {
+    "modelId": "kaiko_ai_vit_b_8",
+    "taskId": "sepia_her2_ihc_40x",
+    "value": 0.976376,
+    "rank": 12,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.971821,
+    "ciUpper": 0.980291
+  },
+  {
+    "modelId": "kaiko_ai_vit_b_8",
+    "taskId": "sepia_mihic",
+    "value": 0.82381,
+    "rank": 19,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.805847,
+    "ciUpper": 0.839683
+  },
+  {
+    "modelId": "kaiko_ai_vit_b_8",
+    "taskId": "sepia_lysto",
+    "value": 0.802466,
+    "rank": 20,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.743706,
+    "ciUpper": 0.844746
+  },
+  {
+    "modelId": "kaiko_ai_vit_b_8",
+    "taskId": "sepia_adel",
+    "value": 0.87521,
+    "rank": 20,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.837967,
+    "ciUpper": 0.903801
+  },
+  {
+    "modelId": "kaiko_ai_vit_b_8",
+    "taskId": "sepia_her2match",
+    "value": 0.791826,
+    "rank": 10,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.504644,
+    "ciUpper": 0.94229
+  },
+  {
+    "modelId": "kaiko_ai_vit_b_8",
+    "taskId": "sepia_tum_her2_gt450",
+    "value": 0.544257,
+    "rank": 18,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.486674,
+    "ciUpper": 0.599125
+  },
+  {
+    "modelId": "kaiko_ai_vit_b_8",
+    "taskId": "sepia_tum_her2_at2",
+    "value": 0.605478,
+    "rank": 14,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.550939,
+    "ciUpper": 0.656374
+  },
+  {
+    "modelId": "kaiko_ai_vit_b_8",
+    "taskId": "sepia_hancock",
+    "value": 0.494067,
+    "rank": 22,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.400188,
+    "ciUpper": 0.582811
+  },
+  {
+    "modelId": "kaiko_ai_vit_b_8",
+    "taskId": "sepia_impress_pcr",
+    "value": 0.64756,
+    "rank": 13,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.561422,
+    "ciUpper": 0.719891
+  },
+  {
+    "modelId": "kaiko_ai_vit_b_8",
+    "taskId": "sepia_dlbcl_bcl2",
+    "value": 0.817453,
+    "rank": 10,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.737221,
+    "ciUpper": 0.863914
+  },
+  {
+    "modelId": "kaiko_ai_vit_b_8",
+    "taskId": "sepia_msk_lung_pdl1",
+    "value": 0.774361,
+    "rank": 16,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.69639,
+    "ciUpper": 0.809929
+  },
+  {
+    "modelId": "paige_ai_virchow",
+    "taskId": "sepia_deepliif",
+    "value": 0.360626,
+    "rank": 14,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.335536,
+    "ciUpper": 0.386533
+  },
+  {
+    "modelId": "paige_ai_virchow",
+    "taskId": "sepia_deepliif_bc",
+    "value": 0.346668,
+    "rank": 18,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:22:46Z",
+    "ciLower": 0.317989,
+    "ciUpper": 0.37337
+  },
+  {
+    "modelId": "paige_ai_virchow",
+    "taskId": "sepia_lynsec",
+    "value": 0.651598,
+    "rank": 15,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.630134,
+    "ciUpper": 0.676794
+  },
+  {
+    "modelId": "paige_ai_virchow",
+    "taskId": "sepia_endonuke",
+    "value": 0.801257,
+    "rank": 12,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.791776,
+    "ciUpper": 0.810079
+  },
+  {
+    "modelId": "paige_ai_virchow",
+    "taskId": "sepia_pan_tumor_tlymph",
+    "value": 0.725538,
+    "rank": 12,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.711809,
+    "ciUpper": 0.739649
+  },
+  {
+    "modelId": "paige_ai_virchow",
+    "taskId": "sepia_patherea",
+    "value": 0.725569,
+    "rank": 16,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.688059,
+    "ciUpper": 0.754375
+  },
+  {
+    "modelId": "paige_ai_virchow",
+    "taskId": "sepia_rumc_nuclei",
+    "value": 0.588174,
+    "rank": 14,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.372385,
+    "ciUpper": 0.78253
+  },
+  {
+    "modelId": "paige_ai_virchow",
+    "taskId": "sepia_rumc_pdl1",
+    "value": 0.678656,
+    "rank": 19,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.637534,
+    "ciUpper": 0.711242
+  },
+  {
+    "modelId": "paige_ai_virchow",
+    "taskId": "sepia_cish",
+    "value": 0.948986,
+    "rank": 16,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.932836,
+    "ciUpper": 0.959862
+  },
+  {
+    "modelId": "paige_ai_virchow",
+    "taskId": "sepia_ftu_hpa",
+    "value": 0.846585,
+    "rank": 15,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.823638,
+    "ciUpper": 0.865724
+  },
+  {
+    "modelId": "paige_ai_virchow",
+    "taskId": "sepia_precise",
+    "value": 0.888622,
+    "rank": 12,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.714998,
+    "ciUpper": 0.927604
+  },
+  {
+    "modelId": "paige_ai_virchow",
+    "taskId": "sepia_her2_ihc_40x",
+    "value": 0.966797,
+    "rank": 22,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.961573,
+    "ciUpper": 0.971755
+  },
+  {
+    "modelId": "paige_ai_virchow",
+    "taskId": "sepia_mihic",
+    "value": 0.845446,
+    "rank": 7,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.82739,
+    "ciUpper": 0.861582
+  },
+  {
+    "modelId": "paige_ai_virchow",
+    "taskId": "sepia_lysto",
+    "value": 0.830114,
+    "rank": 8,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.771883,
+    "ciUpper": 0.873612
+  },
+  {
+    "modelId": "paige_ai_virchow",
+    "taskId": "sepia_adel",
+    "value": 0.872975,
+    "rank": 21,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.837231,
+    "ciUpper": 0.899755
+  },
+  {
+    "modelId": "paige_ai_virchow",
+    "taskId": "sepia_her2match",
+    "value": 0.735182,
+    "rank": 14,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.428729,
+    "ciUpper": 0.922526
+  },
+  {
+    "modelId": "paige_ai_virchow",
+    "taskId": "sepia_tum_her2_gt450",
+    "value": 0.59185,
+    "rank": 16,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.525649,
+    "ciUpper": 0.653627
+  },
+  {
+    "modelId": "paige_ai_virchow",
+    "taskId": "sepia_tum_her2_at2",
+    "value": 0.611353,
+    "rank": 12,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.548078,
+    "ciUpper": 0.671659
+  },
+  {
+    "modelId": "paige_ai_virchow",
+    "taskId": "sepia_hancock",
+    "value": 0.522432,
+    "rank": 20,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.418701,
+    "ciUpper": 0.615324
+  },
+  {
+    "modelId": "paige_ai_virchow",
+    "taskId": "sepia_impress_pcr",
+    "value": 0.702098,
+    "rank": 8,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.600685,
+    "ciUpper": 0.782895
+  },
+  {
+    "modelId": "paige_ai_virchow",
+    "taskId": "sepia_dlbcl_bcl2",
+    "value": 0.822428,
+    "rank": 3,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.730179,
+    "ciUpper": 0.878722
+  },
+  {
+    "modelId": "paige_ai_virchow",
+    "taskId": "sepia_msk_lung_pdl1",
+    "value": 0.831993,
+    "rank": 2,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.761688,
+    "ciUpper": 0.861912
+  },
+  {
+    "modelId": "bioptimus_h_optimus_0",
+    "taskId": "sepia_deepliif",
+    "value": 0.370086,
+    "rank": 7,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.343601,
+    "ciUpper": 0.397847
+  },
+  {
+    "modelId": "bioptimus_h_optimus_0",
+    "taskId": "sepia_deepliif_bc",
+    "value": 0.370096,
+    "rank": 12,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:22:46Z",
+    "ciLower": 0.341886,
+    "ciUpper": 0.395874
+  },
+  {
+    "modelId": "bioptimus_h_optimus_0",
+    "taskId": "sepia_lynsec",
+    "value": 0.661911,
+    "rank": 7,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.641198,
+    "ciUpper": 0.686916
+  },
+  {
+    "modelId": "bioptimus_h_optimus_0",
+    "taskId": "sepia_endonuke",
+    "value": 0.804188,
+    "rank": 9,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.794228,
+    "ciUpper": 0.812752
+  },
+  {
+    "modelId": "bioptimus_h_optimus_0",
+    "taskId": "sepia_pan_tumor_tlymph",
+    "value": 0.710338,
+    "rank": 20,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.695199,
+    "ciUpper": 0.725099
+  },
+  {
+    "modelId": "bioptimus_h_optimus_0",
+    "taskId": "sepia_patherea",
+    "value": 0.726176,
+    "rank": 14,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.686216,
+    "ciUpper": 0.754434
+  },
+  {
+    "modelId": "bioptimus_h_optimus_0",
+    "taskId": "sepia_rumc_nuclei",
+    "value": 0.608891,
+    "rank": 6,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.387291,
+    "ciUpper": 0.807259
+  },
+  {
+    "modelId": "bioptimus_h_optimus_0",
+    "taskId": "sepia_rumc_pdl1",
+    "value": 0.692171,
+    "rank": 13,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.655167,
+    "ciUpper": 0.723306
+  },
+  {
+    "modelId": "bioptimus_h_optimus_0",
+    "taskId": "sepia_cish",
+    "value": 0.948807,
+    "rank": 17,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.932405,
+    "ciUpper": 0.959612
+  },
+  {
+    "modelId": "bioptimus_h_optimus_0",
+    "taskId": "sepia_ftu_hpa",
+    "value": 0.851724,
+    "rank": 11,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.828997,
+    "ciUpper": 0.870504
+  },
+  {
+    "modelId": "bioptimus_h_optimus_0",
+    "taskId": "sepia_precise",
+    "value": 0.886762,
+    "rank": 16,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.721567,
+    "ciUpper": 0.925398
+  },
+  {
+    "modelId": "bioptimus_h_optimus_0",
+    "taskId": "sepia_her2_ihc_40x",
+    "value": 0.96948,
+    "rank": 21,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.964391,
+    "ciUpper": 0.974152
+  },
+  {
+    "modelId": "bioptimus_h_optimus_0",
+    "taskId": "sepia_mihic",
+    "value": 0.840895,
+    "rank": 11,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.822255,
+    "ciUpper": 0.858189
+  },
+  {
+    "modelId": "bioptimus_h_optimus_0",
+    "taskId": "sepia_lysto",
+    "value": 0.826645,
+    "rank": 9,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.771204,
+    "ciUpper": 0.869293
+  },
+  {
+    "modelId": "bioptimus_h_optimus_0",
+    "taskId": "sepia_adel",
+    "value": 0.879206,
+    "rank": 17,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.843394,
+    "ciUpper": 0.90652
+  },
+  {
+    "modelId": "bioptimus_h_optimus_0",
+    "taskId": "sepia_her2match",
+    "value": 0.711907,
+    "rank": 17,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.356934,
+    "ciUpper": 0.921248
+  },
+  {
+    "modelId": "bioptimus_h_optimus_0",
+    "taskId": "sepia_tum_her2_gt450",
+    "value": 0.300533,
+    "rank": 21,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.210846,
+    "ciUpper": 0.388581
+  },
+  {
+    "modelId": "bioptimus_h_optimus_0",
+    "taskId": "sepia_tum_her2_at2",
+    "value": 0.250244,
+    "rank": 21,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.165799,
+    "ciUpper": 0.332997
+  },
+  {
+    "modelId": "bioptimus_h_optimus_0",
+    "taskId": "sepia_hancock",
+    "value": 0.552095,
+    "rank": 17,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.442647,
+    "ciUpper": 0.648367
+  },
+  {
+    "modelId": "bioptimus_h_optimus_0",
+    "taskId": "sepia_impress_pcr",
+    "value": 0.604747,
+    "rank": 18,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.517088,
+    "ciUpper": 0.687784
+  },
+  {
+    "modelId": "bioptimus_h_optimus_0",
+    "taskId": "sepia_dlbcl_bcl2",
+    "value": 0.819865,
+    "rank": 8,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.734776,
+    "ciUpper": 0.871028
+  },
+  {
+    "modelId": "bioptimus_h_optimus_0",
+    "taskId": "sepia_msk_lung_pdl1",
+    "value": 0.808903,
+    "rank": 10,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.747645,
+    "ciUpper": 0.835878
+  },
+  {
+    "modelId": "owkin_phikon_v2",
+    "taskId": "sepia_deepliif",
+    "value": 0.359891,
+    "rank": 16,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.334915,
+    "ciUpper": 0.38541
+  },
+  {
+    "modelId": "owkin_phikon_v2",
+    "taskId": "sepia_deepliif_bc",
+    "value": 0.353386,
+    "rank": 14,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:22:46Z",
+    "ciLower": 0.323889,
+    "ciUpper": 0.380548
+  },
+  {
+    "modelId": "owkin_phikon_v2",
+    "taskId": "sepia_lynsec",
+    "value": 0.638635,
+    "rank": 19,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.615675,
+    "ciUpper": 0.665816
+  },
+  {
+    "modelId": "owkin_phikon_v2",
+    "taskId": "sepia_endonuke",
+    "value": 0.788829,
+    "rank": 17,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.779621,
+    "ciUpper": 0.797702
+  },
+  {
+    "modelId": "owkin_phikon_v2",
+    "taskId": "sepia_pan_tumor_tlymph",
+    "value": 0.715942,
+    "rank": 16,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.703305,
+    "ciUpper": 0.729111
+  },
+  {
+    "modelId": "owkin_phikon_v2",
+    "taskId": "sepia_patherea",
+    "value": 0.713205,
+    "rank": 20,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.674939,
+    "ciUpper": 0.741206
+  },
+  {
+    "modelId": "owkin_phikon_v2",
+    "taskId": "sepia_rumc_nuclei",
+    "value": 0.584826,
+    "rank": 15,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.371294,
+    "ciUpper": 0.783757
+  },
+  {
+    "modelId": "owkin_phikon_v2",
+    "taskId": "sepia_rumc_pdl1",
+    "value": 0.675249,
+    "rank": 20,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.634944,
+    "ciUpper": 0.709025
+  },
+  {
+    "modelId": "owkin_phikon_v2",
+    "taskId": "sepia_cish",
+    "value": 0.946641,
+    "rank": 19,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.930443,
+    "ciUpper": 0.957854
+  },
+  {
+    "modelId": "owkin_phikon_v2",
+    "taskId": "sepia_ftu_hpa",
+    "value": 0.813794,
+    "rank": 22,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.774079,
+    "ciUpper": 0.845328
+  },
+  {
+    "modelId": "owkin_phikon_v2",
+    "taskId": "sepia_precise",
+    "value": 0.885078,
+    "rank": 18,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.696762,
+    "ciUpper": 0.925422
+  },
+  {
+    "modelId": "owkin_phikon_v2",
+    "taskId": "sepia_her2_ihc_40x",
+    "value": 0.977005,
+    "rank": 9,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.973005,
+    "ciUpper": 0.980769
+  },
+  {
+    "modelId": "owkin_phikon_v2",
+    "taskId": "sepia_mihic",
+    "value": 0.831245,
+    "rank": 18,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.813489,
+    "ciUpper": 0.847148
+  },
+  {
+    "modelId": "owkin_phikon_v2",
+    "taskId": "sepia_lysto",
+    "value": 0.818783,
+    "rank": 10,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.756836,
+    "ciUpper": 0.860404
+  },
+  {
+    "modelId": "owkin_phikon_v2",
+    "taskId": "sepia_adel",
+    "value": 0.887895,
+    "rank": 11,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.853233,
+    "ciUpper": 0.913686
+  },
+  {
+    "modelId": "owkin_phikon_v2",
+    "taskId": "sepia_her2match",
+    "value": 0.738108,
+    "rank": 13,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.360756,
+    "ciUpper": 0.948662
+  },
+  {
+    "modelId": "owkin_phikon_v2",
+    "taskId": "sepia_tum_her2_gt450",
+    "value": 0.736827,
+    "rank": 9,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.675092,
+    "ciUpper": 0.788928
+  },
+  {
+    "modelId": "owkin_phikon_v2",
+    "taskId": "sepia_tum_her2_at2",
+    "value": 0.690808,
+    "rank": 10,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.629626,
+    "ciUpper": 0.74471
+  },
+  {
+    "modelId": "owkin_phikon_v2",
+    "taskId": "sepia_hancock",
+    "value": 0.565443,
+    "rank": 15,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.456182,
+    "ciUpper": 0.66737
+  },
+  {
+    "modelId": "owkin_phikon_v2",
+    "taskId": "sepia_impress_pcr",
+    "value": 0.814152,
+    "rank": 1,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.700893,
+    "ciUpper": 0.905905
+  },
+  {
+    "modelId": "owkin_phikon_v2",
+    "taskId": "sepia_dlbcl_bcl2",
+    "value": 0.804191,
+    "rank": 17,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.719019,
+    "ciUpper": 0.858223
+  },
+  {
+    "modelId": "owkin_phikon_v2",
+    "taskId": "sepia_msk_lung_pdl1",
+    "value": 0.790546,
+    "rank": 12,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.713932,
+    "ciUpper": 0.828288
+  },
+  {
+    "modelId": "mahmood_lab_uni",
+    "taskId": "sepia_deepliif",
+    "value": 0.355067,
+    "rank": 19,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.331049,
+    "ciUpper": 0.379932
+  },
+  {
+    "modelId": "mahmood_lab_uni",
+    "taskId": "sepia_deepliif_bc",
+    "value": 0.340065,
+    "rank": 19,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:22:46Z",
+    "ciLower": 0.312846,
+    "ciUpper": 0.364165
+  },
+  {
+    "modelId": "mahmood_lab_uni",
+    "taskId": "sepia_lynsec",
+    "value": 0.635751,
+    "rank": 20,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.613774,
+    "ciUpper": 0.662745
+  },
+  {
+    "modelId": "mahmood_lab_uni",
+    "taskId": "sepia_endonuke",
+    "value": 0.789334,
+    "rank": 16,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.780336,
+    "ciUpper": 0.798291
+  },
+  {
+    "modelId": "mahmood_lab_uni",
+    "taskId": "sepia_pan_tumor_tlymph",
+    "value": 0.71416,
+    "rank": 18,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.702023,
+    "ciUpper": 0.72689
+  },
+  {
+    "modelId": "mahmood_lab_uni",
+    "taskId": "sepia_patherea",
+    "value": 0.710523,
+    "rank": 21,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.672374,
+    "ciUpper": 0.736958
+  },
+  {
+    "modelId": "mahmood_lab_uni",
+    "taskId": "sepia_rumc_nuclei",
+    "value": 0.549951,
+    "rank": 22,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.34749,
+    "ciUpper": 0.746104
+  },
+  {
+    "modelId": "mahmood_lab_uni",
+    "taskId": "sepia_rumc_pdl1",
+    "value": 0.685953,
+    "rank": 18,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.656533,
+    "ciUpper": 0.71195
+  },
+  {
+    "modelId": "mahmood_lab_uni",
+    "taskId": "sepia_cish",
+    "value": 0.951879,
+    "rank": 8,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.935674,
+    "ciUpper": 0.962226
+  },
+  {
+    "modelId": "mahmood_lab_uni",
+    "taskId": "sepia_ftu_hpa",
+    "value": 0.844785,
+    "rank": 16,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.815785,
+    "ciUpper": 0.867597
+  },
+  {
+    "modelId": "mahmood_lab_uni",
+    "taskId": "sepia_precise",
+    "value": 0.88964,
+    "rank": 9,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.735153,
+    "ciUpper": 0.923567
+  },
+  {
+    "modelId": "mahmood_lab_uni",
+    "taskId": "sepia_her2_ihc_40x",
+    "value": 0.9749,
+    "rank": 14,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.970548,
+    "ciUpper": 0.97888
+  },
+  {
+    "modelId": "mahmood_lab_uni",
+    "taskId": "sepia_mihic",
+    "value": 0.833004,
+    "rank": 16,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.814702,
+    "ciUpper": 0.849111
+  },
+  {
+    "modelId": "mahmood_lab_uni",
+    "taskId": "sepia_lysto",
+    "value": 0.806956,
+    "rank": 18,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.743589,
+    "ciUpper": 0.855667
+  },
+  {
+    "modelId": "mahmood_lab_uni",
+    "taskId": "sepia_adel",
+    "value": 0.881987,
+    "rank": 13,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.845028,
+    "ciUpper": 0.909928
+  },
+  {
+    "modelId": "mahmood_lab_uni",
+    "taskId": "sepia_her2match",
+    "value": 0.734436,
+    "rank": 15,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.329705,
+    "ciUpper": 0.965663
+  },
+  {
+    "modelId": "mahmood_lab_uni",
+    "taskId": "sepia_tum_her2_gt450",
+    "value": 0.597306,
+    "rank": 15,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.530543,
+    "ciUpper": 0.660055
+  },
+  {
+    "modelId": "mahmood_lab_uni",
+    "taskId": "sepia_tum_her2_at2",
+    "value": 0.529108,
+    "rank": 18,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.455167,
+    "ciUpper": 0.602709
+  },
+  {
+    "modelId": "mahmood_lab_uni",
+    "taskId": "sepia_hancock",
+    "value": 0.574713,
+    "rank": 13,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.458814,
+    "ciUpper": 0.677565
+  },
+  {
+    "modelId": "mahmood_lab_uni",
+    "taskId": "sepia_impress_pcr",
+    "value": 0.716949,
+    "rank": 5,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.611363,
+    "ciUpper": 0.808232
+  },
+  {
+    "modelId": "mahmood_lab_uni",
+    "taskId": "sepia_dlbcl_bcl2",
+    "value": 0.822361,
+    "rank": 4,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.741791,
+    "ciUpper": 0.871736
+  },
+  {
+    "modelId": "mahmood_lab_uni",
+    "taskId": "sepia_msk_lung_pdl1",
+    "value": 0.81653,
+    "rank": 5,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.756377,
+    "ciUpper": 0.839084
+  },
+  {
+    "modelId": "mahmood_lab_conch_1_5",
+    "taskId": "sepia_deepliif",
+    "value": 0.348019,
+    "rank": 20,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.324361,
+    "ciUpper": 0.372608
+  },
+  {
+    "modelId": "mahmood_lab_conch_1_5",
+    "taskId": "sepia_deepliif_bc",
+    "value": 0.3159,
+    "rank": 22,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:22:46Z",
+    "ciLower": 0.286627,
+    "ciUpper": 0.342907
+  },
+  {
+    "modelId": "mahmood_lab_conch_1_5",
+    "taskId": "sepia_lynsec",
+    "value": 0.622033,
+    "rank": 21,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.598517,
+    "ciUpper": 0.649693
+  },
+  {
+    "modelId": "mahmood_lab_conch_1_5",
+    "taskId": "sepia_endonuke",
+    "value": 0.771345,
+    "rank": 21,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.761547,
+    "ciUpper": 0.780382
+  },
+  {
+    "modelId": "mahmood_lab_conch_1_5",
+    "taskId": "sepia_pan_tumor_tlymph",
+    "value": 0.714916,
+    "rank": 17,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.699138,
+    "ciUpper": 0.729854
+  },
+  {
+    "modelId": "mahmood_lab_conch_1_5",
+    "taskId": "sepia_patherea",
+    "value": 0.717545,
+    "rank": 19,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.680408,
+    "ciUpper": 0.742776
+  },
+  {
+    "modelId": "mahmood_lab_conch_1_5",
+    "taskId": "sepia_rumc_nuclei",
+    "value": 0.569065,
+    "rank": 20,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.362608,
+    "ciUpper": 0.765113
+  },
+  {
+    "modelId": "mahmood_lab_conch_1_5",
+    "taskId": "sepia_rumc_pdl1",
+    "value": 0.689094,
+    "rank": 16,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.654369,
+    "ciUpper": 0.717879
+  },
+  {
+    "modelId": "mahmood_lab_conch_1_5",
+    "taskId": "sepia_cish",
+    "value": 0.949156,
+    "rank": 15,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.934842,
+    "ciUpper": 0.959043
+  },
+  {
+    "modelId": "mahmood_lab_conch_1_5",
+    "taskId": "sepia_ftu_hpa",
+    "value": 0.847615,
+    "rank": 14,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.82819,
+    "ciUpper": 0.863825
+  },
+  {
+    "modelId": "mahmood_lab_conch_1_5",
+    "taskId": "sepia_precise",
+    "value": 0.885382,
+    "rank": 17,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.70498,
+    "ciUpper": 0.92569
+  },
+  {
+    "modelId": "mahmood_lab_conch_1_5",
+    "taskId": "sepia_her2_ihc_40x",
+    "value": 0.969708,
+    "rank": 20,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.964833,
+    "ciUpper": 0.973933
+  },
+  {
+    "modelId": "mahmood_lab_conch_1_5",
+    "taskId": "sepia_mihic",
+    "value": 0.78815,
+    "rank": 22,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.766708,
+    "ciUpper": 0.805123
+  },
+  {
+    "modelId": "mahmood_lab_conch_1_5",
+    "taskId": "sepia_lysto",
+    "value": 0.776097,
+    "rank": 22,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.724538,
+    "ciUpper": 0.815187
+  },
+  {
+    "modelId": "mahmood_lab_conch_1_5",
+    "taskId": "sepia_adel",
+    "value": 0.897389,
+    "rank": 4,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.862835,
+    "ciUpper": 0.92209
+  },
+  {
+    "modelId": "mahmood_lab_conch_1_5",
+    "taskId": "sepia_her2match",
+    "value": 0.815096,
+    "rank": 8,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.559404,
+    "ciUpper": 0.954846
+  },
+  {
+    "modelId": "mahmood_lab_conch_1_5",
+    "taskId": "sepia_tum_her2_gt450",
+    "value": 0.769613,
+    "rank": 3,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.713166,
+    "ciUpper": 0.815295
+  },
+  {
+    "modelId": "mahmood_lab_conch_1_5",
+    "taskId": "sepia_tum_her2_at2",
+    "value": 0.742864,
+    "rank": 6,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.686882,
+    "ciUpper": 0.790788
+  },
+  {
+    "modelId": "mahmood_lab_conch_1_5",
+    "taskId": "sepia_hancock",
+    "value": 0.596218,
+    "rank": 7,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.485459,
+    "ciUpper": 0.706353
+  },
+  {
+    "modelId": "mahmood_lab_conch_1_5",
+    "taskId": "sepia_impress_pcr",
+    "value": 0.675074,
+    "rank": 9,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.575337,
+    "ciUpper": 0.762496
+  },
+  {
+    "modelId": "mahmood_lab_conch_1_5",
+    "taskId": "sepia_dlbcl_bcl2",
+    "value": 0.81835,
+    "rank": 9,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.746144,
+    "ciUpper": 0.857559
+  },
+  {
+    "modelId": "mahmood_lab_conch_1_5",
+    "taskId": "sepia_msk_lung_pdl1",
+    "value": 0.797788,
+    "rank": 11,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.724148,
+    "ciUpper": 0.826333
+  },
+  {
+    "modelId": "bioptimus_h0_mini",
+    "taskId": "sepia_deepliif",
+    "value": 0.366679,
+    "rank": 10,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.342024,
+    "ciUpper": 0.393266
+  },
+  {
+    "modelId": "bioptimus_h0_mini",
+    "taskId": "sepia_deepliif_bc",
+    "value": 0.350699,
+    "rank": 16,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:22:46Z",
+    "ciLower": 0.318613,
+    "ciUpper": 0.380331
+  },
+  {
+    "modelId": "bioptimus_h0_mini",
+    "taskId": "sepia_lynsec",
+    "value": 0.651808,
+    "rank": 14,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.630588,
+    "ciUpper": 0.676682
+  },
+  {
+    "modelId": "bioptimus_h0_mini",
+    "taskId": "sepia_endonuke",
+    "value": 0.787983,
+    "rank": 18,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.778585,
+    "ciUpper": 0.796546
+  },
+  {
+    "modelId": "bioptimus_h0_mini",
+    "taskId": "sepia_pan_tumor_tlymph",
+    "value": 0.726426,
+    "rank": 10,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.713375,
+    "ciUpper": 0.739867
+  },
+  {
+    "modelId": "bioptimus_h0_mini",
+    "taskId": "sepia_patherea",
+    "value": 0.736992,
+    "rank": 6,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.699976,
+    "ciUpper": 0.760189
+  },
+  {
+    "modelId": "bioptimus_h0_mini",
+    "taskId": "sepia_rumc_nuclei",
+    "value": 0.578197,
+    "rank": 17,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.365403,
+    "ciUpper": 0.773757
+  },
+  {
+    "modelId": "bioptimus_h0_mini",
+    "taskId": "sepia_rumc_pdl1",
+    "value": 0.700218,
+    "rank": 11,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.667981,
+    "ciUpper": 0.724641
+  },
+  {
+    "modelId": "bioptimus_h0_mini",
+    "taskId": "sepia_cish",
+    "value": 0.9507,
+    "rank": 12,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.93505,
+    "ciUpper": 0.961133
+  },
+  {
+    "modelId": "bioptimus_h0_mini",
+    "taskId": "sepia_ftu_hpa",
+    "value": 0.836704,
+    "rank": 19,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.808521,
+    "ciUpper": 0.859445
+  },
+  {
+    "modelId": "bioptimus_h0_mini",
+    "taskId": "sepia_precise",
+    "value": 0.882403,
+    "rank": 19,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.706809,
+    "ciUpper": 0.922312
+  },
+  {
+    "modelId": "bioptimus_h0_mini",
+    "taskId": "sepia_her2_ihc_40x",
+    "value": 0.976184,
+    "rank": 13,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.971294,
+    "ciUpper": 0.980381
+  },
+  {
+    "modelId": "bioptimus_h0_mini",
+    "taskId": "sepia_mihic",
+    "value": 0.834193,
+    "rank": 15,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.815462,
+    "ciUpper": 0.850248
+  },
+  {
+    "modelId": "bioptimus_h0_mini",
+    "taskId": "sepia_lysto",
+    "value": 0.815605,
+    "rank": 13,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.765306,
+    "ciUpper": 0.853887
+  },
+  {
+    "modelId": "bioptimus_h0_mini",
+    "taskId": "sepia_adel",
+    "value": 0.879006,
+    "rank": 18,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.84511,
+    "ciUpper": 0.903601
+  },
+  {
+    "modelId": "bioptimus_h0_mini",
+    "taskId": "sepia_her2match",
+    "value": 0.525586,
+    "rank": 22,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.222564,
+    "ciUpper": 0.799038
+  },
+  {
+    "modelId": "bioptimus_h0_mini",
+    "taskId": "sepia_tum_her2_gt450",
+    "value": 0.252061,
+    "rank": 22,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.154879,
+    "ciUpper": 0.350146
+  },
+  {
+    "modelId": "bioptimus_h0_mini",
+    "taskId": "sepia_tum_her2_at2",
+    "value": 0.232288,
+    "rank": 22,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.137645,
+    "ciUpper": 0.328653
+  },
+  {
+    "modelId": "bioptimus_h0_mini",
+    "taskId": "sepia_hancock",
+    "value": 0.582128,
+    "rank": 12,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.498776,
+    "ciUpper": 0.660504
+  },
+  {
+    "modelId": "bioptimus_h0_mini",
+    "taskId": "sepia_impress_pcr",
+    "value": 0.616443,
+    "rank": 17,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.537673,
+    "ciUpper": 0.687483
+  },
+  {
+    "modelId": "bioptimus_h0_mini",
+    "taskId": "sepia_dlbcl_bcl2",
+    "value": 0.814642,
+    "rank": 12,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.726865,
+    "ciUpper": 0.870328
+  },
+  {
+    "modelId": "bioptimus_h0_mini",
+    "taskId": "sepia_msk_lung_pdl1",
+    "value": 0.773386,
+    "rank": 18,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.703229,
+    "ciUpper": 0.809634
+  },
+  {
+    "modelId": "kaiko_ai_midnight_12k",
+    "taskId": "sepia_deepliif",
+    "value": 0.343075,
+    "rank": 21,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.31795,
+    "ciUpper": 0.367769
+  },
+  {
+    "modelId": "kaiko_ai_midnight_12k",
+    "taskId": "sepia_deepliif_bc",
+    "value": 0.325915,
+    "rank": 20,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:22:46Z",
+    "ciLower": 0.296182,
+    "ciUpper": 0.355048
+  },
+  {
+    "modelId": "kaiko_ai_midnight_12k",
+    "taskId": "sepia_lynsec",
+    "value": 0.638943,
+    "rank": 18,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.617141,
+    "ciUpper": 0.664976
+  },
+  {
+    "modelId": "kaiko_ai_midnight_12k",
+    "taskId": "sepia_endonuke",
+    "value": 0.757543,
+    "rank": 22,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.74705,
+    "ciUpper": 0.767058
+  },
+  {
+    "modelId": "kaiko_ai_midnight_12k",
+    "taskId": "sepia_pan_tumor_tlymph",
+    "value": 0.705478,
+    "rank": 21,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.689107,
+    "ciUpper": 0.719779
+  },
+  {
+    "modelId": "kaiko_ai_midnight_12k",
+    "taskId": "sepia_patherea",
+    "value": 0.739499,
+    "rank": 4,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.697882,
+    "ciUpper": 0.76505
+  },
+  {
+    "modelId": "kaiko_ai_midnight_12k",
+    "taskId": "sepia_rumc_nuclei",
+    "value": 0.5707,
+    "rank": 19,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.360947,
+    "ciUpper": 0.767022
+  },
+  {
+    "modelId": "kaiko_ai_midnight_12k",
+    "taskId": "sepia_rumc_pdl1",
+    "value": 0.667766,
+    "rank": 21,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.636309,
+    "ciUpper": 0.694092
+  },
+  {
+    "modelId": "kaiko_ai_midnight_12k",
+    "taskId": "sepia_cish",
+    "value": 0.943773,
+    "rank": 21,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.927461,
+    "ciUpper": 0.955728
+  },
+  {
+    "modelId": "kaiko_ai_midnight_12k",
+    "taskId": "sepia_ftu_hpa",
+    "value": 0.83213,
+    "rank": 21,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.808267,
+    "ciUpper": 0.851515
+  },
+  {
+    "modelId": "kaiko_ai_midnight_12k",
+    "taskId": "sepia_precise",
+    "value": 0.879572,
+    "rank": 20,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.679367,
+    "ciUpper": 0.921966
+  },
+  {
+    "modelId": "kaiko_ai_midnight_12k",
+    "taskId": "sepia_her2_ihc_40x",
+    "value": 0.981457,
+    "rank": 4,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.977412,
+    "ciUpper": 0.984966
+  },
+  {
+    "modelId": "kaiko_ai_midnight_12k",
+    "taskId": "sepia_mihic",
+    "value": 0.817569,
+    "rank": 21,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.795791,
+    "ciUpper": 0.835973
+  },
+  {
+    "modelId": "kaiko_ai_midnight_12k",
+    "taskId": "sepia_lysto",
+    "value": 0.816376,
+    "rank": 12,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.759366,
+    "ciUpper": 0.861791
+  },
+  {
+    "modelId": "kaiko_ai_midnight_12k",
+    "taskId": "sepia_adel",
+    "value": 0.880432,
+    "rank": 14,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.844998,
+    "ciUpper": 0.907299
+  },
+  {
+    "modelId": "kaiko_ai_midnight_12k",
+    "taskId": "sepia_her2match",
+    "value": 0.632424,
+    "rank": 21,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.274354,
+    "ciUpper": 0.848682
+  },
+  {
+    "modelId": "kaiko_ai_midnight_12k",
+    "taskId": "sepia_tum_her2_gt450",
+    "value": 0.703509,
+    "rank": 11,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.642343,
+    "ciUpper": 0.756957
+  },
+  {
+    "modelId": "kaiko_ai_midnight_12k",
+    "taskId": "sepia_tum_her2_at2",
+    "value": 0.597327,
+    "rank": 15,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.53624,
+    "ciUpper": 0.653477
+  },
+  {
+    "modelId": "kaiko_ai_midnight_12k",
+    "taskId": "sepia_hancock",
+    "value": 0.536707,
+    "rank": 18,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.421378,
+    "ciUpper": 0.649145
+  },
+  {
+    "modelId": "kaiko_ai_midnight_12k",
+    "taskId": "sepia_impress_pcr",
+    "value": 0.636682,
+    "rank": 14,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.509839,
+    "ciUpper": 0.749388
+  },
+  {
+    "modelId": "kaiko_ai_midnight_12k",
+    "taskId": "sepia_dlbcl_bcl2",
+    "value": 0.801018,
+    "rank": 19,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.720784,
+    "ciUpper": 0.853267
+  },
+  {
+    "modelId": "kaiko_ai_midnight_12k",
+    "taskId": "sepia_msk_lung_pdl1",
+    "value": 0.753742,
+    "rank": 21,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.669566,
+    "ciUpper": 0.797268
+  },
+  {
+    "modelId": "hust_stainnet_base",
+    "taskId": "sepia_deepliif",
+    "value": 0.337491,
+    "rank": 22,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.313591,
+    "ciUpper": 0.362443
+  },
+  {
+    "modelId": "hust_stainnet_base",
+    "taskId": "sepia_deepliif_bc",
+    "value": 0.321691,
+    "rank": 21,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:22:46Z",
+    "ciLower": 0.298678,
+    "ciUpper": 0.343405
+  },
+  {
+    "modelId": "hust_stainnet_base",
+    "taskId": "sepia_lynsec",
+    "value": 0.615365,
+    "rank": 22,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.591057,
+    "ciUpper": 0.645063
+  },
+  {
+    "modelId": "hust_stainnet_base",
+    "taskId": "sepia_endonuke",
+    "value": 0.774156,
+    "rank": 20,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.764174,
+    "ciUpper": 0.784045
+  },
+  {
+    "modelId": "hust_stainnet_base",
+    "taskId": "sepia_pan_tumor_tlymph",
+    "value": 0.692551,
+    "rank": 22,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.670384,
+    "ciUpper": 0.712045
+  },
+  {
+    "modelId": "hust_stainnet_base",
+    "taskId": "sepia_patherea",
+    "value": 0.691681,
+    "rank": 22,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.657191,
+    "ciUpper": 0.713819
+  },
+  {
+    "modelId": "hust_stainnet_base",
+    "taskId": "sepia_rumc_nuclei",
+    "value": 0.566587,
+    "rank": 21,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.357601,
+    "ciUpper": 0.756603
+  },
+  {
+    "modelId": "hust_stainnet_base",
+    "taskId": "sepia_rumc_pdl1",
+    "value": 0.656864,
+    "rank": 22,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.616405,
+    "ciUpper": 0.690535
+  },
+  {
+    "modelId": "hust_stainnet_base",
+    "taskId": "sepia_cish",
+    "value": 0.943155,
+    "rank": 22,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.926288,
+    "ciUpper": 0.954937
+  },
+  {
+    "modelId": "hust_stainnet_base",
+    "taskId": "sepia_ftu_hpa",
+    "value": 0.836075,
+    "rank": 20,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.815327,
+    "ciUpper": 0.852518
+  },
+  {
+    "modelId": "hust_stainnet_base",
+    "taskId": "sepia_precise",
+    "value": 0.877939,
+    "rank": 21,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.67978,
+    "ciUpper": 0.918944
+  },
+  {
+    "modelId": "hust_stainnet_base",
+    "taskId": "sepia_her2_ihc_40x",
+    "value": 0.978654,
+    "rank": 7,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.97485,
+    "ciUpper": 0.982265
+  },
+  {
+    "modelId": "hust_stainnet_base",
+    "taskId": "sepia_mihic",
+    "value": 0.823203,
+    "rank": 20,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.805379,
+    "ciUpper": 0.839338
+  },
+  {
+    "modelId": "hust_stainnet_base",
+    "taskId": "sepia_lysto",
+    "value": 0.790615,
+    "rank": 21,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.711392,
+    "ciUpper": 0.842285
+  },
+  {
+    "modelId": "hust_stainnet_base",
+    "taskId": "sepia_adel",
+    "value": 0.879911,
+    "rank": 15,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.843171,
+    "ciUpper": 0.907715
+  },
+  {
+    "modelId": "hust_stainnet_base",
+    "taskId": "sepia_her2match",
+    "value": 0.803084,
+    "rank": 9,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.542758,
+    "ciUpper": 0.930023
+  },
+  {
+    "modelId": "hust_stainnet_base",
+    "taskId": "sepia_tum_her2_gt450",
+    "value": 0.513253,
+    "rank": 20,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.456923,
+    "ciUpper": 0.568656
+  },
+  {
+    "modelId": "hust_stainnet_base",
+    "taskId": "sepia_tum_her2_at2",
+    "value": 0.605632,
+    "rank": 13,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.547878,
+    "ciUpper": 0.657126
+  },
+  {
+    "modelId": "hust_stainnet_base",
+    "taskId": "sepia_hancock",
+    "value": 0.517427,
+    "rank": 21,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.413921,
+    "ciUpper": 0.613664
+  },
+  {
+    "modelId": "hust_stainnet_base",
+    "taskId": "sepia_impress_pcr",
+    "value": 0.663735,
+    "rank": 12,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.576929,
+    "ciUpper": 0.746067
+  },
+  {
+    "modelId": "hust_stainnet_base",
+    "taskId": "sepia_dlbcl_bcl2",
+    "value": 0.820902,
+    "rank": 5,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.737826,
+    "ciUpper": 0.86942
+  },
+  {
+    "modelId": "hust_stainnet_base",
+    "taskId": "sepia_msk_lung_pdl1",
+    "value": 0.812157,
+    "rank": 8,
+    "source": "sepia",
+    "retrievedAt": "2026-12-15T17:14:42Z",
+    "ciLower": 0.745557,
+    "ciUpper": 0.83809
+  },
+  {
+    "modelId": "waiv_squall",
+    "taskId": "sepia_aggregate",
+    "value": 4.45,
+    "source": "sepia"
+  },
+  {
+    "modelId": "aignostics_rudolfv_2",
+    "taskId": "sepia_aggregate",
+    "value": 4.68,
+    "source": "sepia"
+  },
+  {
+    "modelId": "mahmood_lab_uni2",
+    "taskId": "sepia_aggregate",
+    "value": 6.77,
+    "source": "sepia"
+  },
+  {
+    "modelId": "paige_ai_virchow2",
+    "taskId": "sepia_aggregate",
+    "value": 8.0,
+    "source": "sepia"
+  },
+  {
+    "modelId": "genbio_ai_genbio_pathfm",
+    "taskId": "sepia_aggregate",
+    "value": 8.55,
+    "source": "sepia"
+  },
+  {
+    "modelId": "octopath_nemo_open",
+    "taskId": "sepia_aggregate",
+    "value": 8.73,
+    "source": "sepia"
+  },
+  {
+    "modelId": "hist_ai_hibou_l",
+    "taskId": "sepia_aggregate",
+    "value": 8.77,
+    "source": "sepia"
+  },
+  {
+    "modelId": "tum_pathryoshka_b",
+    "taskId": "sepia_aggregate",
+    "value": 9.73,
+    "source": "sepia"
+  },
+  {
+    "modelId": "bioptimus_h_optimus_1",
+    "taskId": "sepia_aggregate",
+    "value": 10.73,
+    "source": "sepia"
+  },
+  {
+    "modelId": "prism_omni_large",
+    "taskId": "sepia_aggregate",
+    "value": 11.41,
+    "source": "sepia"
+  },
+  {
+    "modelId": "microsoft_prov_gigapath",
+    "taskId": "sepia_aggregate",
+    "value": 11.86,
+    "source": "sepia"
+  },
+  {
+    "modelId": "slideflow_mettle_1",
+    "taskId": "sepia_aggregate",
+    "value": 12.09,
+    "source": "sepia"
+  },
+  {
+    "modelId": "hkust_gpfm",
+    "taskId": "sepia_aggregate",
+    "value": 12.82,
+    "source": "sepia"
+  },
+  {
+    "modelId": "kaiko_ai_vit_b_8",
+    "taskId": "sepia_aggregate",
+    "value": 13.32,
+    "source": "sepia"
+  },
+  {
+    "modelId": "paige_ai_virchow",
+    "taskId": "sepia_aggregate",
+    "value": 13.45,
+    "source": "sepia"
+  },
+  {
+    "modelId": "bioptimus_h_optimus_0",
+    "taskId": "sepia_aggregate",
+    "value": 13.73,
+    "source": "sepia"
+  },
+  {
+    "modelId": "owkin_phikon_v2",
+    "taskId": "sepia_aggregate",
+    "value": 14.59,
+    "source": "sepia"
+  },
+  {
+    "modelId": "mahmood_lab_uni",
+    "taskId": "sepia_aggregate",
+    "value": 14.64,
+    "source": "sepia"
+  },
+  {
+    "modelId": "mahmood_lab_conch_1_5",
+    "taskId": "sepia_aggregate",
+    "value": 14.68,
+    "source": "sepia"
+  },
+  {
+    "modelId": "bioptimus_h0_mini",
+    "taskId": "sepia_aggregate",
+    "value": 15.27,
+    "source": "sepia"
+  },
+  {
+    "modelId": "kaiko_ai_midnight_12k",
+    "taskId": "sepia_aggregate",
+    "value": 17.18,
+    "source": "sepia"
+  },
+  {
+    "modelId": "hust_stainnet_base",
+    "taskId": "sepia_aggregate",
+    "value": 17.55,
+    "source": "sepia"
   }
 ]

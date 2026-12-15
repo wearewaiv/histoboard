@@ -28,6 +28,7 @@ export const ALL_PERFORMANCE_BENCHMARKS: BenchmarkOption[] = [
   { id: "stanford", label: "Stanford PathBench" },
   { id: "hest", label: "HEST" },
   { id: "pfm_densebench", label: "PFM-DenseBench" },
+  { id: "sepia", label: "Sepia (IHC)" },
   { id: "sinai", label: "Sinai SSL" },
   { id: "stamp", label: "STAMP" },
   { id: "thunder", label: "THUNDER" },
@@ -49,6 +50,8 @@ export const ALL_BENCHMARKS: BenchmarkOption[] = [
   { id: "bc_survival_gustafsson", label: "BC Survival" },
   // Segmentation benchmarks
   { id: "pfm_densebench", label: "PFM-DenseBench" },
+  // Immunohistochemistry benchmarks
+  { id: "sepia", label: "Sepia (IHC)" },
   // Robustness benchmarks
   { id: "pathorob", label: "PathoROB" },
   { id: "plism", label: "Plismbench" },
@@ -73,6 +76,7 @@ export function parseModelParams(params: string): number {
 const mean = (values: number[]) => values.reduce((a, b) => a + b, 0) / values.length;
 const aggregates: Record<string, string> = {
   thunder: "thunder_ranksum", pfm_densebench: "pfm_densebench_avgrank", croma: "croma_aggregate",
+  sepia: "sepia_aggregate",
 };
 
 /** Use official lower-is-better aggregates where supplied. Otherwise require

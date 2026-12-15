@@ -3577,5 +3577,207 @@
     "category": "Confounder Robustness",
     "organ": "esophagus",
     "metric": "croma"
+  },
+  {
+    "id": "sepia_deepliif",
+    "benchmarkId": "sepia",
+    "name": "DeepLIIF",
+    "category": "Instance segmentation",
+    "organ": "multi-organ",
+    "metric": "mPQ",
+    "marker": "Ki-67"
+  },
+  {
+    "id": "sepia_deepliif_bc",
+    "benchmarkId": "sepia",
+    "name": "DeepLIIF-BC",
+    "category": "Instance segmentation",
+    "organ": "breast",
+    "metric": "mPQ",
+    "marker": "Ki-67",
+    "externalOf": "sepia_deepliif"
+  },
+  {
+    "id": "sepia_lynsec",
+    "benchmarkId": "sepia",
+    "name": "LyNSeC",
+    "category": "Instance segmentation",
+    "organ": "lymph",
+    "metric": "mPQ",
+    "marker": "CD3, Ki-67, ERG"
+  },
+  {
+    "id": "sepia_endonuke",
+    "benchmarkId": "sepia",
+    "name": "EndoNuke",
+    "category": "Cell detection",
+    "organ": "endometrium",
+    "metric": "mF1",
+    "marker": "ER, PR"
+  },
+  {
+    "id": "sepia_pan_tumor_tlymph",
+    "benchmarkId": "sepia",
+    "name": "Pan-Tumor T-Lymphocyte",
+    "category": "Cell detection",
+    "organ": "multi-organ",
+    "metric": "mF1",
+    "marker": "CD3"
+  },
+  {
+    "id": "sepia_patherea",
+    "benchmarkId": "sepia",
+    "name": "Patherea",
+    "category": "Cell detection",
+    "organ": "multi-organ",
+    "metric": "mF1",
+    "marker": "Ki-67"
+  },
+  {
+    "id": "sepia_rumc_nuclei",
+    "benchmarkId": "sepia",
+    "name": "RUMC-Nuclei",
+    "category": "Cell detection",
+    "organ": "lung",
+    "metric": "F1",
+    "marker": "PD-L1"
+  },
+  {
+    "id": "sepia_rumc_pdl1",
+    "benchmarkId": "sepia",
+    "name": "RUMC-PDL1",
+    "category": "Cell detection",
+    "organ": "lung",
+    "metric": "mF1",
+    "marker": "PD-L1"
+  },
+  {
+    "id": "sepia_cish",
+    "benchmarkId": "sepia",
+    "name": "CISH",
+    "category": "Semantic segmentation",
+    "organ": "colorectal",
+    "metric": "dice",
+    "marker": "13 markers"
+  },
+  {
+    "id": "sepia_ftu_hpa",
+    "benchmarkId": "sepia",
+    "name": "FTU-HPA",
+    "category": "Semantic segmentation",
+    "organ": "multi-organ",
+    "metric": "dice",
+    "marker": "DAB IHC (unspecified)"
+  },
+  {
+    "id": "sepia_precise",
+    "benchmarkId": "sepia",
+    "name": "PRECISE",
+    "category": "Semantic segmentation",
+    "organ": "prostate",
+    "metric": "mDice",
+    "marker": "HMWCK, AMACR"
+  },
+  {
+    "id": "sepia_her2_ihc_40x",
+    "benchmarkId": "sepia",
+    "name": "HER2-IHC-40x",
+    "category": "Tile classification",
+    "organ": "breast",
+    "metric": "qwk",
+    "marker": "HER2"
+  },
+  {
+    "id": "sepia_mihic",
+    "benchmarkId": "sepia",
+    "name": "MIHIC",
+    "category": "Tile classification",
+    "organ": "lung",
+    "metric": "balanced_accuracy",
+    "marker": "12 markers"
+  },
+  {
+    "id": "sepia_lysto",
+    "benchmarkId": "sepia",
+    "name": "LYSTO",
+    "category": "Tile regression",
+    "organ": "multi-organ",
+    "metric": "qwk",
+    "marker": "CD3, CD8"
+  },
+  {
+    "id": "sepia_adel",
+    "benchmarkId": "sepia",
+    "name": "ADEL",
+    "category": "Slide classification",
+    "organ": "breast",
+    "metric": "qwk",
+    "marker": "HER2"
+  },
+  {
+    "id": "sepia_her2match",
+    "benchmarkId": "sepia",
+    "name": "HER2match",
+    "category": "Slide classification",
+    "organ": "breast",
+    "metric": "qwk",
+    "marker": "HER2",
+    "externalOf": "sepia_adel"
+  },
+  {
+    "id": "sepia_tum_her2_gt450",
+    "benchmarkId": "sepia",
+    "name": "TUM-HER2 GT450",
+    "category": "Slide classification",
+    "organ": "breast",
+    "metric": "qwk",
+    "marker": "HER2",
+    "externalOf": "sepia_adel"
+  },
+  {
+    "id": "sepia_tum_her2_at2",
+    "benchmarkId": "sepia",
+    "name": "TUM-HER2 AT2",
+    "category": "Slide classification",
+    "organ": "breast",
+    "metric": "qwk",
+    "marker": "HER2",
+    "externalOf": "sepia_adel"
+  },
+  {
+    "id": "sepia_hancock",
+    "benchmarkId": "sepia",
+    "name": "HANCOCK",
+    "category": "Slide classification",
+    "organ": "head-neck",
+    "metric": "auroc",
+    "marker": "PD-L1"
+  },
+  {
+    "id": "sepia_impress_pcr",
+    "benchmarkId": "sepia",
+    "name": "IMPRESS-pCR",
+    "category": "Slide classification",
+    "organ": "breast",
+    "metric": "auroc",
+    "marker": "PD-L1, CD163, CD8"
+  },
+  {
+    "id": "sepia_dlbcl_bcl2",
+    "benchmarkId": "sepia",
+    "name": "DLBCL-BCL2",
+    "category": "Slide regression",
+    "organ": "lymph",
+    "metric": "spearman",
+    "marker": "BCL2"
+  },
+  {
+    "id": "sepia_msk_lung_pdl1",
+    "benchmarkId": "sepia",
+    "name": "MSK-Lung-PDL1",
+    "category": "Slide regression",
+    "organ": "lung",
+    "metric": "spearman",
+    "marker": "PD-L1"
   }
 ]

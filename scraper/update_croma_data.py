@@ -330,8 +330,9 @@ def main() -> None:
     with open(TASKS_PATH) as f:
         tasks: list[dict] = json.load(f)
 
-    tasks_out = [t for t in tasks if t.get("benchmarkId") != BENCHMARK_ID]
-    tasks_out.extend(TASK_DEFS)
+    tasks_out = splice_in_place(
+        tasks, lambda t: t.get("benchmarkId") == BENCHMARK_ID, TASK_DEFS
+    )
 
     with open(TASKS_PATH, "w") as f:
         json.dump(tasks_out, f, indent=2, ensure_ascii=False)
