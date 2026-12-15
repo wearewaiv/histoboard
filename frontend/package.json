@@ -26,7 +26,7 @@
     "simplex-noise": "^4.0.3",
     "tailwind-merge": "^3.4.0",
     "vega": "^6.2.0",
-    "vega-embed": "^7.2.0",
+    "vega-embed": "^7.4.0",
     "vega-lite": "^6.4.3"
   },
   "overrides": {
