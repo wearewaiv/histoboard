@@ -203,8 +203,10 @@ export default function TimelinePage() {
                                 ) : (
                                   <Badge
                                     variant="outline"
+                                    // Capped width: a long method wraps inside
+                                    // the card instead of overflowing it.
                                     className={cn(
-                                      "text-xs flex-shrink-0 border-transparent",
+                                      "text-xs flex-shrink-0 max-w-[75%] text-right leading-tight border-transparent",
                                       getTrainingMethodColors(model.trainingMethod).bg,
                                       getTrainingMethodColors(model.trainingMethod).text
                                     )}

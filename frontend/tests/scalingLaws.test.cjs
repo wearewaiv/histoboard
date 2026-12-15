@@ -20,7 +20,7 @@ test('THUNDER uses rank sum, not a mixture of F1, ECE and attack drop', () => {
   assert.equal(scores.get('a'), 1); assert.equal(scores.get('b'), 0);
 });
 test('all official rank aggregates are lower-is-better', () => {
-  for (const [bench, id] of [['croma', 'croma_aggregate'], ['pfm_densebench', 'pfm_densebench_avgrank']]) {
+  for (const [bench, id] of [['croma', 'croma_aggregate'], ['pfm_densebench', 'pfm_densebench_avgrank'], ['sepia', 'sepia_aggregate'], ['sepia_her2_robustness', 'sepia_her2_robustness_aggregate']]) {
     const s = normalizedBenchmarkScores(bench, [], [result('a', id, 1), result('b', id, 5)]);
     assert.equal(s.get('a'), 1); assert.equal(s.get('b'), 0);
   }

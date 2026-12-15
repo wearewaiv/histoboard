@@ -2,6 +2,20 @@
 
 ## 2026-12-15
 
+### New benchmarks
+
+- Added [Sepia](https://github.com/wearewaiv/sepia) (Waiv; [paper](https://arxiv.org/abs/2612.16520)), an immunohistochemistry benchmark: 22 frozen foundation models on 22 evaluation columns (17 public datasets and 4 external test sets) across seven task families: instance segmentation, cell detection, semantic segmentation, tile classification, tile regression, slide classification and slide regression. 484 scores, each with the published 95% bootstrap confidence interval, plus the official mean rank of every model.
+- Data source: the four files the [official leaderboard](https://wearewaiv.github.io/sepia/leaderboard/) is rendered from (`docs/leaderboard/data/models.json`, `datasets.json`, `results.json` and `test_intervals.csv`, at commit `b947fde`). New importer `scraper/update_sepia_data.py`, run weekly with the monitor; it recomputes the per-column ranks, checks that their mean reproduces every published mean rank, and writes nothing otherwise.
+- The benchmark page has a score view and a rank view, filters by task family and organ, and marks external test sets. With columns filtered, models are ordered by their mean rank over the shown columns, which matches the official per-family boards.
+- Added Sepia HER2 Robustness, the cross-scanner robustness board of the same framework, as a separate robustness benchmark. 22 models on TUM-HER2-TwoScans, a paired dataset created by the Schüffler Lab at the Technical University of Munich (200 breast cancer HER2 slides scanned on a Leica Aperio GT450 and rescanned on an AT2), ranked on four equally weighted metrics: HER2 grading QWK against the reference grade on each scanner, QWK agreement between the predictions on the two scans, and own-slide tile retrieval Recall@1. Imported from `docs/leaderboard/data/her2_robustness.csv` by the same importer, which checks the component ranks, the mean ranks and the board order against the published ones. The two grading columns are also columns of the main Sepia board, as upstream counts them in both rankings.
+- Not ingested: Sepia's composite score and secondary metrics.
+- Both boards are available in the scaling plots (not selected by default) through their official mean ranks: Sepia as a performance benchmark, Sepia HER2 Robustness as a robustness benchmark.
+
+### Models
+
+- Added Squall (Waiv, ViT-g/8, closed weights) and Pathryoshka-B (Technical University of Munich, ViT-B/14, distilled from UNI2-h, H-optimus-1 and Virchow2). Both are evaluated on Sepia. Squall ranks first there; Sepia is maintained by Squall's developer, which its model card states.
+- Nemo-Open, StainNet-Base and OMNI-L receive their first benchmark rows, from Sepia. Sepia's `mettle` is Mettle 1. The notes of Nemo-Open, StainNet-Base and OMNI-L are updated accordingly.
+
 ### Data updates
 
 - THUNDER: added Mettle 1.5 (Slideflow Labs) from the official leaderboard, where it was listed on 2026-12-02, a few hours after the previous sync. Scores: kNN 0.819, linear probe 0.846, few-shot 0.777, segmentation 0.693, ECE 0.047, adversarial 0.405, rank sum 49 (7th). The rank sums of 25 other models move up by 1 or 2. Mettle 1 is still not listed on THUNDER.
@@ -10,6 +24,7 @@
 ### Fixes
 
 - The CRoMa and PFM-DenseBench importers now replace their rows in place instead of moving them to the end of `results.json`. An unchanged source no longer makes the weekly monitor push a branch.
+- The CRoMa importer does the same for its tasks, which it used to move to the end of `tasks.json` once another benchmark followed them.
 
 ## 2026-12-02
 

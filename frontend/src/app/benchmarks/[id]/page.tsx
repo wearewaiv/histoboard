@@ -26,6 +26,8 @@ import { PLISMDetailedTable } from "@/components/tables/PLISMDetailedTable";
 import { PFMDenseBenchDetailedTable } from "@/components/tables/PFMDenseBenchDetailedTable";
 import { BCGustaffssonDetailedTable } from "@/components/tables/BCGustaffssonDetailedTable";
 import { CromaDetailedTable } from "@/components/tables/CromaDetailedTable";
+import { SepiaDetailedTable } from "@/components/tables/SepiaDetailedTable";
+import { SepiaHer2RobustnessTable } from "@/components/tables/SepiaHer2RobustnessTable";
 import { ResultSources } from "@/components/tables/ResultSources";
 
 import modelsData from "@/data/models.json";
@@ -53,6 +55,7 @@ const categoryColors: Record<string, string> = {
   retrieval: "bg-yellow-100 text-yellow-800",
   robustness: "bg-orange-100 text-orange-800",
   "H&E": "bg-pink-100 text-pink-800",
+  IHC: "bg-amber-100 text-amber-800",
 };
 
 // Map benchmark ID to the correct table component
@@ -75,6 +78,8 @@ const benchmarkTableMap: Record<string, React.ComponentType<{
   pfm_densebench: PFMDenseBenchDetailedTable,
   bc_survival_gustafsson: BCGustaffssonDetailedTable,
   croma: CromaDetailedTable,
+  sepia: SepiaDetailedTable,
+  sepia_her2_robustness: SepiaHer2RobustnessTable,
 };
 
 export function generateStaticParams() {

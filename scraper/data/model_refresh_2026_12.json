@@ -301,7 +301,7 @@
       "metadataSources": [
         "https://huggingface.co/collections/sofieneb/omni-models"
       ],
-      "notes": "Ten-teacher research model from the paper. The previously listed omni-large Hub repository was inaccessible on 2026-12-01; the current public model cards list Tiny, Small and Base only. No available weights are asserted.",
+      "notes": "Ten-teacher research model from the paper. The previously listed omni-large Hub repository was inaccessible on 2026-12-01; the current public model cards list Tiny, Small and Base only. No available weights are asserted. Sepia scores the mean of the ten teacher tokens.",
       "domain": "pathology"
     },
     {
@@ -322,7 +322,7 @@
         "https://huggingface.co/octopath-ai/Nemo-Open/blob/main/config.json",
         "https://huggingface.co/octopath-ai/Nemo-Open/blob/main/run_rfdetr.py"
       ],
-      "notes": "Specialized IHC foundation encoder extracted from the RF-DETR detector checkpoint. Catalog metadata describes the fine-tuned UNI2-h backbone (24 blocks, 1,536 dimensions, eight registers), excluding detector heads. No results were found for the benchmarks currently tracked by Histoboard. The original model card describes whole-slide detection inference; feature extraction requires isolating the encoder.",
+      "notes": "Specialized IHC foundation encoder extracted from the RF-DETR detector checkpoint. Catalog metadata describes the fine-tuned UNI2-h backbone (24 blocks, 1,536 dimensions, eight registers), excluding detector heads. Benchmark results come from the Sepia repository, which scores the encoder's CLS token; the detector itself read patch tokens only. The original model card describes whole-slide detection inference; feature extraction requires isolating the encoder.",
       "domain": "pathology"
     },
     {
@@ -424,7 +424,7 @@
       "paperUrl": "https://proceedings.mlr.press/v315/li26c.html",
       "weightsUrl": "https://huggingface.co/JWonderLand/StainNet-Base",
       "codeUrl": "https://github.com/WonderLandxD/StainNet",
-      "notes": "Specialized IHC and special-stain tile encoder. CC BY-NC-ND 4.0; no matched Histoboard benchmark results found.",
+      "notes": "Specialized IHC and special-stain tile encoder. CC BY-NC-ND 4.0. Benchmark results come from the Sepia repository.",
       "domain": "pathology"
     },
     {

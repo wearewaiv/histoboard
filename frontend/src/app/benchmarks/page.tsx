@@ -35,6 +35,7 @@ const categoryColors: Record<string, string> = {
   retrieval: "bg-yellow-100 text-yellow-800",
   robustness: "bg-orange-100 text-orange-800",
   "H&E": "bg-pink-100 text-pink-800",
+  IHC: "bg-amber-100 text-amber-800",
 };
 
 // Parse GitHub URL to get owner/repo

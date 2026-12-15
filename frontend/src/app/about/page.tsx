@@ -52,6 +52,8 @@ const BENCHMARK_METHODOLOGY: Record<string, { metric: string; source: "official"
   thunder:         { metric: "Rank sum across 6 tasks",                                    source: "official", lowerIsBetter: true },
   bc_survival_gustafsson: { metric: "Average rank across 2 survival tasks and 2 populations",            source: "official" },
   croma:           { metric: "Mean of the CRoMa and tail ranks across 3 cohorts",             source: "official", lowerIsBetter: true },
+  sepia:           { metric: "Mean rank across 22 IHC evaluation columns",                  source: "official", lowerIsBetter: true },
+  sepia_her2_robustness: { metric: "Mean rank across 4 HER2 cross-scanner metrics",         source: "official", lowerIsBetter: true },
 };
 
 export default function AboutPage() {

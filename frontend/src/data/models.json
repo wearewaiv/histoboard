@@ -806,6 +806,25 @@
     "domain": "pathology"
   },
   {
+    "id": "waiv_squall",
+    "name": "Squall",
+    "organization": "Waiv",
+    "architecture": "ViT-g/8",
+    "params": "1.1B",
+    "pretrainingData": "29K WSIs (17.4K IHC, 11.6K H&E)",
+    "publicationDate": "2026-12",
+    "license": "closed-source",
+    "publicationType": "preprint",
+    "modelType": "vision",
+    "trainingMethod": "DINOv2 + high-resolution post-training + robustness fine-tuning",
+    "paperUrl": "https://arxiv.org/abs/2612.16520",
+    "metadataSources": [
+      "https://github.com/wearewaiv/sepia/blob/main/docs/leaderboard/content/model_facts.yaml"
+    ],
+    "notes": "IHC and H&E tile encoder with four registers, introduced in the Sepia paper; the weights are private. Slide counts are the input pool listed in the Sepia repository (17,446 IHC and 11,642 TCGA H&E slides). Sepia, the only benchmark reporting this model, is maintained by its developer.",
+    "domain": "pathology"
+  },
+  {
     "id": "aignostics_rudolfv_2",
     "name": "RudolfV-2",
     "organization": "Aignostics",
@@ -1190,7 +1209,7 @@
     "metadataSources": [
       "https://huggingface.co/collections/sofieneb/omni-models"
     ],
-    "notes": "Ten-teacher research model from the paper. The previously listed omni-large Hub repository was inaccessible on 2026-12-01; the current public model cards list Tiny, Small and Base only. No available weights are asserted.",
+    "notes": "Ten-teacher research model from the paper. The previously listed omni-large Hub repository was inaccessible on 2026-12-01; the current public model cards list Tiny, Small and Base only. No available weights are asserted. Sepia scores the mean of the ten teacher tokens.",
     "domain": "pathology"
   },
   {
@@ -1211,7 +1230,7 @@
       "https://huggingface.co/octopath-ai/Nemo-Open/blob/main/config.json",
       "https://huggingface.co/octopath-ai/Nemo-Open/blob/main/run_rfdetr.py"
     ],
-    "notes": "Specialized IHC foundation encoder extracted from the RF-DETR detector checkpoint. Catalog metadata describes the fine-tuned UNI2-h backbone (24 blocks, 1,536 dimensions, eight registers), excluding detector heads. No results were found for the benchmarks currently tracked by Histoboard. The original model card describes whole-slide detection inference; feature extraction requires isolating the encoder.",
+    "notes": "Specialized IHC foundation encoder extracted from the RF-DETR detector checkpoint. Catalog metadata describes the fine-tuned UNI2-h backbone (24 blocks, 1,536 dimensions, eight registers), excluding detector heads. Benchmark results come from the Sepia repository, which scores the encoder's CLS token; the detector itself read patch tokens only. The original model card describes whole-slide detection inference; feature extraction requires isolating the encoder.",
     "domain": "pathology"
   },
   {
@@ -1313,7 +1332,7 @@
     "paperUrl": "https://proceedings.mlr.press/v315/li26c.html",
     "weightsUrl": "https://huggingface.co/JWonderLand/StainNet-Base",
     "codeUrl": "https://github.com/WonderLandxD/StainNet",
-    "notes": "Specialized IHC and special-stain tile encoder. CC BY-NC-ND 4.0; no matched Histoboard benchmark results found.",
+    "notes": "Specialized IHC and special-stain tile encoder. CC BY-NC-ND 4.0. Benchmark results come from the Sepia repository.",
     "domain": "pathology"
   },
   {
@@ -1332,6 +1351,23 @@
     "weightsUrl": "https://huggingface.co/prov-gigapath/prov-gigapath-flash",
     "codeUrl": "https://github.com/prov-gigapath/prov-gigapath",
     "notes": "Only the 384-dimensional tile encoder is cataloged. The separate LongNet slide encoder is excluded. No matched results found in the currently tracked benchmark releases.",
+    "domain": "pathology"
+  },
+  {
+    "id": "tum_pathryoshka_b",
+    "name": "Pathryoshka-B",
+    "organization": "Technical University of Munich",
+    "architecture": "ViT-B/14",
+    "params": "86M",
+    "pretrainingData": "243M tiles from 158K WSIs",
+    "publicationDate": "2025-11",
+    "license": "non-commercial",
+    "publicationType": "preprint",
+    "modelType": "vision",
+    "trainingMethod": "Multi-teacher distillation",
+    "paperUrl": "https://arxiv.org/abs/2511.23204",
+    "weightsUrl": "https://huggingface.co/SchuefflerLab/Pathryoshka-B",
+    "notes": "Distilled from UNI2-h, H-optimus-1 and Virchow2 on H&E tiles, with nested (Matryoshka) embeddings and four registers. CC BY-NC-ND 4.0, gated.",
     "domain": "pathology"
   }
 ]

@@ -66,6 +66,8 @@ Histoboard provides a **unified view** of pathology foundation model performance
 | [PFM-DenseBench](https://github.com/lingxitong/PFM_Segmentation) | 18 | Segmentation |
 | [BC Survival](https://arxiv.org/abs/2604.24679) | 4 | Survival prediction |
 | [CRoMa](https://clemsgrs.github.io/croma/) | 3 | Robustness |
+| [Sepia](https://github.com/wearewaiv/sepia) | 22 | Immunohistochemistry: cell detection, segmentation, tile- and slide-level classification and regression |
+| [Sepia HER2 Robustness](https://github.com/wearewaiv/sepia) | 4 | Robustness (immunohistochemistry, cross-scanner) |
 
 Results are checked every Sunday at midnight UTC.
 

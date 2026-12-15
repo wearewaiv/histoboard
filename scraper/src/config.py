@@ -155,6 +155,32 @@ DATA_SOURCES: list[DataSource] = [
         )
         for method in ("cnn", "dora", "frozen", "lora", "transformer")
     ],
+    # Sepia renders its leaderboard from these files. The JSON ones are stored
+    # in Git LFS, so they are read through the media host (the raw host would
+    # serve the LFS pointer). `update_sepia_data.py` imports all five: the
+    # first four make the main board, her2_robustness.csv the HER2
+    # cross-scanner robustness board.
+    *[
+        DataSource(
+            id=f"sepia_{name}",
+            name=f"Sepia ({name}.json)",
+            url=f"https://media.githubusercontent.com/media/wearewaiv/sepia/main/docs/leaderboard/data/{name}.json",
+            type="json",
+        )
+        for name in ("models", "datasets", "results")
+    ],
+    DataSource(
+        id="sepia_test_intervals",
+        name="Sepia (test_intervals.csv)",
+        url="https://raw.githubusercontent.com/wearewaiv/sepia/main/docs/leaderboard/data/test_intervals.csv",
+        type="csv",
+    ),
+    DataSource(
+        id="sepia_her2_robustness",
+        name="Sepia HER2 Robustness",
+        url="https://raw.githubusercontent.com/wearewaiv/sepia/main/docs/leaderboard/data/her2_robustness.csv",
+        type="csv",
+    ),
     # Binary file benchmarks
     DataSource(
         id="stamp",
