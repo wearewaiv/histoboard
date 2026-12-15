@@ -69,7 +69,7 @@ class RefreshTests(unittest.TestCase):
             self.assertFalse((target / 'evaluations.json').exists())
 
     def test_official_rosters_and_source_values(self):
-        for benchmark, count in [('eva', 15), ('hest', 25), ('pathorob', 27), ('thunder', 28)]:
+        for benchmark, count in [('eva', 15), ('hest', 25), ('pathorob', 27), ('thunder', 29)]:
             rows, ranks = refresh.official_results(benchmark, self.manifest['officialBenchmarks'][benchmark])
             self.assertEqual(len({r['modelId'] for r in rows}), count)
             self.assertTrue(all(r['sourceUrl'] == refresh.OFFICIAL_URLS[benchmark] for r in rows))
@@ -80,6 +80,13 @@ class RefreshTests(unittest.TestCase):
         mettle = [r for r in self.results if r['source'] == 'pathorob' and r['modelId'] == 'slideflow_mettle_1_5']
         self.assertEqual({r['taskId']: r['value'] for r in mettle}, {'pathorob_tcga_2x2': .878, 'pathorob_camelyon': .946, 'pathorob_tolkach_esca': .968})
         self.assertFalse(any(r['source'] == 'pathorob' and r['modelId'] == 'slideflow_mettle_1' for r in self.results))
+        thunder = {r['taskId']: r['value'] for r in self.results if r['source'] == 'thunder' and r['modelId'] == 'slideflow_mettle_1_5'}
+        expected = {'knn': .819, 'linear_prob': .846, 'few_shot': .777, 'segmentation': .693,
+                    'calibration': .047, 'adversarial': .405, 'ranksum': 49}
+        self.assertEqual(set(thunder), {'thunder_' + t for t in expected})
+        for task, value in expected.items():
+            self.assertAlmostEqual(thunder['thunder_' + task], value)
+        self.assertFalse(any(r['source'] == 'thunder' and r['modelId'] == 'slideflow_mettle_1' for r in self.results))
         for mid in ['slideflow_mettle_1', 'slideflow_mettle_1_5']:
             self.assertTrue(next(r for r in self.results if r['modelId'] == mid and r['taskId'] == 'croma_aggregate')['benchmarkSelected'])
 
@@ -101,7 +108,8 @@ class RefreshTests(unittest.TestCase):
         for entry in audit['benchmarks']:
             benchmark = benchmarks[entry['id']]
             self.assertEqual(entry['sourceUrl'], benchmark['resultsUrl'])
-            self.assertEqual(benchmark['sourceCheckedAt'], audit['checkedAt'])
+            # An entry re-checked after the audit carries its own date.
+            self.assertEqual(benchmark['sourceCheckedAt'], entry.get('checkedAt', audit['checkedAt']))
             self.assertEqual(entry['linkStatus'], 200)
             rows = [r for r in self.results if r['source'] == entry['id']]
             self.assertEqual(len(rows), entry['resultRows'])

@@ -127,6 +127,17 @@ def keep_unchanged_timestamps(entries: list[dict], previous: list[dict]) -> None
             entry["retrievedAt"] = old["retrievedAt"]
 
 
+def splice_in_place(results: list[dict], is_replaced, fresh: list[dict]) -> list[dict]:
+    """Put `fresh` where the replaced block starts, not at the end of the file.
+
+    Appending moved the whole block whenever another importer had added rows
+    after it, so an unchanged source still rewrote results.json and the weekly
+    monitor pushed a no-op branch.
+    """
+    start = next((i for i, r in enumerate(results) if is_replaced(r)), len(results))
+    return results[:start] + fresh + [r for r in results[start:] if not is_replaced(r)]
+
+
 def main():
     # ------------------------------------------------------------------
     # 1. Fetch all 5 method files
@@ -272,10 +283,9 @@ def main():
             and r.get("taskId") != "pfm_densebench_avgrank"
         )
 
-    kept = [r for r in results if not is_replaced(r)]
     inserted = list(new_entries.values())
     keep_unchanged_timestamps(inserted, [r for r in results if is_replaced(r)])
-    results_out = kept + inserted
+    results_out = splice_in_place(results, is_replaced, inserted)
 
     with open(RESULTS_PATH, "w") as f:
         json.dump(results_out, f, indent=2)

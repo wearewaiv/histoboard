@@ -218,7 +218,7 @@
         "https://huggingface.co/slideflow-labs/mettle-1.5"
       ],
       "paperUrl": "https://arxiv.org/abs/2611.31536v1",
-      "notes": "Separate checkpoint from Mettle 1. Benchmark results come from the official CRoMa and PathoROB repositories. PathoROB informed development/checkpoint selection; CRoMa flags benchmark selection. CC BY-NC-ND 4.0.",
+      "notes": "Separate checkpoint from Mettle 1. Benchmark results come from the official CRoMa, PathoROB and THUNDER repositories. PathoROB informed development/checkpoint selection; CRoMa flags benchmark selection. CC BY-NC-ND 4.0.",
       "domain": "pathology"
     },
     {
@@ -618,8 +618,8 @@
     "thunder": {
       "sourceUrl": "https://raw.githubusercontent.com/MICS-Lab/thunder/main/docs/leaderboards.md",
       "snapshot": "official/thunder.md",
-      "sha256": "2c56e9301c7b87b865efa4a563734924743fd90c442b678d52b4c054f6683664",
-      "retrievedAt": "2026-12-02",
+      "sha256": "1e95774647682c3597f8352d5f13ad8ef302e6941f4847e559cdee6c7350ab9d",
+      "retrievedAt": "2026-12-15",
       "modelMap": {
         "HIBOU-B": "hist_ai_hibou_b",
         "HIBOU-L": "hist_ai_hibou_l",
@@ -648,7 +648,8 @@
         "VIRCHOW-SPECTRA": "medarc_spectra_virchow",
         "H-OPTIMUS-0-SPECTRA": "medarc_spectra_h_optimus_0",
         "OpenMidnight1.1": "medarc_openmidnight_1_1",
-        "OpenMidnight1.1-SPECTRA": "medarc_spectra_openmidnight_1_1"
+        "OpenMidnight1.1-SPECTRA": "medarc_spectra_openmidnight_1_1",
+        "METTLE 1.5": "slideflow_mettle_1_5"
       }
     }
   }

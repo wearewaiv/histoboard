@@ -78,9 +78,10 @@
       "sourceKind": "repository",
       "linkStatus": 200,
       "status": "verified",
-      "models": 28,
-      "resultRows": 196,
-      "note": "Official current rank-sum leaderboard (16 datasets), including the November 24 additions; 28 pathology models. ECE is displayed on the 0–1 scale. Official ranks include natural-image controls."
+      "checkedAt": "2026-12-15",
+      "models": 29,
+      "resultRows": 203,
+      "note": "Official current rank-sum leaderboard (16 datasets), including the November 24 additions and METTLE 1.5, added upstream on December 2 after this audit and re-synced on 2026-12-15; 29 pathology models. ECE is displayed on the 0–1 scale. Official ranks include natural-image controls."
     },
     {
       "id": "pathorob",
@@ -203,8 +204,8 @@
     {
       "id": "thunder",
       "url": "https://raw.githubusercontent.com/MICS-Lab/thunder/main/docs/leaderboards.md",
-      "sha256": "2c56e9301c7b87b865efa4a563734924743fd90c442b678d52b4c054f6683664",
-      "bytes": 46981
+      "sha256": "1e95774647682c3597f8352d5f13ad8ef302e6941f4847e559cdee6c7350ab9d",
+      "bytes": 48184
     },
     {
       "id": "pathobench",
