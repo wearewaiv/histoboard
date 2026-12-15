@@ -218,8 +218,8 @@
       "multi-organ"
     ],
     "taskCount": 6,
-    "sourceCheckedAt": "2026-12-02",
-    "sourceNote": "Official current rank-sum leaderboard (16 datasets), including the November 24 additions; 28 pathology models. ECE is displayed on the 0–1 scale. Official ranks include natural-image controls.",
+    "sourceCheckedAt": "2026-12-15",
+    "sourceNote": "Official current rank-sum leaderboard (16 datasets), including the November 24 and December 2 additions; 29 pathology models. ECE is displayed on the 0–1 scale. Official ranks include natural-image controls.",
     "sourceKind": "repository"
   },
   {

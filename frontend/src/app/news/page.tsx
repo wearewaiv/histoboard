@@ -18,6 +18,17 @@ interface NewsItem {
 
 const NEWS: NewsItem[] = [
   {
+    date: "2026-12-15",
+    entries: [
+      {
+        text: "Updated THUNDER with Mettle 1.5 (Slideflow Labs), newly listed on the official leaderboard with a rank sum of 49 (7th). Check the leaderboard on",
+        links: [
+          { label: "THUNDER", href: "/benchmarks/thunder" },
+        ],
+      },
+    ],
+  },
+  {
     date: "2026-12-02",
     entries: [
       { text: "Applied pathology-only model scope across every benchmark, ranking and scaling plot. Removed ImageNet ResNet50 from HKUST PathBench, Sinai SSL, HEST and BC Survival (264 scores), and from the catalog. Pathology-trained ResNet encoders remain included." },

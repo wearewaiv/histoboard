@@ -204,6 +204,17 @@ def keep_unchanged_timestamps(entries: list[dict], previous: list[dict]) -> None
             entry["retrievedAt"] = old["retrievedAt"]
 
 
+def splice_in_place(results: list[dict], is_replaced, fresh: list[dict]) -> list[dict]:
+    """Put `fresh` where the replaced block starts, not at the end of the file.
+
+    Appending moved the whole block whenever another importer had added rows
+    after it, so an unchanged source still rewrote results.json and the weekly
+    monitor pushed a no-op branch.
+    """
+    start = next((i for i, r in enumerate(results) if is_replaced(r)), len(results))
+    return results[:start] + fresh + [r for r in results[start:] if not is_replaced(r)]
+
+
 # ---------------------------------------------------------------------------
 # Main
 # ---------------------------------------------------------------------------
@@ -332,11 +343,14 @@ def main() -> None:
     with open(RESULTS_PATH) as f:
         results: list[dict] = json.load(f)
 
-    kept = [r for r in results if r.get("source") != BENCHMARK_ID]
     keep_unchanged_timestamps(
         entries, [r for r in results if r.get("source") == BENCHMARK_ID]
     )
-    results_out = kept + entries + aggregate_entries
+    results_out = splice_in_place(
+        results,
+        lambda r: r.get("source") == BENCHMARK_ID,
+        entries + aggregate_entries,
+    )
 
     with open(RESULTS_PATH, "w") as f:
         json.dump(results_out, f, indent=2, ensure_ascii=False)

@@ -1,5 +1,16 @@
 # Changelog
 
+## 2026-12-15
+
+### Data updates
+
+- THUNDER: added Mettle 1.5 (Slideflow Labs) from the official leaderboard, where it was listed on 2026-12-02, a few hours after the previous sync. Scores: kNN 0.819, linear probe 0.846, few-shot 0.777, segmentation 0.693, ECE 0.047, adversarial 0.405, rank sum 49 (7th). The rank sums of 25 other models move up by 1 or 2. Mettle 1 is still not listed on THUNDER.
+- Source hashes re-seeded for the 14 sources flagged by the weekly monitor since 2026-10-15. All other upstream changes (CRoMa's Mettle releases and regenerated results, PathoROB's Mettle 1.5 row, THUNDER's 2026-11-24 additions) were already in the 2026-12-02 sync. Seven sources added on 2026-12-02 had no stored baseline. Patho-Bench's hash moved because its watched URL changed from the Atlas 2 arXiv page to the repository README.
+
+### Fixes
+
+- The CRoMa and PFM-DenseBench importers now replace their rows in place instead of moving them to the end of `results.json`. An unchanged source no longer makes the weekly monitor push a branch.
+
 ## 2026-12-02
 
 - Enforced pathology-only scope across all 13 benchmarks and the catalog. Removed ImageNet ResNet50 and 264 results (HKUST PathBench, Sinai SSL, HEST, BC Survival); regenerated affected derived rankings. Added explicit training-domain metadata and cross-benchmark regression checks.

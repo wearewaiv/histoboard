@@ -394,39 +394,39 @@
   },
   "thunder": {
     "hist_ai_hibou_b": {
-      "avgRank": 13.5,
+      "avgRank": 13.8333,
       "taskCount": 6,
-      "avgScore": 81.0
+      "avgScore": 83.0
     },
     "hist_ai_hibou_l": {
-      "avgRank": 13.1667,
+      "avgRank": 13.3333,
       "taskCount": 6,
-      "avgScore": 79.0
+      "avgScore": 80.0
     },
     "bioptimus_h_optimus_0": {
-      "avgRank": 11.5,
+      "avgRank": 11.8333,
       "taskCount": 6,
-      "avgScore": 69.0
+      "avgScore": 71.0
     },
     "bioptimus_h_optimus_1": {
-      "avgRank": 9.8333,
+      "avgRank": 10.1667,
       "taskCount": 6,
-      "avgScore": 59.0
+      "avgScore": 61.0
     },
     "kaiko_ai_midnight_12k": {
-      "avgRank": 9,
+      "avgRank": 9.1667,
       "taskCount": 6,
-      "avgScore": 54.0
+      "avgScore": 55.0
     },
     "owkin_phikon": {
-      "avgRank": 16.1667,
+      "avgRank": 16.3333,
       "taskCount": 6,
-      "avgScore": 97.0
+      "avgScore": 98.0
     },
     "owkin_phikon_v2": {
-      "avgRank": 17.3333,
+      "avgRank": 17.6667,
       "taskCount": 6,
-      "avgScore": 104.0
+      "avgScore": 106.0
     },
     "mahmood_lab_uni": {
       "avgRank": 9.5,
@@ -439,69 +439,69 @@
       "avgScore": 22.0
     },
     "paige_ai_virchow": {
-      "avgRank": 13.8333,
+      "avgRank": 14,
       "taskCount": 6,
-      "avgScore": 83.0
+      "avgScore": 84.0
     },
     "paige_ai_virchow2": {
-      "avgRank": 6,
+      "avgRank": 6.1667,
       "taskCount": 6,
-      "avgScore": 36.0
+      "avgScore": 37.0
     },
     "mahmood_lab_conch": {
-      "avgRank": 15.3333,
+      "avgRank": 15.6667,
       "taskCount": 6,
-      "avgScore": 92.0
+      "avgScore": 94.0
     },
     "mahmood_lab_conch_1_5": {
-      "avgRank": 15.6667,
+      "avgRank": 16,
       "taskCount": 6,
-      "avgScore": 94.0
+      "avgScore": 96.0
     },
     "shanghai_university_and_others_keep": {
-      "avgRank": 10.6667,
+      "avgRank": 11,
       "taskCount": 6,
-      "avgScore": 64.0
+      "avgScore": 66.0
     },
     "stanford_university_musk": {
-      "avgRank": 19.6667,
+      "avgRank": 20,
       "taskCount": 6,
-      "avgScore": 118.0
+      "avgScore": 120.0
     },
     "stanford_plip": {
-      "avgRank": 25,
+      "avgRank": 25.3333,
       "taskCount": 6,
-      "avgScore": 150.0
+      "avgScore": 152.0
     },
     "university_of_washington_quiltnet": {
-      "avgRank": 25.1667,
+      "avgRank": 25.5,
       "taskCount": 6,
-      "avgScore": 151.0
+      "avgScore": 153.0
     },
     "microsoft_prov_gigapath": {
-      "avgRank": 12.5,
+      "avgRank": 12.8333,
       "taskCount": 6,
-      "avgScore": 75.0
+      "avgScore": 77.0
     },
     "kaiko_ai_vit_s_16": {
-      "avgRank": 15.6667,
+      "avgRank": 16,
       "taskCount": 6,
-      "avgScore": 94.0
+      "avgScore": 96.0
     },
     "kaiko_ai_vit_b_16": {
-      "avgRank": 14.6667,
+      "avgRank": 14.8333,
       "taskCount": 6,
-      "avgScore": 88.0
+      "avgScore": 89.0
     },
     "bioptimus_h0_mini": {
-      "avgRank": 8.5,
+      "avgRank": 8.6667,
       "taskCount": 6,
-      "avgScore": 51.0
+      "avgScore": 52.0
     },
     "sophont_ai_openmidnight": {
-      "avgRank": 14.3333,
+      "avgRank": 14.5,
       "taskCount": 6,
-      "avgScore": 86.0
+      "avgScore": 87.0
     },
     "genbio_ai_genbio_pathfm": {
       "avgRank": 5.8333,
@@ -509,29 +509,34 @@
       "avgScore": 35.0
     },
     "medarc_spectra_midnight_12k": {
-      "avgRank": 5.1667,
+      "avgRank": 5.3333,
       "taskCount": 6,
-      "avgScore": 31.0
+      "avgScore": 32.0
     },
     "medarc_spectra_virchow": {
-      "avgRank": 10,
+      "avgRank": 10.1667,
       "taskCount": 6,
-      "avgScore": 60.0
+      "avgScore": 61.0
     },
     "medarc_spectra_h_optimus_0": {
-      "avgRank": 6.6667,
+      "avgRank": 6.8333,
       "taskCount": 6,
-      "avgScore": 40.0
+      "avgScore": 41.0
     },
     "medarc_openmidnight_1_1": {
-      "avgRank": 9.1667,
+      "avgRank": 9.3333,
       "taskCount": 6,
-      "avgScore": 55.0
+      "avgScore": 56.0
     },
     "medarc_spectra_openmidnight_1_1": {
-      "avgRank": 7.6667,
+      "avgRank": 7.8333,
       "taskCount": 6,
-      "avgScore": 46.0
+      "avgScore": 47.0
+    },
+    "slideflow_mettle_1_5": {
+      "avgRank": 8.1667,
+      "taskCount": 6,
+      "avgScore": 49.0
     }
   },
   "pathorob": {

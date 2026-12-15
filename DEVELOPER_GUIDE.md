@@ -526,7 +526,8 @@ Key model distinctions:
 - RudolfV-2 appears in the official PathoROB and CRoMa repositories, but is absent
   from the current official EVA and HEST panels.
 - Mettle 1 and 1.5 are separate releases. Both appear in CRoMa; only Mettle 1.5
-  appears in PathoROB (official mean 0.931). Neither appears in HEST or EVA.
+  appears in PathoROB (official mean 0.931) and THUNDER (official rank sum 49,
+  added upstream on 2026-12-02). Neither appears in HEST or EVA.
 - Nemo-Open is the specialized, fine-tuned UNI2-h encoder extracted from its
   RF-DETR checkpoint, excluding detector heads. No benchmark scores are inferred.
 - New additions are tile encoders. Existing slide-model entries are preserved.
