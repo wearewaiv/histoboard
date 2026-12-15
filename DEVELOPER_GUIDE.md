@@ -552,7 +552,8 @@ Squall, the model ranked first on it.
 
 The same importer writes a second, independent benchmark, `sepia_her2_robustness`,
 from `her2_robustness.csv`: the HER2 cross-scanner robustness board (four equally
-weighted metrics on TUM-HER2-TwoScans). Its two grading columns are the main
+weighted metrics on TUM-HER2-TwoScans, the paired GT450/AT2 dataset of the
+Schüffler Lab at the Technical University of Munich). Its two grading columns are the main
 board’s TUM-HER2 GT450 and AT2 columns, which upstream counts in both rankings;
 Histoboard stores them under both benchmarks. Component ranks, the mean rank and
 the board order (rank sum, then the mean of the four values, then id) are

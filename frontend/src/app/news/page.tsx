@@ -27,7 +27,7 @@ const NEWS: NewsItem[] = [
         ],
       },
       {
-        text: "Added Sepia HER2 Robustness, Sepia's cross-scanner robustness board, as a separate robustness benchmark: 22 models on 200 HER2 slides scanned on two Leica scanners (GT450 and AT2), ranked on HER2 grading on each scanner, agreement between the two predictions, and tile retrieval across scanners. Check the leaderboard on",
+        text: "Added Sepia HER2 Robustness, Sepia's cross-scanner robustness board, as a separate robustness benchmark: 22 models on TUM-HER2-TwoScans, a paired dataset from the Schüffler Lab (Technical University of Munich) of 200 HER2 slides scanned on two Leica scanners (GT450 and AT2), ranked on HER2 grading on each scanner, agreement between the two predictions, and tile retrieval across scanners. Check the leaderboard on",
         links: [
           { label: "Sepia HER2 Robustness", href: "/benchmarks/sepia_her2_robustness" },
         ],

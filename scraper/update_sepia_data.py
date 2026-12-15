@@ -35,9 +35,11 @@ nothing is written.
 2. The HER2 cross-scanner robustness board ("sepia_her2_robustness") is one
 file, written by `docs/leaderboard/build_her2_robustness.py`:
 
-  - her2_robustness.csv → four metrics per model on TUM-HER2-TwoScans (200
-                          HER2 slides scanned on a Leica Aperio GT450 and an
-                          AT2), their ranks, the mean rank and the board order
+  - her2_robustness.csv → four metrics per model on TUM-HER2-TwoScans, the
+                          Schüffler Lab's (Technical University of Munich)
+                          paired dataset of 200 HER2 slides scanned on a Leica
+                          Aperio GT450 and an AT2; their ranks, the mean rank
+                          and the board order
 
 Its four metrics are equally weighted: HER2 grading QWK against the reference
 grade on each scanner, QWK agreement between the predictions on the two scans,

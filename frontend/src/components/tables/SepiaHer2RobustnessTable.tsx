@@ -4,8 +4,9 @@
  * Sepia HER2 Robustness Table
  *
  * Renders the HER2 cross-scanner robustness board of Sepia: four equally
- * weighted metrics measured on TUM-HER2-TwoScans, 200 breast cancer HER2
- * slides scanned on a Leica Aperio GT450 and rescanned on an Aperio AT2.
+ * weighted metrics measured on TUM-HER2-TwoScans, a paired dataset created by
+ * the Schüffler Lab at the Technical University of Munich: 200 breast cancer
+ * HER2 slides scanned on a Leica Aperio GT450 and rescanned on an Aperio AT2.
  *
  *   - TUM-HER2 GT450 / AT2: QWK of predicted HER2 grades against the reference
  *     grade on each scanner (the same columns as on the main Sepia board)
@@ -27,6 +28,8 @@ import { TD_MODEL_CLASSES, TD_AVG_CLASSES } from "@/lib/tableUtils";
 
 const AGGREGATE_TASK_ID = "sepia_her2_robustness_aggregate";
 const LEADERBOARD_URL = "https://wearewaiv.github.io/sepia/leaderboard/";
+const DATASET_URL =
+  "https://huggingface.co/datasets/SchuefflerLab/tum-her2-twoscans";
 
 /** Aggregate row: `value` is the mean rank, `displayRank` the board position. */
 interface SepiaRobustnessResult extends Result {
@@ -113,11 +116,24 @@ export function SepiaHer2RobustnessTable({
     <div>
       <div className="mb-4 space-y-2 text-sm text-muted-foreground">
         <p>
-          Each model is ranked on four equally weighted metrics, all higher is
-          better, measured on 200 breast cancer HER2 slides scanned on a Leica
-          Aperio GT450 and rescanned on an Aperio AT2. Models are ordered by
-          the official mean of the four ranks (lower is better); a tie is
-          broken by the mean of the four values.
+          The data is{" "}
+          <a
+            href={DATASET_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="font-medium text-primary hover:underline"
+          >
+            TUM-HER2-TwoScans
+          </a>
+          , a paired dataset created by the{" "}
+          <span className="font-medium text-foreground">
+            Schüffler Lab at the Technical University of Munich (TUM)
+          </span>
+          : 200 breast cancer HER2 slides scanned on a Leica Aperio GT450 and
+          rescanned on an Aperio AT2. Each model is ranked on four equally
+          weighted metrics, all higher is better. Models are ordered by the
+          official mean of the four ranks (lower is better); a tie is broken
+          by the mean of the four values.
         </p>
         <ul className="list-disc space-y-1 pl-5">
           <li>

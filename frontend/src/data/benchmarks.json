@@ -380,7 +380,7 @@
       "robustness",
       "IHC"
     ],
-    "description": "Cross-scanner robustness on immunohistochemistry, from the Sepia framework: 200 breast cancer HER2 slides scanned on a Leica Aperio GT450 and rescanned on an Aperio AT2 (TUM-HER2-TwoScans). 22 frozen pathology foundation models are ranked on four equally weighted metrics: HER2 grading against the reference grade on each scanner, agreement between a model's predictions on the two scans, and retrieval of the same tile across scanners. Models are ordered by the mean of the four ranks (lower is better).",
+    "description": "Cross-scanner robustness on immunohistochemistry, from the Sepia framework. It is measured on TUM-HER2-TwoScans, a paired dataset created by the Schüffler Lab at the Technical University of Munich (TUM): 200 breast cancer HER2 slides scanned on a Leica Aperio GT450 and rescanned on an Aperio AT2. 22 frozen pathology foundation models are ranked on four equally weighted metrics: HER2 grading against the reference grade on each scanner, agreement between a model's predictions on the two scans, and retrieval of the same tile across scanners. Models are ordered by the mean of the four ranks (lower is better).",
     "url": "https://wearewaiv.github.io/sepia/leaderboard/",
     "githubUrl": "https://github.com/wearewaiv/sepia",
     "paperUrl": "https://arxiv.org/abs/2612.16520",
