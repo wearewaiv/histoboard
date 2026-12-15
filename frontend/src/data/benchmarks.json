@@ -384,7 +384,7 @@
     "url": "https://wearewaiv.github.io/sepia/leaderboard/",
     "githubUrl": "https://github.com/wearewaiv/sepia",
     "paperUrl": "https://arxiv.org/abs/2612.16520",
-    "datasetUrl": "https://wearewaiv.github.io/sepia/datasets/#her2_scanner_gt450",
+    "datasetUrl": "https://huggingface.co/datasets/SchuefflerLab/tum-her2-twoscans",
     "resultsUrl": "https://github.com/wearewaiv/sepia/blob/main/docs/leaderboard/data/her2_robustness.csv",
     "organs": [
       "breast"
