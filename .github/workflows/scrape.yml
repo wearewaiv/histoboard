@@ -108,7 +108,10 @@ jobs:
           username: ${{ secrets.EMAIL_USERNAME }}
           password: ${{ secrets.EMAIL_PASSWORD }}
           subject: "[Histoboard] Benchmark Data Changes Detected"
-          to: afiliot46@gmail.com
+          # Recipients are not listed in this public file: they are the
+          # comma-separated addresses in the repository secret NOTIFY_EMAILS
+          # (Settings > Secrets and variables > Actions).
+          to: ${{ secrets.NOTIFY_EMAILS }}
           from: Histoboard Monitor <${{ secrets.EMAIL_USERNAME }}>
           body: |
             Histoboard has detected changes in one or more benchmark data sources.
@@ -165,7 +168,7 @@ jobs:
           username: ${{ secrets.EMAIL_USERNAME }}
           password: ${{ secrets.EMAIL_PASSWORD }}
           subject: "[Histoboard] ⚠️ Benchmark Monitor Failed"
-          to: afiliot46@gmail.com
+          to: ${{ secrets.NOTIFY_EMAILS }}
           from: Histoboard Monitor <${{ secrets.EMAIL_USERNAME }}>
           body: |
             The Histoboard benchmark monitoring workflow has failed.
