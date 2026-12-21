@@ -417,6 +417,17 @@ def fetch_text(name: str) -> str:
     raise SourceError(f"could not fetch {name}: {last_error}")
 
 
+def report_unmapped(benchmark_id: str, models) -> None:
+    """Record upstream models skipped as unmapped for the weekly report.
+
+    Imported here, not at the top, so tests can load this module by path:
+    `src` is importable when the script runs, as scraper/ is then on sys.path.
+    """
+    from src import import_report
+
+    import_report.record_unmapped(benchmark_id, models)
+
+
 def rounded(value: float | None, digits: int = 6) -> float | None:
     return None if value is None else round(value, digits)
 
@@ -855,6 +866,15 @@ def main() -> int:
 
     for note in notes:
         print(f"  Note: {note}")
+
+    def unknown(model_id: str) -> bool:
+        return model_id not in MODEL_KEY_MAP and model_id not in SKIPPED_MODELS
+
+    report_unmapped(BENCHMARK_ID, [m["id"] for m in models if unknown(m["id"])])
+    report_unmapped(
+        ROBUSTNESS_BENCHMARK_ID,
+        [row["model_id"] for row in robustness_rows if unknown(row["model_id"])],
+    )
 
     paths = {"tasks": TASKS_PATH, "results": RESULTS_PATH, "rankings": RANKINGS_PATH}
     stored: dict[str, list | dict] = {}

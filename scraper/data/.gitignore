@@ -1,4 +1,5 @@
-# Ignore snapshots and reports (generated during monitoring)
+# Per-run monitor output (monitor, importer and weekly reports), uploaded
+# as a workflow artifact. snapshots/ held the diffs of the old email.
 snapshots/
 reports/
 

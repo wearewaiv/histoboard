@@ -1,13 +1,20 @@
 name: Monitor Benchmark Data
 
+# Every Sunday: import the benchmarks that have an importer, check every
+# monitored source for upstream changes, run the scraper tests, open a PR with
+# any data change and email a summary (also when nothing changed). The email
+# describes the changes; the data itself is only in the PR. A PR that needs a
+# person (unmapped model, failed importer, manual-only benchmark, removed
+# model, failing tests) is opened as a draft labelled needs-attention.
+
 on:
   schedule:
     # Run weekly on Sunday at midnight UTC
     - cron: "0 0 * * 0"
   workflow_dispatch:
     inputs:
-      force_email:
-        description: 'Send email even if no changes detected (for testing)'
+      dry_run:
+        description: "Dry run: open no PR and send no email; the report is uploaded as an artifact"
         required: false
         default: false
         type: boolean
@@ -19,15 +26,19 @@ permissions:
 jobs:
   monitor:
     runs-on: ubuntu-latest
+    env:
+      # A personal access token, not GITHUB_TOKEN: the org does not allow
+      # GitHub Actions to create pull requests, and pushes and PRs made with
+      # GITHUB_TOKEN would not trigger CI. Stored in the repository secret
+      # MONITOR_PR_TOKEN (fine-grained, histoboard only, Contents and Pull
+      # requests: read and write). It expires: the weekly email warns two
+      # weeks ahead; renew it with `gh secret set MONITOR_PR_TOKEN`.
+      GH_TOKEN: ${{ secrets.MONITOR_PR_TOKEN }}
+      DRY_RUN: ${{ github.event.inputs.dry_run == 'true' }}
     steps:
       - name: Checkout
         uses: actions/checkout@v4
         with:
-          # A personal access token, not GITHUB_TOKEN: the org does not allow
-          # GitHub Actions to create pull requests, and pushes and PRs made
-          # with GITHUB_TOKEN would not trigger CI. Stored in the repository
-          # secret MONITOR_PR_TOKEN (fine-grained, histoboard only, Contents
-          # and Pull requests: read and write). It expires: renew it there.
           token: ${{ secrets.MONITOR_PR_TOKEN }}
 
       - name: Setup Python
@@ -36,139 +47,142 @@ jobs:
           python-version: "3.11"
 
       - name: Install dependencies
+        run: pip install httpx rich
+
+      - name: Record the base commit
+        id: base
+        run: echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+
+      # Failures are recorded in the report, not raised: a failed importer
+      # wrote nothing and the run goes on to report it.
+      - name: Run the importers
+        run: python scraper/src/run_importers.py
+
+      - name: Check sources for upstream changes
+        working-directory: scraper
+        run: python -m src.monitor
+
+      - name: Run the scraper tests
+        id: tests
+        continue-on-error: true
+        run: |
+          set -o pipefail
+          python -m unittest discover -s scraper/tests -v 2>&1 | tee scraper/data/reports/tests.log
+
+      - name: Write the report
+        id: report
         working-directory: scraper
         run: |
-          pip install httpx rich
+          python -m src.weekly_report \
+            --base "${{ steps.base.outputs.sha }}" \
+            --tests-outcome "${{ steps.tests.outcome }}" \
+            --tests-log data/reports/tests.log \
+            --out data/reports/weekly
+          echo "attention=$(cat data/reports/weekly/attention.txt)" >> "$GITHUB_OUTPUT"
 
-      - name: Update PFM-DenseBench data
-        run: python scraper/update_pfm_densebench_data.py
-
-      - name: Update CRoMa data
-        run: python scraper/update_croma_data.py
-
-      - name: Update Sepia data
-        run: python scraper/update_sepia_data.py
-
-      - name: Run benchmark monitor
-        id: monitor
-        working-directory: scraper
+      - name: Commit and open the pull request
+        id: pr
         run: |
           set -euo pipefail
+          git config --local user.email "github-actions[bot]@users.noreply.github.com"
+          git config --local user.name "github-actions[bot]"
 
-          python -m src.monitor || echo "has_changes=true" >> "$GITHUB_OUTPUT"
+          git add scraper/data/source_hashes.json \
+            frontend/src/data/results.json \
+            frontend/src/data/tasks.json \
+            frontend/src/data/rankings.json
 
-          # Check if changes were detected and safely parse JSON with Python
-          if [ -f data/changes_detected.json ]; then
-            python3 -c "
-          import json
-          import os
-
-          with open('data/changes_detected.json') as f:
-              data = json.load(f)
-
-          has_changes = str(data.get('has_changes', False))
-          report_file = data.get('report_file', '')
-
-          # Safely write to GITHUB_OUTPUT
-          with open(os.environ['GITHUB_OUTPUT'], 'a') as out:
-              out.write(f'has_changes={has_changes}\n')
-              if has_changes == 'True' and report_file:
-                  # Sanitize report_file path to prevent injection
-                  safe_report_file = report_file.replace('\n', '').replace('\r', '')
-                  out.write(f'report_file={safe_report_file}\n')
-          "
+          if git diff --staged --quiet; then
+            echo "No changes to commit"
+            exit 0
+          fi
+          git diff --staged --stat
+          if [ "$DRY_RUN" = "true" ]; then
+            echo "Dry run: no branch, no PR"
+            exit 0
           fi
 
-      - name: Read report content
-        id: report
-        if: steps.monitor.outputs.has_changes == 'True' || github.event.inputs.force_email == 'true'
+          BRANCH="chore/update-benchmark-hashes-$(date +%Y%m%d%H%M%S)"
+          git checkout -b "$BRANCH"
+          # No [skip ci]: CI must run on the PR, and a squash merge would
+          # carry the marker to main and skip the Pages deploy.
+          git commit -m "chore: update benchmark data and source hashes"
+          git push origin "$BRANCH"
+
+          DRAFT=""
+          if [ "${{ steps.report.outputs.attention }}" = "true" ]; then
+            DRAFT="--draft"
+          fi
+          if ! PR_URL=$(gh pr create $DRAFT \
+              --title "chore: update benchmark data and source hashes" \
+              --body-file scraper/data/reports/weekly/pr_body.md \
+              --base main \
+              --head "$BRANCH"); then
+            # If MONITOR_PR_TOKEN has expired or lost access, warn rather
+            # than pass silently, so a pushed branch never sits unnoticed.
+            echo "::warning title=Benchmark PR not opened::Pushed $BRANCH but could not open a PR for it. Open it manually: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/pull/new/$BRANCH"
+            exit 0
+          fi
+          echo "url=$PR_URL" >> "$GITHUB_OUTPUT"
+
+          LABELS="automated"
+          if [ "${{ steps.report.outputs.attention }}" = "true" ]; then
+            LABELS="automated,needs-attention"
+          fi
+          gh pr edit "$PR_URL" --add-label "$LABELS" \
+            || echo "::warning title=Labels not added::Could not label $PR_URL"
+
+          # Close older automated PRs, which this one supersedes, unless
+          # someone has pushed commits to them.
+          NUMBER="${PR_URL##*/}"
+          gh pr list --state open --json number,headRefName \
+            --jq ".[] | select(.headRefName | startswith(\"chore/update-benchmark-hashes-\")) | select(.number != $NUMBER) | .number" |
+          while read -r OLD; do
+            OTHERS=$(gh pr view "$OLD" --json commits \
+              --jq '[.commits[].authors[].email | select(. != "github-actions[bot]@users.noreply.github.com")] | length')
+            if [ "$OTHERS" = "0" ]; then
+              gh pr close "$OLD" --delete-branch --comment "Superseded by #$NUMBER." \
+                || echo "::warning::Could not close #$OLD"
+            else
+              echo "::notice::Keeping #$OLD open: it has commits from a person"
+            fi
+          done
+
+      - name: Write the email
         working-directory: scraper
         run: |
-          set -euo pipefail
+          python -m src.weekly_report \
+            --base "${{ steps.base.outputs.sha }}" \
+            --tests-outcome "${{ steps.tests.outcome }}" \
+            --tests-log data/reports/tests.log \
+            --pr-url "${{ steps.pr.outputs.url }}" \
+            --out data/reports/weekly > /dev/null
+          echo "subject=$(head -n 1 data/reports/weekly/subject.txt)" >> "$GITHUB_ENV"
 
-          # Use Python to safely read and output report content
-          python3 -c "
-          import glob
-          import os
+      - name: Upload the report
+        uses: actions/upload-artifact@v4
+        with:
+          name: weekly-report
+          path: scraper/data/reports/
 
-          # Find the latest report file
-          report_files = sorted(glob.glob('data/reports/report_*.txt'), reverse=True)
-          if report_files:
-              report_file = report_files[0]
-              # Read and limit content
-              with open(report_file, 'r', encoding='utf-8', errors='replace') as f:
-                  content = f.read(50000)
-
-              # Write to GITHUB_OUTPUT using heredoc-safe delimiter
-              with open(os.environ['GITHUB_OUTPUT'], 'a') as out:
-                  out.write('report_content<<REPORT_EOF\n')
-                  out.write(content)
-                  out.write('\nREPORT_EOF\n')
-          "
-
-      - name: Send email notification
-        if: steps.monitor.outputs.has_changes == 'True' || github.event.inputs.force_email == 'true'
+      - name: Send the email
+        if: env.DRY_RUN != 'true'
         uses: dawidd6/action-send-mail@v3
         with:
           server_address: smtp.gmail.com
           server_port: 587
           username: ${{ secrets.EMAIL_USERNAME }}
           password: ${{ secrets.EMAIL_PASSWORD }}
-          subject: "[Histoboard] Benchmark Data Changes Detected"
+          subject: ${{ env.subject }}
           # Recipients are not listed in this public file: they are the
           # comma-separated addresses in the repository secret NOTIFY_EMAILS
           # (Settings > Secrets and variables > Actions).
           to: ${{ secrets.NOTIFY_EMAILS }}
           from: Histoboard Monitor <${{ secrets.EMAIL_USERNAME }}>
-          body: |
-            Histoboard has detected changes in one or more benchmark data sources.
-
-            Please review the changes below and update the Histoboard data if necessary.
-
-            ---
-
-            ${{ steps.report.outputs.report_content }}
-
-            ---
-
-            This is an automated message from the Histoboard benchmark monitoring system.
-            Repository: https://github.com/wearewaiv/histoboard
-
-      - name: Commit hash updates
-        run: |
-          git config --local user.email "github-actions[bot]@users.noreply.github.com"
-          git config --local user.name "github-actions[bot]"
-
-          # Add hash files, snapshots, and updated benchmark data
-          git add scraper/data/ || true
-          git add frontend/src/data/results.json || true
-          git add frontend/src/data/tasks.json || true
-          git add frontend/src/data/rankings.json || true
-
-          if git diff --staged --quiet; then
-            echo "No changes to commit"
-          else
-            BRANCH="chore/update-benchmark-hashes-$(date +%Y%m%d%H%M%S)"
-            git checkout -b "$BRANCH"
-            # No [skip ci]: CI must run on the PR, and a squash merge would
-            # carry the marker to main and skip the Pages deploy.
-            git commit -m "chore: update benchmark source hashes"
-            git push origin "$BRANCH"
-            # If MONITOR_PR_TOKEN has expired or lost access, warn rather than
-            # pass silently, so a pushed branch never sits unnoticed.
-            gh pr create \
-              --title "chore: update benchmark source hashes" \
-              --body "Automated update of benchmark source hashes and PFM-DenseBench / CRoMa / Sepia results data from the monitor workflow." \
-              --base main \
-              --head "$BRANCH" \
-              --label "automated" \
-              || echo "::warning title=Benchmark PR not opened::Pushed $BRANCH but could not open a PR for it. Open it manually: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/pull/new/$BRANCH"
-          fi
-        env:
-          GH_TOKEN: ${{ secrets.MONITOR_PR_TOKEN }}
+          body: file://scraper/data/reports/weekly/email.txt
 
       - name: Send failure notification
-        if: failure()
+        if: failure() && env.DRY_RUN != 'true'
         uses: dawidd6/action-send-mail@v3
         with:
           server_address: smtp.gmail.com
