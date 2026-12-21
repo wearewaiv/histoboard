@@ -107,16 +107,16 @@ class RefreshTests(unittest.TestCase):
             self.assertEqual([r['rank'] for r in ordered], list(range(1, 23)))
         for mid, ranks in by_model.items():
             self.assertAlmostEqual(mean(ranks), official[mid], delta=.005 + 1e-9)
-        self.assertEqual(official['waiv_squall'], 4.45)
-        self.assertEqual(official['aignostics_rudolfv_2'], 4.68)
-        self.assertEqual(official['hust_stainnet_base'], 17.55)
+        self.assertEqual(official['waiv_squall'], 4.5)
+        self.assertEqual(official['aignostics_rudolfv_2'], 4.77)
+        self.assertEqual(official['hust_stainnet_base'], 17.64)
         self.assertEqual(sorted(official, key=official.get)[:3], ['waiv_squall', 'aignostics_rudolfv_2', 'mahmood_lab_uni2'])
         rankings = refresh.read(DATA / 'rankings.json')['sepia']
         self.assertEqual({mid: r['avgRank'] for mid, r in rankings.items()}, official)
         self.assertTrue(all(r['taskCount'] == 22 for r in rankings.values()))
-        # Sepia loads the Mettle 1 checkpoint; Mettle 1.5 is not on its board.
-        self.assertIn('slideflow_mettle_1', official)
-        self.assertNotIn('slideflow_mettle_1_5', official)
+        # Since Sepia 0.2.0, Mettle 1.5 (`mettle15`) has replaced the Mettle 1 pre-release.
+        self.assertEqual(official['slideflow_mettle_1_5'], 11.18)
+        self.assertNotIn('slideflow_mettle_1', official)
         external = {t['id']: t['externalOf'] for t in tasks if 'externalOf' in t}
         self.assertEqual(external, {'sepia_deepliif_bc': 'sepia_deepliif', 'sepia_her2match': 'sepia_adel',
                                     'sepia_tum_her2_gt450': 'sepia_adel', 'sepia_tum_her2_at2': 'sepia_adel'})
@@ -141,9 +141,10 @@ class RefreshTests(unittest.TestCase):
             self.assertEqual(mean(r['rank'] for r in by_model[entry['modelId']].values()), entry['value'])
         self.assertEqual([r['value'] for r in board], sorted(r['value'] for r in board))
         self.assertEqual([(r['modelId'], r['value']) for r in board[:5]],
-                         [('genbio_ai_genbio_pathfm', 3.5), ('aignostics_rudolfv_2', 4.5), ('paige_ai_virchow2', 5.5),
-                          ('waiv_squall', 6.5), ('octopath_nemo_open', 6.5)])
-        self.assertEqual(by_model['waiv_squall'][bench + '_retrieval']['rank'], 1)
+                         [('genbio_ai_genbio_pathfm', 3.75), ('aignostics_rudolfv_2', 4.5), ('slideflow_mettle_1_5', 5.25),
+                          ('paige_ai_virchow2', 5.75), ('octopath_nemo_open', 6.5)])
+        self.assertEqual(by_model['slideflow_mettle_1_5'][bench + '_retrieval']['rank'], 1)
+        self.assertEqual(by_model['waiv_squall'][bench + '_retrieval']['rank'], 2)
         rankings = refresh.read(DATA / 'rankings.json')[bench]
         self.assertEqual(list(rankings), [r['modelId'] for r in board])
         self.assertEqual([r['avgScore'] for r in rankings.values()], [r['value'] for r in board])
