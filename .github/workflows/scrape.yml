@@ -22,6 +22,13 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+        with:
+          # A personal access token, not GITHUB_TOKEN: the org does not allow
+          # GitHub Actions to create pull requests, and pushes and PRs made
+          # with GITHUB_TOKEN would not trigger CI. Stored in the repository
+          # secret MONITOR_PR_TOKEN (fine-grained, histoboard only, Contents
+          # and Pull requests: read and write). It expires: renew it there.
+          token: ${{ secrets.MONITOR_PR_TOKEN }}
 
       - name: Setup Python
         uses: actions/setup-python@v5
@@ -143,11 +150,12 @@ jobs:
           else
             BRANCH="chore/update-benchmark-hashes-$(date +%Y%m%d%H%M%S)"
             git checkout -b "$BRANCH"
-            git commit -m "chore: update benchmark source hashes [skip ci]"
+            # No [skip ci]: CI must run on the PR, and a squash merge would
+            # carry the marker to main and skip the Pages deploy.
+            git commit -m "chore: update benchmark source hashes"
             git push origin "$BRANCH"
-            # Opening the PR also needs the org-level "Allow GitHub Actions to
-            # create and approve pull requests" setting. Warn rather than pass
-            # silently, so a pushed branch never sits unnoticed.
+            # If MONITOR_PR_TOKEN has expired or lost access, warn rather than
+            # pass silently, so a pushed branch never sits unnoticed.
             gh pr create \
               --title "chore: update benchmark source hashes" \
               --body "Automated update of benchmark source hashes and PFM-DenseBench / CRoMa / Sepia results data from the monitor workflow." \
@@ -157,7 +165,7 @@ jobs:
               || echo "::warning title=Benchmark PR not opened::Pushed $BRANCH but could not open a PR for it. Open it manually: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/pull/new/$BRANCH"
           fi
         env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_TOKEN: ${{ secrets.MONITOR_PR_TOKEN }}
 
       - name: Send failure notification
         if: failure()
