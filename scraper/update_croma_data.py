@@ -168,6 +168,17 @@ def fetch_csv(url: str) -> list[dict]:
     return list(csv.DictReader(io.StringIO(text)))
 
 
+def report_unmapped(benchmark_id: str, models) -> None:
+    """Record upstream models skipped as unmapped for the weekly report.
+
+    Imported here, not at the top, so tests can load this module by path:
+    `src` is importable when the script runs, as scraper/ is then on sys.path.
+    """
+    from src import import_report
+
+    import_report.record_unmapped(benchmark_id, models)
+
+
 def to_float(raw: str | None) -> float | None:
     """Parse a CSV cell into a float, treating blanks as missing."""
     if raw is None or raw.strip() == "":
@@ -246,6 +257,7 @@ def main() -> None:
     entries: list[dict] = []
     aggregate_entries: list[dict] = []
     skipped: list[str] = []
+    unmapped: list[str] = []
 
     for row in cross_rows:
         name = row["model"]
@@ -253,6 +265,8 @@ def main() -> None:
         if hid is None:
             reason = SKIPPED_MODELS.get(name, "not mapped — add it to MODEL_KEY_MAP")
             skipped.append(f"{name} ({reason})")
+            if name not in SKIPPED_MODELS:
+                unmapped.append(name)
             continue
 
         for slug, (task_id, _) in COHORTS.items():
@@ -308,6 +322,7 @@ def main() -> None:
 
     for note in skipped:
         print(f"  Skipping {note}")
+    report_unmapped(BENCHMARK_ID, unmapped)
 
     # ------------------------------------------------------------------
     # 3. Assign per-cohort ranks (by median CRoMa, descending)

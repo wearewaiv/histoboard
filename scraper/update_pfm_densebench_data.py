@@ -86,6 +86,10 @@ MODEL_KEY_MAP = {
     "musk":          "stanford_university_musk",
 }
 
+# Upstream models that are intentionally not ingested, with the reason.
+# Any other upstream model missing from MODEL_KEY_MAP is reported as unmapped.
+SKIPPED_MODELS: dict[str, str] = {}
+
 # Dataset names in the source files use mixed casing; normalize to lowercase
 # for matching against task IDs (pfm_densebench_<lowercase>).
 DATASET_NAME_OVERRIDES = {
@@ -93,6 +97,17 @@ DATASET_NAME_OVERRIDES = {
     "cpm17": "cpm17",
     "cpm15": "cpm15",
 }
+
+
+def report_unmapped(benchmark_id: str, models) -> None:
+    """Record upstream models skipped as unmapped for the weekly report.
+
+    Imported here, not at the top, so tests can load this module by path:
+    `src` is importable when the script runs, as scraper/ is then on sys.path.
+    """
+    from src import import_report
+
+    import_report.record_unmapped(benchmark_id, models)
 
 
 def fetch_json(url: str) -> dict:
@@ -202,6 +217,17 @@ def main():
                 method_dice_ranks[(hid, task_id)].append(float(rank_idx))
 
     print(f"  Aggregated {len(agg)} (model, dataset) pairs across 5 methods")
+
+    upstream_models = {
+        model_key
+        for md in method_data.values()
+        for models_in_ds in md.values()
+        for model_key in models_in_ds
+    }
+    unmapped = sorted(upstream_models - set(MODEL_KEY_MAP) - set(SKIPPED_MODELS))
+    for model_key in unmapped:
+        print(f"  Skipping {model_key} (not mapped: add it to MODEL_KEY_MAP)")
+    report_unmapped("pfm_densebench", unmapped)
 
     # ------------------------------------------------------------------
     # 3. Load valid task IDs from tasks.json

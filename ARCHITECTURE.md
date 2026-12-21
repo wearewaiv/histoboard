@@ -44,10 +44,13 @@ histoboard/
 │   │   ├── scrapers/               # Benchmark-specific scrapers
 │   │   ├── normalizers/            # Model ID normalization
 │   │   ├── exporters/              # JSON export to frontend/src/data/
-│   │   ├── config.py               # Data source definitions (14 sources)
+│   │   ├── config.py               # Data source definitions (26 sources)
 │   │   ├── main.py                 # Scraper orchestration
-│   │   └── monitor.py              # Weekly change detection via SHA256 hashes
-│   └── data/                       # Snapshots, hashes, change reports
+│   │   ├── monitor.py              # Weekly change detection via SHA256 hashes
+│   │   ├── run_importers.py        # Weekly run of the live importers
+│   │   ├── weekly_report.py        # Weekly email and PR description
+│   │   └── data_summary.py         # What a run changed in Histoboard's data
+│   └── data/                       # Source hashes; per-run reports (gitignored)
 │
 ├── ARCHITECTURE.md                 # This file
 ├── DEVELOPER_GUIDE.md              # Developer onboarding guide
@@ -341,38 +344,50 @@ function MyBenchmarkDetailedTable({ models, tasks, results }) {
 
 ## Scraper System
 
-The Python scraper monitors 14 benchmark data sources for changes.
+The Python scraper monitors 26 benchmark data sources for changes. A GitHub
+Actions workflow (`.github/workflows/scrape.yml`) runs it every Sunday. It is
+plain automation, with no AI involved.
 
-### Pipeline
+### Weekly pipeline
 
 ```
-config.py (14 DataSource definitions)
-    │
+src/run_importers.py
+    │  Runs the live importers (PFM-DenseBench, CRoMa, Sepia). Each records the
+    │  upstream models it could not map; a failed importer writes nothing and
+    │  is recorded too → data/reports/import_report.json
     ▼
-monitor.py (weekly via GitHub Actions)
-    │  1. Fetch content from each source URL
-    │  2. Compute SHA256 hash
-    │  3. Compare against stored hashes
-    │  4. Generate diff report if changed
-    │  5. Save snapshot for future comparison
-    │
+src/monitor.py
+    │  Fetches each source in config.py, compares its SHA-256 hash with
+    │  data/source_hashes.json (JSON sources after parsing, so formatting is
+    │  ignored) and lists the upstream commits of changed GitHub-hosted
+    │  sources → data/reports/monitor.json
     ▼
-data/source_hashes.json (persisted hashes)
-data/snapshots/ (content snapshots)
-data/reports/ (change detection reports)
+scraper tests (unittest)
+    ▼
+src/weekly_report.py (+ src/data_summary.py)
+    │  Combines the above with what changed in Histoboard's data files and
+    │  decides what needs a person → email subject and body, PR description
+    ▼
+workflow: commit, open the PR (a draft labelled needs-attention when needed),
+close older automated PRs, send the email (also when nothing changed)
 ```
+
+A run needs attention when an importer skipped an unmapped model or failed,
+when a benchmark without an importer changed upstream, when models disappear
+from Histoboard, or when the scraper tests fail. The email describes the
+changes; the data itself is only in the PR. Everything in `data/reports/` is
+per-run and gitignored; the workflow uploads it as an artifact. A manual run
+with `dry_run` opens no PR and sends no email.
 
 ### Data Source Types
 
 | Type | Parsing | Examples |
 |------|---------|---------|
-| `csv` | Raw text comparison | EVA, Stanford, CRoMa (4 files) |
-| `json` | Raw text comparison | PathBench |
+| `csv` | Raw text comparison | EVA, Stanford, CRoMa (4 files), Sepia (2 files) |
+| `json` | Parsed, compared with sorted keys | PathBench, PFM-DenseBench, Sepia (3 files) |
 | `readme` / `markdown` | Section extraction via fuzzy header matching | HEST, Sinai, PathoROB, PLISM, THUNDER |
-| `html` | Raw HTML comparison | Patho-Bench (arXiv) |
+| `html` | Raw HTML comparison | BC Survival (arXiv) |
 | `binary` | Hex-encoded comparison | STAMP (Excel file) |
-
-The monitor runs weekly via GitHub Actions. When changes are detected, it exits with code 1, enabling CI notifications.
 
 ## Key Design Decisions
 

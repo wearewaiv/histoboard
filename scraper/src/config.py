@@ -36,6 +36,18 @@ class DataSource:
     section: Optional[str] = None
     """For markdown sources, the section anchor to extract (e.g., 'leaderboard')."""
 
+    benchmark: Optional[str] = None
+    """Benchmark the source belongs to, grouping its files in the weekly report.
+    Defaults to `name`."""
+
+    importer: Optional[str] = None
+    """Script that imports the source automatically in the weekly run, if any.
+    Without one, a change needs a manual update."""
+
+    @property
+    def benchmark_name(self) -> str:
+        return self.benchmark or self.name
+
 
 # =============================================================================
 # Data Source Definitions
@@ -60,24 +72,32 @@ DATA_SOURCES: list[DataSource] = [
     # files hold the diagnostics (RI, MaRI, F(0), support) shown per cell.
     DataSource(
         id="croma",
+        benchmark="CRoMa",
+        importer="update_croma_data.py",
         name="CRoMa",
         url="https://raw.githubusercontent.com/clemsgrs/croma/main/results/cross_benchmark.csv",
         type="csv",
     ),
     DataSource(
         id="croma_camelyon",
+        benchmark="CRoMa",
+        importer="update_croma_data.py",
         name="CRoMa (Camelyon cohort)",
         url="https://raw.githubusercontent.com/clemsgrs/croma/main/results/camelyon.csv",
         type="csv",
     ),
     DataSource(
         id="croma_tcga_4x4",
+        benchmark="CRoMa",
+        importer="update_croma_data.py",
         name="CRoMa (TCGA-4x4 cohort)",
         url="https://raw.githubusercontent.com/clemsgrs/croma/main/results/tcga-4x4.csv",
         type="csv",
     ),
     DataSource(
         id="croma_tolkach_esca",
+        benchmark="CRoMa",
+        importer="update_croma_data.py",
         name="CRoMa (Tolkach-ESCA cohort)",
         url="https://raw.githubusercontent.com/clemsgrs/croma/main/results/tolkach-esca.csv",
         type="csv",
@@ -143,6 +163,8 @@ DATA_SOURCES: list[DataSource] = [
     DataSource(
         id="pfm_densebench",
         name="PFM-DenseBench aggregate ranks",
+        benchmark="PFM-DenseBench",
+        importer="update_pfm_densebench_data.py",
         url="https://raw.githubusercontent.com/M4A1TasteGood/PFM-DenseBench/main/data_computed/stats.json",
         type="json",
     ),
@@ -152,6 +174,8 @@ DATA_SOURCES: list[DataSource] = [
             name=f"PFM-DenseBench ({method})",
             url=f"https://raw.githubusercontent.com/M4A1TasteGood/PFM-DenseBench/main/Data/{method}.json",
             type="json",
+            benchmark="PFM-DenseBench",
+            importer="update_pfm_densebench_data.py",
         )
         for method in ("cnn", "dora", "frozen", "lora", "transformer")
     ],
@@ -166,6 +190,8 @@ DATA_SOURCES: list[DataSource] = [
             name=f"Sepia ({name}.json)",
             url=f"https://media.githubusercontent.com/media/wearewaiv/sepia/main/docs/leaderboard/data/{name}.json",
             type="json",
+            benchmark="Sepia",
+            importer="update_sepia_data.py",
         )
         for name in ("models", "datasets", "results")
     ],
@@ -174,12 +200,16 @@ DATA_SOURCES: list[DataSource] = [
         name="Sepia (test_intervals.csv)",
         url="https://raw.githubusercontent.com/wearewaiv/sepia/main/docs/leaderboard/data/test_intervals.csv",
         type="csv",
+        benchmark="Sepia",
+        importer="update_sepia_data.py",
     ),
     DataSource(
         id="sepia_her2_robustness",
-        name="Sepia HER2 Robustness",
+        name="Sepia HER2 Robustness (her2_robustness.csv)",
         url="https://raw.githubusercontent.com/wearewaiv/sepia/main/docs/leaderboard/data/her2_robustness.csv",
         type="csv",
+        benchmark="Sepia HER2 Robustness",
+        importer="update_sepia_data.py",
     ),
     # Binary file benchmarks
     DataSource(
