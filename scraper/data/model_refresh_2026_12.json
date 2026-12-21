@@ -218,7 +218,7 @@
         "https://huggingface.co/slideflow-labs/mettle-1.5"
       ],
       "paperUrl": "https://arxiv.org/abs/2611.31536v1",
-      "notes": "Separate checkpoint from Mettle 1. Benchmark results come from the official CRoMa, PathoROB and THUNDER repositories. PathoROB informed development/checkpoint selection; CRoMa flags benchmark selection. CC BY-NC-ND 4.0.",
+      "notes": "Separate checkpoint from Mettle 1. Benchmark results come from the official CRoMa, PathoROB, THUNDER and Sepia repositories. On Sepia it replaced the Mettle 1 pre-release in Sepia 0.2.0 (2026-12-16). PathoROB informed development/checkpoint selection; CRoMa flags benchmark selection. CC BY-NC-ND 4.0.",
       "domain": "pathology"
     },
     {

@@ -1,0 +1,23 @@
+{
+  "type": "object",
+  "properties": {
+    "status": {
+      "type": "string",
+      "enum": ["ready_for_review", "needs_decision", "not_fixed"]
+    },
+    "subject": {
+      "type": "string",
+      "description": "Short email subject, without a [Histoboard] prefix"
+    },
+    "email_summary": {
+      "type": "string",
+      "description": "Plain text: In short / What I did / What you need to do"
+    },
+    "pr_comment": {
+      "type": "string",
+      "description": "Markdown comment for the pull request"
+    }
+  },
+  "required": ["status", "subject", "email_summary", "pr_comment"],
+  "additionalProperties": false
+}

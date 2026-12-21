@@ -370,6 +370,12 @@ src/weekly_report.py (+ src/data_summary.py)
     ▼
 workflow: commit, open the PR (a draft labelled needs-attention when needed),
 close older automated PRs, send the email (also when nothing changed)
+    │
+    ▼ (only when the PR needs attention)
+job `agent`: Claude Code works on the draft PR (.github/agent/), then
+src/verify_agent.py checks its changes before they are pushed;
+src/agent_report.py writes the PR comment and the email, the agent's
+summary on top of the weekly report
 ```
 
 A run needs attention when an importer skipped an unmapped model or failed,
@@ -377,7 +383,8 @@ when a benchmark without an importer changed upstream, when models disappear
 from Histoboard, or when the scraper tests fail. The email describes the
 changes; the data itself is only in the PR. Everything in `data/reports/` is
 per-run and gitignored; the workflow uploads it as an artifact. A manual run
-with `dry_run` opens no PR and sends no email.
+with `dry_run` opens no PR and sends no email; one with `agent_pr` runs only
+the agent on that draft PR. See DEVELOPER_GUIDE.md for the agent's scope.
 
 ### Data Source Types
 
