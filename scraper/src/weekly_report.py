@@ -5,7 +5,7 @@ Combines, for one run:
 - data/reports/monitor.json: which upstream sources changed, with their commits
 - data/reports/import_report.json: unmapped models and failed importers
 - the change to Histoboard's data files since the run's base commit
-- the scraper test result and the MONITOR_PR_TOKEN expiry date
+- the scraper test result
 
 and writes, to the output directory: subject.txt and email.txt for the email,
 pr_body.md for the pull request, and attention.txt ("true" or "false").
@@ -20,21 +20,16 @@ Usage (from scraper/):
 import argparse
 import json
 import os
-import urllib.error
 from datetime import date, datetime, timezone
 from pathlib import Path
 from typing import Optional
 
 from . import import_report
 from .data_summary import summarize_worktree
-from .upstream import github_get
 
 REPORTS_DIR = Path(__file__).resolve().parent.parent / "data" / "reports"
 MONITOR_FILE = REPORTS_DIR / "monitor.json"
 DATA_DIR = Path(__file__).resolve().parents[2] / "frontend" / "src" / "data"
-
-#: Warn when MONITOR_PR_TOKEN expires within this many days.
-TOKEN_WARNING_DAYS = 14
 
 MANUAL_UPDATE_HINT = (
     "no importer: update it manually (DEVELOPER_GUIDE.md, section on the model refresh)"
@@ -44,20 +39,6 @@ MANUAL_UPDATE_HINT = (
 # =============================================================================
 # Facts
 # =============================================================================
-
-
-def token_expiry(repository: str) -> Optional[str]:
-    """Expiry date (YYYY-MM-DD) of the token in GH_TOKEN, if it has one."""
-    if not os.environ.get("GH_TOKEN"):
-        return None
-    try:
-        _, headers = github_get(f"repos/{repository}")
-    except (urllib.error.URLError, TimeoutError, ValueError) as error:
-        print(f"Could not check the token expiry: {error}")
-        return None
-    headers = {key.lower(): value for key, value in headers.items()}
-    expiry = headers.get("github-authentication-token-expiration")
-    return expiry[:10] if expiry else None
 
 
 def tests_summary(outcome: str, log: Optional[Path]) -> dict:
@@ -139,7 +120,7 @@ def attention_items(
     return items
 
 
-def collect(base: str, tests_outcome: str, tests_log: Optional[Path], repository: str) -> dict:
+def collect(base: str, tests_outcome: str, tests_log: Optional[Path]) -> dict:
     monitor = json.loads(MONITOR_FILE.read_text())
     imports = import_report.load()
     data = summarize_worktree(base)
@@ -158,26 +139,12 @@ def collect(base: str, tests_outcome: str, tests_log: Optional[Path], repository
         "tests": tests,
         "fetch_failed": [s["name"] for s in monitor["sources"] if s["status"] == "fetch_failed"],
         "attention": attention_items(groups, imports, data, tests, benchmark_names),
-        "token_expiry": token_expiry(repository),
     }
 
 
 # =============================================================================
 # Rendering
 # =============================================================================
-
-
-def token_warning(expiry: Optional[str], today: date) -> Optional[str]:
-    if not expiry:
-        return None
-    days = (date.fromisoformat(expiry) - today).days
-    if days > TOKEN_WARNING_DAYS:
-        return None
-    when = "has expired" if days < 0 else f"expires on {expiry} (in {days} days)"
-    return (
-        f"The MONITOR_PR_TOKEN secret {when}. Create a new token and run: "
-        "gh secret set MONITOR_PR_TOKEN --repo wearewaiv/histoboard"
-    )
 
 
 def subject(facts: dict) -> str:
@@ -211,15 +178,12 @@ def _data_line(entry: dict) -> str:
     return f"{entry['name']}: " + "; ".join(parts)
 
 
-def _notes(facts: dict, today: date) -> list[str]:
+def _notes(facts: dict) -> list[str]:
     notes = []
     if facts["fetch_failed"]:
         notes.append(
             f"Could not fetch: {', '.join(facts['fetch_failed'])}. Checked again next week."
         )
-    warning = token_warning(facts["token_expiry"], today)
-    if warning:
-        notes.append(warning)
     return notes
 
 
@@ -244,7 +208,7 @@ def email_text(facts: dict, pr_url: Optional[str], run_url: Optional[str], today
     if pr_url:
         state = "draft, needs attention" if facts["attention"] else "ready for review"
         lines += [f"Pull request ({state}): {pr_url}", ""]
-    notes = _notes(facts, today)
+    notes = _notes(facts)
     if notes:
         lines += ["NOTES"] + [f"- {note}" for note in notes] + [""]
     if run_url:
@@ -278,7 +242,7 @@ def pr_body(facts: dict, run_url: Optional[str], today: date) -> str:
     tests = facts["tests"]
     lines += ["## Checks", "", f"- Scraper tests: {'passed' if tests['passed'] else 'failed'}"]
     lines += [f"  - `{name}`" for name in tests["failures"]]
-    notes = _notes(facts, today)
+    notes = _notes(facts)
     lines += [f"- {note}" for note in notes]
     if run_url:
         lines += ["", f"[Workflow run]({run_url})"]
@@ -305,7 +269,7 @@ def main() -> int:
         server = os.environ.get("GITHUB_SERVER_URL", "https://github.com")
         run_url = f"{server}/{repository}/actions/runs/{os.environ['GITHUB_RUN_ID']}"
 
-    facts = collect(args.base, args.tests_outcome, args.tests_log, repository)
+    facts = collect(args.base, args.tests_outcome, args.tests_log)
     today = datetime.now(timezone.utc).date()
 
     args.out.mkdir(parents=True, exist_ok=True)

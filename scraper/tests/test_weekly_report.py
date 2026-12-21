@@ -16,7 +16,6 @@ from src.weekly_report import (  # noqa: E402
     group_sources,
     pr_body,
     subject,
-    token_warning,
 )
 
 
@@ -29,7 +28,7 @@ def facts(**overrides):
     base = {"date": "2026-12-27", "source_count": 26, "groups": [], "data": [],
             "imports": {"unmapped": {}, "failed": {}},
             "tests": {"passed": True, "failures": []},
-            "fetch_failed": [], "attention": [], "token_expiry": None}
+            "fetch_failed": [], "attention": []}
     base.update(overrides)
     return base
 
@@ -163,13 +162,6 @@ class ReportTests(unittest.TestCase):
         body = pr_body(changed, None, date(2026, 12, 27))
         self.assertIn("- [ ] Sepia: upstream model(s) not mapped", body)
         self.assertIn("[Mettle 1.5](https://c)", body)
-
-    def test_token_warning(self):
-        today = date(2026, 12, 27)
-        self.assertIsNone(token_warning(None, today))
-        self.assertIsNone(token_warning("2027-06-01", today))
-        self.assertIn("expires on 2027-01-05 (in 9 days)", token_warning("2027-01-05", today))
-        self.assertIn("has expired", token_warning("2026-12-20", today))
 
 
 if __name__ == "__main__":

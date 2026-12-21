@@ -628,9 +628,8 @@ It then comments on the PR and writes the top of the email. The PR stays a
 draft: a person reviews it and marks it ready.
 
 The agent edits files only. It gets a read-only GitHub token and a fixed
-list of tools and websites. Before pushing its changes with
-`MONITOR_PR_TOKEN`, the workflow runs `scraper/src/verify_agent.py`, which
-rejects all of them if:
+list of tools and websites. Before pushing its changes, the workflow runs
+`scraper/src/verify_agent.py`, which rejects all of them if:
 
 - a file outside the allowed paths changed;
 - a snapshot differs from its official file;
@@ -640,6 +639,16 @@ rejects all of them if:
 To run the agent again on an open draft PR, run the workflow manually with
 `agent_pr` set to the PR's number. The `model` input chooses between `opus`
 (the default) and `sonnet`. A manual run comments on the PR and sends no email.
+
+The workflow pushes, opens PRs and comments as the `waiv-histoboard-bot`
+GitHub App, owned by the organization and installed on this repository only
+(Contents and Pull requests: read and write). Each job creates a token valid
+for one hour from the App's key, so there is no token to renew. The key is the
+`HISTOBOARD_BOT_PRIVATE_KEY` secret of the `histoboard-bot` environment, and
+only runs on `main` can read it: a run started from another branch fails at
+"Generate the App token". To test the workflow from a branch, ask a repository
+admin to add the branch to the environment for the time of the test. The
+App's client ID is the `HISTOBOARD_BOT_CLIENT_ID` repository variable.
 
 The agent authenticates with the `CLAUDE_CODE_OAUTH_TOKEN` secret, a personal
 Claude subscription token for now. Moving to an organization API key is

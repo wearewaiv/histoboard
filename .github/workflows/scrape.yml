@@ -33,31 +33,43 @@ on:
         type: choice
         options: [opus, sonnet]
 
+# GITHUB_TOKEN only reads: pushes, PRs and comments use the App token below.
 permissions:
-  contents: write
-  pull-requests: write
+  contents: read
 
 jobs:
   monitor:
     if: github.event.inputs.agent_pr == '' || github.event.inputs.agent_pr == null
     runs-on: ubuntu-latest
+    environment: histoboard-bot
     outputs:
       pr_url: ${{ steps.pr.outputs.url }}
       attention: ${{ steps.report.outputs.attention }}
     env:
-      # A personal access token, not GITHUB_TOKEN: the org does not allow
-      # GitHub Actions to create pull requests, and pushes and PRs made with
-      # GITHUB_TOKEN would not trigger CI. Stored in the repository secret
-      # MONITOR_PR_TOKEN (fine-grained, histoboard only, Contents and Pull
-      # requests: read and write). It expires: the weekly email warns two
-      # weeks ahead; renew it with `gh secret set MONITOR_PR_TOKEN`.
-      GH_TOKEN: ${{ secrets.MONITOR_PR_TOKEN }}
       DRY_RUN: ${{ github.event.inputs.dry_run == 'true' }}
     steps:
+      # Token of the waiv-histoboard-bot GitHub App (org-owned, installed on
+      # histoboard only; Contents and Pull requests: read and write). Created at
+      # each run, valid one hour. Unlike GITHUB_TOKEN, its PRs and pushes trigger
+      # CI. The App's key is in the histoboard-bot environment, readable only
+      # by runs on main.
+      - name: Generate the App token
+        id: app-token
+        uses: actions/create-github-app-token@acaece7d8da19e4b5d04e168913c70a76932682e # v3.5.0
+        with:
+          client-id: ${{ vars.HISTOBOARD_BOT_CLIENT_ID }}
+          private-key: ${{ secrets.HISTOBOARD_BOT_PRIVATE_KEY }}
+
+      # gh, scraper/src/upstream.py and weekly_report.py read GH_TOKEN.
+      - name: Export the App token for the next steps
+        env:
+          TOKEN: ${{ steps.app-token.outputs.token }}
+        run: echo "GH_TOKEN=$TOKEN" >> "$GITHUB_ENV"
+
       - name: Checkout
         uses: actions/checkout@v4
         with:
-          token: ${{ secrets.MONITOR_PR_TOKEN }}
+          token: ${{ steps.app-token.outputs.token }}
 
       - name: Setup Python
         uses: actions/setup-python@v5
@@ -136,7 +148,7 @@ jobs:
               --body-file scraper/data/reports/weekly/pr_body.md \
               --base main \
               --head "$BRANCH"); then
-            # If MONITOR_PR_TOKEN has expired or lost access, warn rather
+            # If the App token lost access, warn rather
             # than pass silently, so a pushed branch never sits unnoticed.
             echo "::warning title=Benchmark PR not opened::Pushed $BRANCH but could not open a PR for it. Open it manually: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/pull/new/$BRANCH"
             exit 0
@@ -224,8 +236,9 @@ jobs:
 
   # The benchmark update agent: Claude Code working on a draft PR that needs
   # attention. It edits files only; this job checks its changes, pushes them
-  # with MONITOR_PR_TOKEN, comments on the PR and sends the email. The agent
-  # gets a read-only GITHUB_TOKEN, so it cannot push or merge anything itself.
+  # with the App token, comments on the PR and sends the email. The agent
+  # gets a read-only GITHUB_TOKEN and never sees the App token or key, so it
+  # cannot push or merge anything itself.
   agent:
     needs: monitor
     if: >-
@@ -235,6 +248,7 @@ jobs:
         (github.event.inputs.agent_pr != '' && github.event.inputs.agent_pr != null)
       )
     runs-on: ubuntu-latest
+    environment: histoboard-bot
     timeout-minutes: 45
     permissions:
       contents: read
@@ -246,10 +260,18 @@ jobs:
       REPORT_DIR: _agent/report
       RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
     steps:
+      # One token per job: it lasts one hour, longer than the 45-minute timeout.
+      - name: Generate the App token
+        id: app-token
+        uses: actions/create-github-app-token@acaece7d8da19e4b5d04e168913c70a76932682e # v3.5.0
+        with:
+          client-id: ${{ vars.HISTOBOARD_BOT_CLIENT_ID }}
+          private-key: ${{ secrets.HISTOBOARD_BOT_PRIVATE_KEY }}
+
       - name: Find the pull request
         id: target
         env:
-          GH_TOKEN: ${{ secrets.MONITOR_PR_TOKEN }}
+          GH_TOKEN: ${{ steps.app-token.outputs.token }}
         run: |
           set -euo pipefail
           INFO=$(gh pr view "$PR" --repo "$GITHUB_REPOSITORY" --json url,headRefName,isDraft,state)
@@ -278,7 +300,7 @@ jobs:
       - name: Prepare the agent's inputs
         id: inputs
         env:
-          GH_TOKEN: ${{ secrets.MONITOR_PR_TOKEN }}
+          GH_TOKEN: ${{ steps.app-token.outputs.token }}
         run: |
           set -euo pipefail
           echo "_agent/" >> .git/info/exclude
@@ -343,7 +365,7 @@ jobs:
         id: push
         if: steps.verify.outcome == 'success'
         env:
-          PUSH_TOKEN: ${{ secrets.MONITOR_PR_TOKEN }}
+          PUSH_TOKEN: ${{ steps.app-token.outputs.token }}
           BRANCH: ${{ steps.target.outputs.branch }}
         run: |
           set -euo pipefail
@@ -380,7 +402,7 @@ jobs:
       - name: Comment on the pull request
         if: always() && steps.target.outcome == 'success'
         env:
-          GH_TOKEN: ${{ secrets.MONITOR_PR_TOKEN }}
+          GH_TOKEN: ${{ steps.app-token.outputs.token }}
         run: gh pr comment "${{ steps.target.outputs.url }}" --body-file _agent/out/comment.md
 
       - name: Upload the agent's report
