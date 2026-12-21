@@ -18,6 +18,18 @@ interface NewsItem {
 
 const NEWS: NewsItem[] = [
   {
+    date: "2026-12-21",
+    entries: [
+      {
+        text: "Updated Sepia and Sepia HER2 Robustness: Mettle 1.5 (Slideflow Labs) replaces the Mettle 1 pre-release on both official boards. It ranks 10th on Sepia (mean rank 11.18) and 3rd on Sepia HER2 Robustness (mean rank 5.25). Other models' scores are unchanged; their mean ranks shift slightly. Check the leaderboards on",
+        links: [
+          { label: "Sepia", href: "/benchmarks/sepia", suffix: " and" },
+          { label: "Sepia HER2 Robustness", href: "/benchmarks/sepia_her2_robustness" },
+        ],
+      },
+    ],
+  },
+  {
     date: "2026-12-15",
     entries: [
       {
