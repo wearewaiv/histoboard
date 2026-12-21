@@ -372,6 +372,7 @@ jobs:
             --verify-outcome "${{ steps.verify.outcome || 'skipped' }}" \
             --tests-outcome "${{ steps.tests.outcome || 'skipped' }}" \
             --pushed "${{ steps.push.outputs.pushed || 'false' }}" \
+            --push-outcome "${{ steps.push.outcome || 'skipped' }}" \
             --run-url "$RUN_URL" \
             --out _agent/out
           echo "subject=$(head -n 1 _agent/out/subject.txt)" >> "$GITHUB_ENV"

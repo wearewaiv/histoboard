@@ -112,6 +112,13 @@ class AgentReportTests(unittest.TestCase):
         self.assertIn("results.json: edited by hand", result["comment"])
         self.assertNotIn("(ready for your review)", result["email"])
 
+    def test_push_failed(self):
+        result = compose(AGENT, "[Histoboard] Changes: Sepia (needs attention)", "", "https://pr/1",
+                         "success", [], False, "success", None, push_outcome="failure")
+        self.assertTrue(result["subject"].endswith("(agent's changes not pushed)"))
+        self.assertIn("pushing them to the PR failed", result["email"])
+        self.assertNotIn("made no file changes", result["email"])
+
     def test_agent_did_not_finish(self):
         result = self.compose(None, verify="skipped", pushed=False, tests="skipped")
         self.assertTrue(result["subject"].endswith("(agent did not finish)"))

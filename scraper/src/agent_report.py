@@ -45,7 +45,7 @@ def parse_agent_output(raw: Optional[str]) -> Optional[dict]:
 
 
 def _outcome_note(agent: Optional[dict], verify_outcome: str, problems: list[str],
-                  pushed: bool, tests_outcome: str) -> list[str]:
+                  pushed: bool, tests_outcome: str, push_outcome: str = "success") -> list[str]:
     """What happened to the agent's changes, one line each."""
     if agent is None:
         return ["The agent did not finish, so nothing was changed. The weekly report below is unchanged."]
@@ -53,6 +53,9 @@ def _outcome_note(agent: Optional[dict], verify_outcome: str, problems: list[str
         return ["The workflow's checks rejected the agent's changes, so nothing was pushed:"] + [
             f"  - {problem}" for problem in problems
         ]
+    if push_outcome == "failure":
+        return ["The agent's changes passed the workflow's checks, but pushing them to the PR "
+                "failed, so they are not on the PR yet. See the workflow run."]
     lines = ["The agent's changes passed the workflow's checks and were pushed to the PR."
              if pushed else "The agent made no file changes."]
     if pushed and tests_outcome == "failure":
@@ -62,13 +65,15 @@ def _outcome_note(agent: Optional[dict], verify_outcome: str, problems: list[str
 
 def compose(agent: Optional[dict], report_subject: str, report_email: str, pr_url: str,
             verify_outcome: str, problems: list[str], pushed: bool, tests_outcome: str,
-            run_url: Optional[str]) -> dict:
+            run_url: Optional[str], push_outcome: str = "success") -> dict:
     """Return {"subject", "email", "comment"}."""
-    notes = _outcome_note(agent, verify_outcome, problems, pushed, tests_outcome)
-    rejected = agent is not None and verify_outcome == "failure"
+    notes = _outcome_note(agent, verify_outcome, problems, pushed, tests_outcome, push_outcome)
+    rejected = agent is not None and (verify_outcome == "failure" or push_outcome == "failure")
 
     if agent is None or rejected:
-        suffix = " (agent did not finish)" if agent is None else " (agent's changes rejected)"
+        suffix = (" (agent did not finish)" if agent is None
+                  else " (agent's changes not pushed)" if push_outcome == "failure"
+                  else " (agent's changes rejected)")
         subject = report_subject + suffix
     else:
         subject = f"[Histoboard] {agent['subject'].removeprefix('[Histoboard]').strip()}"
@@ -101,6 +106,7 @@ def main() -> int:
     parser.add_argument("--verify-outcome", default="skipped")
     parser.add_argument("--tests-outcome", default="skipped")
     parser.add_argument("--pushed", default="false")
+    parser.add_argument("--push-outcome", default="skipped")
     parser.add_argument("--run-url")
     parser.add_argument("--out", type=Path, required=True)
     args = parser.parse_args()
@@ -115,7 +121,8 @@ def main() -> int:
         problems = [line for line in args.verify_file.read_text().splitlines() if line.strip()]
 
     result = compose(agent, report_subject, report_email, args.pr_url, args.verify_outcome,
-                     problems, args.pushed == "true", args.tests_outcome, args.run_url)
+                     problems, args.pushed == "true", args.tests_outcome, args.run_url,
+                     args.push_outcome)
     args.out.mkdir(parents=True, exist_ok=True)
     (args.out / "subject.txt").write_text(result["subject"])
     (args.out / "email.txt").write_text(result["email"])
