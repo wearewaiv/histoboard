@@ -535,10 +535,10 @@ Key model distinctions:
 - RudolfV-2 appears in the official PathoROB and CRoMa repositories, but is absent
   from the current official EVA and HEST panels.
 - Mettle 1 and 1.5 are separate releases. Both appear in CRoMa; only Mettle 1.5
-  appears in PathoROB (official mean 0.931), THUNDER (official rank sum 49,
-  added upstream on 2026-12-02) and Sepia (`mettle15`, which loads
-  `slideflow-labs/mettle-1.5`; it replaced the Mettle 1 pre-release on the board
-  in Sepia 0.2.0, 2026-12-16). Neither appears in HEST or EVA.
+  appears in PathoROB (official mean 0.931) and THUNDER (official rank sum 49,
+  added upstream on 2026-12-02). Neither appears in HEST or EVA. Sepia’s
+  `mettle` is Mettle 1 (it loads `slideflow-labs/Mettle`, which redirects to
+  `mettle-1`).
 - Nemo-Open is the specialized, fine-tuned UNI2-h encoder extracted from its
   RF-DETR checkpoint, excluding detector heads. No benchmark scores are inferred:
   its only rows come from the official Sepia repository.

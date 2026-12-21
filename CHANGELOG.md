@@ -1,12 +1,5 @@
 # Changelog
 
-## 2026-12-21
-
-### Data updates
-
-- Sepia and Sepia HER2 Robustness: upstream release 0.2.0 (2026-12-16) replaced the Mettle 1 pre-release (`mettle`) with Mettle 1.5 (`mettle15`, which loads `slideflow-labs/mettle-1.5`). Mettle 1's 28 rows are removed and Mettle 1.5 receives 28: 22 Sepia columns (mean rank 11.18, 10th) and 4 HER2 robustness metrics (mean rank 5.25, 3rd), plus their mean-rank rows. The importer now maps `mettle15` to Mettle 1.5; the weekly run had skipped it as unmapped. No other model's score changed; mean ranks shift by at most 0.5. Mettle 1 remains on CRoMa.
-- Sepia source hashes updated for `models.json`, `results.json`, `test_intervals.csv` and `her2_robustness.csv`.
-
 ## 2026-12-15
 
 ### New benchmarks
