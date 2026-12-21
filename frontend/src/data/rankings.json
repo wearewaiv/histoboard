@@ -1302,6 +1302,11 @@
       "taskCount": 22,
       "avgScore": 11.41
     },
+    "slideflow_mettle_1_5": {
+      "avgRank": 11.18,
+      "taskCount": 22,
+      "avgScore": 11.18
+    },
     "tum_pathryoshka_b": {
       "avgRank": 9.73,
       "taskCount": 22,
@@ -1323,6 +1328,11 @@
       "avgRank": 4.5,
       "taskCount": 4,
       "avgScore": 4.5
+    },
+    "slideflow_mettle_1_5": {
+      "avgRank": 5.25,
+      "taskCount": 4,
+      "avgScore": 5.25
     },
     "paige_ai_virchow2": {
       "avgRank": 5.75,

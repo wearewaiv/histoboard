@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-21
+
+### Data updates
+
+- Sepia and Sepia HER2 Robustness: Mettle 1.5 (Slideflow Labs) replaces Mettle 1, as upstream did on 2026-12-16 ([`934eb2f`](https://github.com/wearewaiv/sepia/commit/934eb2ff978829e7c477ec33b0ee10ff3fa1964e)). Sepia's new `mettle15` loads `slideflow-labs/mettle-1.5`, the Mettle 1.5 checkpoint, and is mapped to it; Mettle 1 is no longer on either board. Mettle 1.5 ranks 10th of 22 on Sepia (mean rank 11.18) and 3rd of 22 on Sepia HER2 Robustness (mean rank 5.25), where it has the best own-slide retrieval (Recall@1 0.876). The published mean ranks of the other models move accordingly (Squall 4.50, RudolfV-2 4.77 and UNI2-h 6.86 remain the top 3 on Sepia). Mettle 1 keeps its CRoMa results.
+
 ## 2026-12-15
 
 ### New benchmarks

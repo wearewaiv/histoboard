@@ -77487,6 +77487,226 @@
     "ciUpper": 0.874752
   },
   {
+    "modelId": "slideflow_mettle_1_5",
+    "taskId": "sepia_deepliif",
+    "value": 0.367828,
+    "rank": 10,
+    "source": "sepia",
+    "retrievedAt": "2026-12-21T16:16:01Z",
+    "ciLower": 0.343271,
+    "ciUpper": 0.394149
+  },
+  {
+    "modelId": "slideflow_mettle_1_5",
+    "taskId": "sepia_deepliif_bc",
+    "value": 0.382586,
+    "rank": 7,
+    "source": "sepia",
+    "retrievedAt": "2026-12-21T16:16:01Z",
+    "ciLower": 0.351939,
+    "ciUpper": 0.410833
+  },
+  {
+    "modelId": "slideflow_mettle_1_5",
+    "taskId": "sepia_lynsec",
+    "value": 0.657789,
+    "rank": 8,
+    "source": "sepia",
+    "retrievedAt": "2026-12-21T16:16:01Z",
+    "ciLower": 0.635713,
+    "ciUpper": 0.683193
+  },
+  {
+    "modelId": "slideflow_mettle_1_5",
+    "taskId": "sepia_endonuke",
+    "value": 0.807652,
+    "rank": 5,
+    "source": "sepia",
+    "retrievedAt": "2026-12-21T16:16:01Z",
+    "ciLower": 0.798286,
+    "ciUpper": 0.81596
+  },
+  {
+    "modelId": "slideflow_mettle_1_5",
+    "taskId": "sepia_pan_tumor_tlymph",
+    "value": 0.727529,
+    "rank": 9,
+    "source": "sepia",
+    "retrievedAt": "2026-12-21T16:16:01Z",
+    "ciLower": 0.714393,
+    "ciUpper": 0.741097
+  },
+  {
+    "modelId": "slideflow_mettle_1_5",
+    "taskId": "sepia_patherea",
+    "value": 0.729582,
+    "rank": 10,
+    "source": "sepia",
+    "retrievedAt": "2026-12-21T16:16:01Z",
+    "ciLower": 0.688281,
+    "ciUpper": 0.755984
+  },
+  {
+    "modelId": "slideflow_mettle_1_5",
+    "taskId": "sepia_rumc_nuclei",
+    "value": 0.606593,
+    "rank": 7,
+    "source": "sepia",
+    "retrievedAt": "2026-12-21T16:16:01Z",
+    "ciLower": 0.384862,
+    "ciUpper": 0.805116
+  },
+  {
+    "modelId": "slideflow_mettle_1_5",
+    "taskId": "sepia_rumc_pdl1",
+    "value": 0.701674,
+    "rank": 9,
+    "source": "sepia",
+    "retrievedAt": "2026-12-21T16:16:01Z",
+    "ciLower": 0.661864,
+    "ciUpper": 0.730159
+  },
+  {
+    "modelId": "slideflow_mettle_1_5",
+    "taskId": "sepia_cish",
+    "value": 0.950988,
+    "rank": 10,
+    "source": "sepia",
+    "retrievedAt": "2026-12-21T16:16:01Z",
+    "ciLower": 0.935885,
+    "ciUpper": 0.961228
+  },
+  {
+    "modelId": "slideflow_mettle_1_5",
+    "taskId": "sepia_ftu_hpa",
+    "value": 0.848044,
+    "rank": 13,
+    "source": "sepia",
+    "retrievedAt": "2026-12-21T16:16:01Z",
+    "ciLower": 0.818183,
+    "ciUpper": 0.869991
+  },
+  {
+    "modelId": "slideflow_mettle_1_5",
+    "taskId": "sepia_precise",
+    "value": 0.887492,
+    "rank": 15,
+    "source": "sepia",
+    "retrievedAt": "2026-12-21T16:16:01Z",
+    "ciLower": 0.727627,
+    "ciUpper": 0.924522
+  },
+  {
+    "modelId": "slideflow_mettle_1_5",
+    "taskId": "sepia_her2_ihc_40x",
+    "value": 0.980002,
+    "rank": 6,
+    "source": "sepia",
+    "retrievedAt": "2026-12-21T16:16:01Z",
+    "ciLower": 0.975837,
+    "ciUpper": 0.983826
+  },
+  {
+    "modelId": "slideflow_mettle_1_5",
+    "taskId": "sepia_mihic",
+    "value": 0.835173,
+    "rank": 14,
+    "source": "sepia",
+    "retrievedAt": "2026-12-21T16:16:01Z",
+    "ciLower": 0.81631,
+    "ciUpper": 0.851045
+  },
+  {
+    "modelId": "slideflow_mettle_1_5",
+    "taskId": "sepia_lysto",
+    "value": 0.830107,
+    "rank": 9,
+    "source": "sepia",
+    "retrievedAt": "2026-12-21T16:16:01Z",
+    "ciLower": 0.779498,
+    "ciUpper": 0.868291
+  },
+  {
+    "modelId": "slideflow_mettle_1_5",
+    "taskId": "sepia_adel",
+    "value": 0.869185,
+    "rank": 22,
+    "source": "sepia",
+    "retrievedAt": "2026-12-21T16:16:01Z",
+    "ciLower": 0.833607,
+    "ciUpper": 0.8953
+  },
+  {
+    "modelId": "slideflow_mettle_1_5",
+    "taskId": "sepia_her2match",
+    "value": 0.814791,
+    "rank": 9,
+    "source": "sepia",
+    "retrievedAt": "2026-12-21T16:16:01Z",
+    "ciLower": 0.547476,
+    "ciUpper": 0.942436
+  },
+  {
+    "modelId": "slideflow_mettle_1_5",
+    "taskId": "sepia_tum_her2_gt450",
+    "value": 0.728414,
+    "rank": 10,
+    "source": "sepia",
+    "retrievedAt": "2026-12-21T16:16:01Z",
+    "ciLower": 0.66736,
+    "ciUpper": 0.781394
+  },
+  {
+    "modelId": "slideflow_mettle_1_5",
+    "taskId": "sepia_tum_her2_at2",
+    "value": 0.733753,
+    "rank": 8,
+    "source": "sepia",
+    "retrievedAt": "2026-12-21T16:16:01Z",
+    "ciLower": 0.672241,
+    "ciUpper": 0.78796
+  },
+  {
+    "modelId": "slideflow_mettle_1_5",
+    "taskId": "sepia_hancock",
+    "value": 0.563775,
+    "rank": 15,
+    "source": "sepia",
+    "retrievedAt": "2026-12-21T16:16:01Z",
+    "ciLower": 0.449317,
+    "ciUpper": 0.674423
+  },
+  {
+    "modelId": "slideflow_mettle_1_5",
+    "taskId": "sepia_impress_pcr",
+    "value": 0.602455,
+    "rank": 20,
+    "source": "sepia",
+    "retrievedAt": "2026-12-21T16:16:01Z",
+    "ciLower": 0.503845,
+    "ciUpper": 0.695646
+  },
+  {
+    "modelId": "slideflow_mettle_1_5",
+    "taskId": "sepia_dlbcl_bcl2",
+    "value": 0.804847,
+    "rank": 16,
+    "source": "sepia",
+    "retrievedAt": "2026-12-21T16:16:01Z",
+    "ciLower": 0.718768,
+    "ciUpper": 0.856174
+  },
+  {
+    "modelId": "slideflow_mettle_1_5",
+    "taskId": "sepia_msk_lung_pdl1",
+    "value": 0.776191,
+    "rank": 14,
+    "source": "sepia",
+    "retrievedAt": "2026-12-21T16:16:01Z",
+    "ciLower": 0.699382,
+    "ciUpper": 0.81186
+  },
+  {
     "modelId": "prism_omni_large",
     "taskId": "sepia_deepliif",
     "value": 0.382733,
@@ -80181,6 +80401,12 @@
     "source": "sepia"
   },
   {
+    "modelId": "slideflow_mettle_1_5",
+    "taskId": "sepia_aggregate",
+    "value": 11.18,
+    "source": "sepia"
+  },
+  {
     "modelId": "prism_omni_large",
     "taskId": "sepia_aggregate",
     "value": 11.41,
@@ -80327,6 +80553,44 @@
     "rank": 3,
     "source": "sepia_her2_robustness",
     "retrievedAt": "2026-12-15T17:34:46Z"
+  },
+  {
+    "modelId": "slideflow_mettle_1_5",
+    "taskId": "sepia_her2_robustness_gt450",
+    "value": 0.728414,
+    "rank": 10,
+    "source": "sepia_her2_robustness",
+    "retrievedAt": "2026-12-21T16:16:01Z",
+    "ciLower": 0.66736,
+    "ciUpper": 0.781394
+  },
+  {
+    "modelId": "slideflow_mettle_1_5",
+    "taskId": "sepia_her2_robustness_at2",
+    "value": 0.733753,
+    "rank": 8,
+    "source": "sepia_her2_robustness",
+    "retrievedAt": "2026-12-21T16:16:01Z",
+    "ciLower": 0.672241,
+    "ciUpper": 0.78796
+  },
+  {
+    "modelId": "slideflow_mettle_1_5",
+    "taskId": "sepia_her2_robustness_agreement",
+    "value": 0.936851,
+    "rank": 2,
+    "source": "sepia_her2_robustness",
+    "retrievedAt": "2026-12-21T16:16:01Z",
+    "ciLower": 0.924596,
+    "ciUpper": 0.947535
+  },
+  {
+    "modelId": "slideflow_mettle_1_5",
+    "taskId": "sepia_her2_robustness_retrieval",
+    "value": 0.875754,
+    "rank": 1,
+    "source": "sepia_her2_robustness",
+    "retrievedAt": "2026-12-21T16:16:01Z"
   },
   {
     "modelId": "paige_ai_virchow2",
@@ -81063,6 +81327,13 @@
     "value": 4.5,
     "source": "sepia_her2_robustness",
     "displayRank": 2
+  },
+  {
+    "modelId": "slideflow_mettle_1_5",
+    "taskId": "sepia_her2_robustness_aggregate",
+    "value": 5.25,
+    "source": "sepia_her2_robustness",
+    "displayRank": 3
   },
   {
     "modelId": "paige_ai_virchow2",

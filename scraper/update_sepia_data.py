@@ -344,9 +344,11 @@ MODEL_KEY_MAP = {
     "nemo_open": "octopath_nemo_open",
     "omni_l": "prism_omni_large",
     "pathryoshka_b": "tum_pathryoshka_b",
-    # Sepia loads `slideflow-labs/Mettle`, which is the Mettle 1 checkpoint
-    # (the repository redirects to `mettle-1`), not Mettle 1.5.
-    "mettle": "slideflow_mettle_1",
+    # Sepia's `mettle15` loads `slideflow-labs/mettle-1.5` (its
+    # leaderboard/models/mettle15/model.py), the Mettle 1.5 checkpoint. It
+    # replaced `mettle` (Mettle 1, `slideflow-labs/mettle-1`) on the board on
+    # 2026-12-16 (wearewaiv/sepia@934eb2f); Mettle 1 is no longer listed.
+    "mettle15": "slideflow_mettle_1_5",
 }
 
 # Encoders present upstream that are intentionally not ingested.
