@@ -480,6 +480,13 @@ In production, the app is served at `/histoboard`. The `basePath` config handles
 
 ## Curated model refresh (December 2026)
 
+To refresh the snapshot of EVA, HEST, PathoROB or THUNDER, run
+`python3 scraper/fetch_official_snapshot.py <benchmark>`. It downloads the
+official file and records its SHA-256 and date in the manifest. Never edit a
+snapshot by hand. Then review the benchmark's `modelMap` and run the refresh.
+Model entries listed in the manifest's `models` overwrite `models.json` on every
+refresh, so edit those models' notes in the manifest.
+
 `python3 scraper/update_model_refresh.py` applies the reviewed, offline manifest
 in `scraper/data/model_refresh_2026_12.json`. It preserves unrelated benchmark
 results and recomputes affected task ranks. The manifest contains source URLs,
@@ -594,3 +601,46 @@ For local review, run `npm run dev -- --hostname 127.0.0.1 --port 3000` in
 `frontend` and open `http://127.0.0.1:3000`. The home, model and leaderboard pages
 carry the design proposal, preserving Waiv violet `#7678b9` and coral `#FF5A60`.
 The static production export retains its `/histoboard` base path.
+
+## Weekly monitor and benchmark update agent
+
+Every Sunday, `.github/workflows/scrape.yml`:
+
+1. runs the live importers;
+2. checks every monitored source for upstream changes;
+3. runs the scraper tests;
+4. opens a PR with any data change;
+5. emails a summary (see ARCHITECTURE.md, Scraper System).
+
+When the PR needs attention, it is opened as a draft and the benchmark update
+agent (Claude Code, job `agent`) works on it. Its instructions are in
+`.github/agent/benchmark-update.md`.
+
+What the agent does depends on the benchmark:
+
+- **Live importers** (PFM-DenseBench, CRoMa, Sepia): it fixes the issue, for
+  example an unmapped or renamed model.
+- **Reviewed snapshots** (EVA, HEST, PathoROB, THUNDER): it prepares the update,
+  using `fetch_official_snapshot.py`, the `modelMap` and the refresh.
+- **Fully manual benchmarks:** it only diagnoses.
+
+It then comments on the PR and writes the top of the email. The PR stays a
+draft: a person reviews it and marks it ready.
+
+The agent edits files only. It gets a read-only GitHub token and a fixed
+list of tools and websites. Before pushing its changes with
+`MONITOR_PR_TOKEN`, the workflow runs `scraper/src/verify_agent.py`, which
+rejects all of them if:
+
+- a file outside the allowed paths changed;
+- a snapshot differs from its official file;
+- re-running the importers and the refresh changes the data, meaning it was
+  edited by hand.
+
+To run the agent again on an open draft PR, run the workflow manually with
+`agent_pr` set to the PR's number. The `model` input chooses between `opus`
+(the default) and `sonnet`. A manual run comments on the PR and sends no email.
+
+The agent authenticates with the `CLAUDE_CODE_OAUTH_TOKEN` secret, a personal
+Claude subscription token for now. Moving to an organization API key is
+tracked in issue #142.

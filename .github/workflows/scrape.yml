@@ -5,7 +5,10 @@ name: Monitor Benchmark Data
 # any data change and email a summary (also when nothing changed). The email
 # describes the changes; the data itself is only in the PR. A PR that needs a
 # person (unmapped model, failed importer, manual-only benchmark, removed
-# model, failing tests) is opened as a draft labelled needs-attention.
+# model, failing tests) is opened as a draft labelled needs-attention, and
+# the benchmark update agent (job `agent`, Claude Code) then works on it: it
+# fixes what it safely can on the PR branch, comments, and writes the top of
+# the email. See .github/agent/benchmark-update.md.
 
 on:
   schedule:
@@ -18,6 +21,17 @@ on:
         required: false
         default: false
         type: boolean
+      agent_pr:
+        description: "Run only the agent, on this draft PR (number or URL). No email: the agent comments on the PR."
+        required: false
+        default: ""
+        type: string
+      model:
+        description: "Model for the agent"
+        required: false
+        default: opus
+        type: choice
+        options: [opus, sonnet]
 
 permissions:
   contents: write
@@ -25,7 +39,11 @@ permissions:
 
 jobs:
   monitor:
+    if: github.event.inputs.agent_pr == '' || github.event.inputs.agent_pr == null
     runs-on: ubuntu-latest
+    outputs:
+      pr_url: ${{ steps.pr.outputs.url }}
+      attention: ${{ steps.report.outputs.attention }}
     env:
       # A personal access token, not GITHUB_TOKEN: the org does not allow
       # GitHub Actions to create pull requests, and pushes and PRs made with
@@ -165,8 +183,10 @@ jobs:
           name: weekly-report
           path: scraper/data/reports/
 
+      # When the PR needs attention, the agent job sends the email instead,
+      # with its summary on top.
       - name: Send the email
-        if: env.DRY_RUN != 'true'
+        if: env.DRY_RUN != 'true' && !(steps.pr.outputs.url != '' && steps.report.outputs.attention == 'true')
         uses: dawidd6/action-send-mail@v3
         with:
           server_address: smtp.gmail.com
@@ -201,3 +221,206 @@ jobs:
             ---
 
             This is an automated message from the Histoboard benchmark monitoring system.
+
+  # The benchmark update agent: Claude Code working on a draft PR that needs
+  # attention. It edits files only; this job checks its changes, pushes them
+  # with MONITOR_PR_TOKEN, comments on the PR and sends the email. The agent
+  # gets a read-only GITHUB_TOKEN, so it cannot push or merge anything itself.
+  agent:
+    needs: monitor
+    if: >-
+      always() && (
+        (needs.monitor.result == 'success' && needs.monitor.outputs.pr_url != '' &&
+         needs.monitor.outputs.attention == 'true') ||
+        (github.event.inputs.agent_pr != '' && github.event.inputs.agent_pr != null)
+      )
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    permissions:
+      contents: read
+      pull-requests: read
+    env:
+      PR: ${{ needs.monitor.outputs.pr_url || github.event.inputs.agent_pr }}
+      SCHEDULED: ${{ github.event.inputs.agent_pr == '' || github.event.inputs.agent_pr == null }}
+      MODEL: ${{ github.event.inputs.model == 'sonnet' && 'claude-sonnet-5-5' || 'claude-opus-5-5' }}
+      REPORT_DIR: _agent/report
+      RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+    steps:
+      - name: Find the pull request
+        id: target
+        env:
+          GH_TOKEN: ${{ secrets.MONITOR_PR_TOKEN }}
+        run: |
+          set -euo pipefail
+          INFO=$(gh pr view "$PR" --repo "$GITHUB_REPOSITORY" --json url,headRefName,isDraft,state)
+          if [ "$(echo "$INFO" | jq -r .isDraft)" != "true" ] || [ "$(echo "$INFO" | jq -r .state)" != "OPEN" ]; then
+            echo "::error::The agent only works on open draft PRs: $PR is not one."
+            exit 1
+          fi
+          echo "url=$(echo "$INFO" | jq -r .url)" >> "$GITHUB_OUTPUT"
+          echo "branch=$(echo "$INFO" | jq -r .headRefName)" >> "$GITHUB_OUTPUT"
+
+      - name: Check out the PR branch
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ steps.target.outputs.branch }}
+          persist-credentials: false
+
+      # The instructions come from the workflow's own commit, not the PR branch.
+      - name: Check out the agent's instructions
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+          path: _agent/repo
+          sparse-checkout: .github/agent
+          persist-credentials: false
+
+      - name: Prepare the agent's inputs
+        id: inputs
+        env:
+          GH_TOKEN: ${{ secrets.MONITOR_PR_TOKEN }}
+        run: |
+          set -euo pipefail
+          echo "_agent/" >> .git/info/exclude
+          mkdir -p "$REPORT_DIR"
+          gh pr view "$PR" --repo "$GITHUB_REPOSITORY" --json body --jq .body > "$REPORT_DIR/pr_body.md"
+          cp _agent/repo/.github/agent/benchmark-update.md _agent/instructions.md
+          echo "schema=$(jq -c . _agent/repo/.github/agent/output-schema.json)" >> "$GITHUB_OUTPUT"
+          echo "base=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+
+      - name: Download the weekly report
+        if: env.SCHEDULED == 'true'
+        uses: actions/download-artifact@v4
+        with:
+          name: weekly-report
+          path: _agent/report
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      # Tools: read and edit files, run the importers, the snapshot script and
+      # the tests, read git history, and fetch from the benchmark and model
+      # hosts. Anything else is refused (dontAsk). Snapshots, the generated
+      # data files and the workflow cannot be edited directly.
+      - name: Run the agent
+        id: claude
+        continue-on-error: true
+        uses: anthropics/claude-code-action@v1
+        with:
+          # A personal Claude subscription token for now (`claude setup-token`);
+          # moving to a Waiv organization API key is tracked in issue #142.
+          claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          prompt: |
+            Follow the instructions in _agent/instructions.md.
+            The report directory is _agent/report/. The pull request is ${{ steps.target.outputs.url }}.
+            Its branch is checked out in the current directory.
+          claude_args: |
+            --model ${{ env.MODEL }}
+            --max-turns 100
+            --permission-mode dontAsk
+            --allowedTools "Read,Glob,Grep,Edit,Write,WebFetch(domain:github.com),WebFetch(domain:raw.githubusercontent.com),WebFetch(domain:media.githubusercontent.com),WebFetch(domain:api.github.com),WebFetch(domain:huggingface.co),WebFetch(domain:arxiv.org),Bash(python3 scraper/update_pfm_densebench_data.py),Bash(python3 scraper/update_croma_data.py),Bash(python3 scraper/update_sepia_data.py),Bash(python3 scraper/update_model_refresh.py),Bash(python3 scraper/fetch_official_snapshot.py *),Bash(python3 -m unittest *),Bash(git diff),Bash(git diff *),Bash(git status),Bash(git log *),Bash(git show *)"
+            --disallowedTools "Edit(scraper/data/official/**),Write(scraper/data/official/**),Edit(frontend/src/data/results.json),Write(frontend/src/data/results.json),Edit(frontend/src/data/rankings.json),Write(frontend/src/data/rankings.json),Edit(frontend/src/data/tasks.json),Write(frontend/src/data/tasks.json),Edit(.github/**),Write(.github/**),Edit(scraper/src/**),Write(scraper/src/**),Edit(scraper/data/source_hashes.json),Write(scraper/data/source_hashes.json)"
+            --json-schema '${{ steps.inputs.outputs.schema }}'
+
+      - name: Check the agent's changes
+        id: verify
+        if: steps.claude.outcome == 'success'
+        continue-on-error: true
+        run: |
+          python3 scraper/src/verify_agent.py --base "${{ steps.inputs.outputs.base }}" | tee _agent/verify.txt
+          exit "${PIPESTATUS[0]}"
+
+      - name: Run the scraper tests
+        id: tests
+        if: steps.verify.outcome == 'success'
+        continue-on-error: true
+        run: python3 -m unittest discover -s scraper/tests
+
+      - name: Commit and push the agent's changes
+        id: push
+        if: steps.verify.outcome == 'success'
+        env:
+          PUSH_TOKEN: ${{ secrets.MONITOR_PR_TOKEN }}
+          BRANCH: ${{ steps.target.outputs.branch }}
+        run: |
+          set -euo pipefail
+          git add -A
+          if git diff --staged --quiet; then
+            echo "pushed=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          git -c user.name="github-actions[bot]" \
+              -c user.email="github-actions[bot]@users.noreply.github.com" \
+              commit -m "chore: benchmark update agent changes" \
+                     -m "Co-Authored-By: Claude <noreply@anthropic.com>"
+          git push "https://x-access-token:${PUSH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" "HEAD:refs/heads/${BRANCH}"
+          echo "pushed=true" >> "$GITHUB_OUTPUT"
+
+      - name: Write the comment and email
+        if: always() && steps.target.outcome == 'success'
+        env:
+          AGENT_OUTPUT: ${{ steps.claude.outputs.structured_output }}
+        run: |
+          python3 scraper/src/agent_report.py \
+            --report-dir "$REPORT_DIR" \
+            --pr-url "${{ steps.target.outputs.url }}" \
+            --agent-outcome "${{ steps.claude.outcome }}" \
+            --verify-file _agent/verify.txt \
+            --verify-outcome "${{ steps.verify.outcome || 'skipped' }}" \
+            --tests-outcome "${{ steps.tests.outcome || 'skipped' }}" \
+            --pushed "${{ steps.push.outputs.pushed || 'false' }}" \
+            --run-url "$RUN_URL" \
+            --out _agent/out
+          echo "subject=$(head -n 1 _agent/out/subject.txt)" >> "$GITHUB_ENV"
+
+      - name: Comment on the pull request
+        if: always() && steps.target.outcome == 'success'
+        env:
+          GH_TOKEN: ${{ secrets.MONITOR_PR_TOKEN }}
+        run: gh pr comment "${{ steps.target.outputs.url }}" --body-file _agent/out/comment.md
+
+      - name: Upload the agent's report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: agent-report
+          path: |
+            _agent/out/
+            _agent/verify.txt
+          if-no-files-found: ignore
+
+      - name: Send the email
+        if: always() && env.SCHEDULED == 'true' && steps.target.outcome == 'success'
+        uses: dawidd6/action-send-mail@v3
+        with:
+          server_address: smtp.gmail.com
+          server_port: 587
+          username: ${{ secrets.EMAIL_USERNAME }}
+          password: ${{ secrets.EMAIL_PASSWORD }}
+          subject: ${{ env.subject }}
+          to: ${{ secrets.NOTIFY_EMAILS }}
+          from: Histoboard Monitor <${{ secrets.EMAIL_USERNAME }}>
+          body: file://_agent/out/email.txt
+
+      # The weekly job left the email to this job: never end without one.
+      - name: Send a fallback email
+        if: failure() && env.SCHEDULED == 'true'
+        uses: dawidd6/action-send-mail@v3
+        with:
+          server_address: smtp.gmail.com
+          server_port: 587
+          username: ${{ secrets.EMAIL_USERNAME }}
+          password: ${{ secrets.EMAIL_PASSWORD }}
+          subject: "[Histoboard] Weekly check needs attention (agent failed)"
+          to: ${{ secrets.NOTIFY_EMAILS }}
+          from: Histoboard Monitor <${{ secrets.EMAIL_USERNAME }}>
+          body: |
+            The weekly benchmark check opened a pull request that needs attention:
+            ${{ env.PR }}
+
+            The benchmark update agent could not complete. Its description lists
+            what needs attention. Workflow run:
+            ${{ env.RUN_URL }}
