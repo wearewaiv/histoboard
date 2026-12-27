@@ -40,7 +40,7 @@
     "autoprefixer": "^10.5.4",
     "eslint": "^10.17.0",
     "eslint-config-next": "^16.5.3",
-    "lucide-react": "^1.86.0",
+    "lucide-react": "^1.96.0",
     "postcss": "^8.5.35",
     "tailwindcss": "^4.3.0",
     "typescript": "^6.0.3"
